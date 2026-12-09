@@ -14,7 +14,7 @@
    COLOUR A.L. George brand: forest green #0e2b1a band and controls, silver #afb9c3 accents, white sheet; one hue per entry type
    TYPE Hanken Grotesk 300 large for the title, Hanken Grotesk for everything else
    LAYOUT laptop: band, toolbar, full-width grid; phone: band, toolbar, week-by-week list */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1510);--ink:light-dark(#14211a,#e9eeea);--mute:light-dark(#5c6b63,#a3b0a8);--line:light-dark(#dde3df,#263b2e);--soft:light-dark(#f3f5f4,#132019);--sea:#0e2b1a;--sky:#afb9c3;--pink:light-dark(#0e2b1a,#afb9c3);--pinkink:light-dark(#ffffff,#0e2b1a);--reset:light-dark(#15803d,#4ade80);--meeting:light-dark(#1d4ed8,#7aa2ff);--supplier:light-dark(#7c3aed,#b79bff);--event:light-dark(#c2410c,#fb923c);--pto:light-dark(#a16207,#facc15);--blackout:light-dark(#dc2626,#f87171);--holiday:light-dark(#0369a1,#8fd3ff);--other:light-dark(#475569,#94a3b8);--promo:light-dark(#0f766e,#2dd4bf);--drive:light-dark(#7c3aed,#b79bff);--bohl:light-dark(#fff4a8,#3d3712);--botag:light-dark(#8a6500,#ffe066)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1510);--ink:light-dark(#14211a,#e9eeea);--mute:light-dark(#5c6b63,#a3b0a8);--line:light-dark(#dde3df,#263b2e);--soft:light-dark(#f3f5f4,#132019);--sea:#0e2b1a;--sky:#afb9c3;--pink:light-dark(#0e2b1a,#afb9c3);--pinkink:light-dark(#ffffff,#0e2b1a);--reset:light-dark(#15803d,#4ade80);--meeting:light-dark(#1d4ed8,#7aa2ff);--supplier:light-dark(#7c3aed,#b79bff);--event:light-dark(#c2410c,#fb923c);--pto:light-dark(#a16207,#facc15);--blackout:light-dark(#dc2626,#f87171);--holiday:light-dark(#0369a1,#8fd3ff);--other:light-dark(#475569,#94a3b8);--promo:light-dark(#0f766e,#2dd4bf);--drive:light-dark(#7c3aed,#b79bff);--abp:light-dark(#be185d,#f472b6);--bohl:light-dark(#fff4a8,#3d3712);--botag:light-dark(#8a6500,#ffe066)}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -252,7 +252,7 @@ const ROSTER=[
 ["Bela Krenner","DM","krenner"],["Ryan Lee","Rep 221","krenner"],["Devon Mills","Rep 222","krenner"],["Christian Ingram","Rep 224","krenner"],["Megan Lawson","Rep 225","krenner"],["Asa Hissin","Merch","krenner"],["Bela Krenner Jr","Merch","krenner"],["Chris Unger","Merch","krenner"],["Ken Hutchings","Merch","krenner"],["Anthony Sanders","Merch","krenner"],
 ["Bill Marks","DM","marks"],["Tony D'Agostino","Rep 302","marks"],["Jason McQuaid","Rep 303","marks"],["Craig Masker","Rep 304","marks"],["Arica Gessi","Rep 305","marks"],["Austin Cistaro","Merch","marks"],["Nicole Krauss","Merch","marks"],["Steve Thompson","Merch","marks"],
 ["Dom DiNardo","DM","dinardo"],["Darek Blaser","Rep 311","dinardo"],["Haley Rasnick","Rep 312","dinardo"],["Ashley Bernard","Rep 313","dinardo"],["Gage Sinsebox","Merch","dinardo"],["Austin Wakefield","Merch","dinardo"]];
-const TYPES=[["reset","Reset"],["meeting","Meetings"],["event","Special Events"],["promo","Retail promotion"],["drive","Distribution Drive"],["pto","PTO"],["blackout","No PTO (blackout)"],["holiday","Holiday"],["other","Other"]];
+const TYPES=[["reset","Reset"],["meeting","Meetings"],["event","Special Events"],["promo","Retail promotion"],["drive","Distribution Drive"],["abp","ABP"],["pto","PTO"],["blackout","No PTO (blackout)"],["holiday","Holiday"],["other","Other"]];
 const TN=Object.fromEntries(TYPES);
 /* 2027 fiscal periods (53 weeks, Sun–Sat) and weekly frequency cycle, from the 2027 Period Dates and Cycle Schedule files */
 const P_START="2026-12-27",P_WEEKS=[4,4,5,4,4,5,4,4,5,4,5,5];
@@ -302,7 +302,7 @@ const dayBits=(s,max)=>{
   if(pto.length){const names=pto.map(e=>short(e.person||e.title)+(e.cover?" ("+String(e.cover).split("/").map(x=>short(x.trim())).join("/")+")":""));h+=`<div class="off"><b>PTO:</b> <span>${esc(max&&names.length>3?names.slice(0,3).join(", ")+" +"+(names.length-3):names.join(", "))}</span></div>`}
   if(max&&rest.length>max)h+=`<div class="more">+${rest.length-max} more</div>`;
   return{h,bo:bo.length?bo:null,any:es.length}};
-const DUTY=["reset","meeting","event","other"];
+const DUTY=["reset","meeting","event","abp","other"];
 const covOf=e=>String(e.cover||"").split("/").map(x=>short(x.trim()).toLowerCase()).filter(Boolean);
 const dmsInView=()=>st.dms.length?st.dms:Object.keys(DMS);
 const plural=(n,w)=>n+" "+w+(n>1?"s":"");
