@@ -148,7 +148,7 @@ html.print .gut{padding:6px}
 </head>
 <body>
 <header class="band">
-  <div class="brand"><img class="logo" id="logo" alt="A.L. George"><h1>ALG Sales Calendar <b>2027</b></h1></div>
+  <div class="brand"><h1><b>2027</b></h1></div>
   <div class="upd" id="upd"><strong>Loading…</strong>Last updated</div>
 </header>
 <div class="bar">
@@ -327,7 +327,7 @@ function openForm(e,day){
 async function touch(){try{await db.doc("meta/info").set({updatedAt:new Date().toISOString()})}catch(e){}}
 const close=()=>$("ov").classList.remove("on");
 function showUpd(){const t=meta&&meta.updatedAt;$("upd").innerHTML=t?`<strong>${esc(new Date(t).toLocaleString([], {month:"short",day:"numeric",year:"numeric",hour:"numeric",minute:"2-digit"}))}</strong>Last updated`:`<strong>Not yet</strong>Last updated`}
-$("logo").src=LOGO;
+if($("logo"))$("logo").src=LOGO;
 $("teams").innerHTML=`<button data-t="ALL">All</button>`+Object.entries(DMS).map(([k,d])=>`<button data-dm="${k}">${esc(d.n)}</button>`).join("");
 document.addEventListener("click",ev=>{const t=ev.target.closest("button,[data-d]");if(!t)return;
   if(t.dataset.t){location.hash=HASH[t.dataset.t];return}
