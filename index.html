@@ -103,6 +103,7 @@ main{padding:12px max(4vw,16px) 40px}
 .ov{position:fixed;inset:0;background:rgba(5,15,30,.55);display:none;place-items:center;padding:16px;z-index:20}
 .ov.on{display:grid}
 .inframe .ov{place-items:start center}
+.inframe .pn{max-height:min(640px,calc(100% - 32px))}
 .pn{background:var(--bg);border-radius:14px;width:min(560px,100%);max-height:calc(100% - 32px);overflow:auto;padding:20px}
 .pn h3{margin:0 0 4px;font-size:22px}
 .pn .sub{color:var(--mute);margin:0 0 12px}
@@ -144,6 +145,77 @@ html.print .gut{padding:6px}
 .pgrid b{color:#10223a}
 
 @media(max-width:600px){.f{grid-template-columns:minmax(0,1fr)}.nav h2{min-width:0;font-size:19px}.upd{text-align:left}}
+
+/* ===== Phone layout (website build only; desktop and PDF unchanged) ===== */
+.fn{display:none}
+.mleg{display:none}
+@media(max-width:640px){
+ body{font-size:16px}
+ .band{padding:12px 16px;gap:2px 12px}
+ .band h1{font-size:28px}
+ .upd{display:flex;flex-direction:row-reverse;justify-content:flex-end;gap:5px;font-size:13px}
+ .upd strong{display:inline;font-size:13px}
+ .bar{padding:10px 0 8px;gap:8px}
+ .bar>.row{padding:0 16px}
+ .bar .lbl{display:none}
+ .fl{display:none}.fn{display:inline}
+ #teams,#types{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+ #teams::-webkit-scrollbar,#types::-webkit-scrollbar{display:none}
+ #teams{width:100%}
+ #teams button{flex:1 0 auto;padding:0 12px;min-height:44px}
+ .bar>.row:has(#teams){flex-wrap:nowrap}
+ #types{gap:6px;padding-right:16px}
+ #types .chip{flex:none;white-space:nowrap;min-height:36px}
+ .bar>.row:nth-child(2){display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+ .nav{justify-content:space-between}
+ .nav h2{font-size:17px;flex:1;min-width:0}
+ .nav{gap:4px}
+ .ib{min-width:40px;min-height:44px}
+ #views button{padding:0 10px;min-height:44px}
+ #q{grid-column:1/-1}
+ main{padding:10px 10px 32px}
+ .note{padding:6px 16px}
+ /* compact month grid: number, blackout highlight, coloured dots; tap a day for details */
+ .grid.cmp{grid-template-columns:40px repeat(7,minmax(0,1fr))}
+ .grid.cmp .hd{padding:5px 2px;font-size:11.5px;text-align:center}
+ .grid.cmp .gut{padding:5px 3px;font-size:11px;text-align:center;line-height:1.25}
+ .grid.cmp .gut b{font-size:13px}
+ .grid.cmp .gut .cy{font-size:10.5px;padding:0 4px;margin-top:3px}
+ .grid.cmp .day{min-height:62px;padding:3px 3px 5px;flex-direction:row;flex-wrap:wrap;align-content:flex-start;gap:3px}
+ .grid.cmp .top{width:100%;justify-content:center}
+ .grid.cmp .n{font-size:13.5px;width:24px;height:24px}
+ .grid.cmp .tag{display:none}
+ .grid.cmp .tag.cov{display:block;font-size:0;padding:0;width:8px;height:8px;border-radius:50%;background:var(--event);border:0;position:absolute;top:3px;right:3px}
+ .grid.cmp .ev,.grid.cmp .hol,.grid.cmp .off,.grid.cmp .promo{font-size:0;line-height:0;padding:0;border:0;width:8px;height:8px;border-radius:50%;flex:none;background:var(--c)}
+ .grid.cmp .ev.tent{background:none;box-shadow:inset 0 0 0 1.5px var(--c)}
+ .grid.cmp .hol{--c:var(--holiday)}
+ .grid.cmp .off{--c:var(--pto)}
+ .grid.cmp .promo{--c:var(--promo)}
+ .grid.cmp .more{display:none}
+ .grid.cmp .day:not(.out){cursor:pointer}
+ .mleg{display:flex;flex-wrap:wrap;gap:6px 14px;margin:12px 4px 0;font-size:13px;color:var(--mute);align-items:center}
+ .mleg span{display:inline-flex;align-items:center;gap:6px}
+ .mleg i{width:9px;height:9px;border-radius:50%;background:var(--c);display:inline-block}
+ .mleg .sq{width:14px;height:11px;border-radius:2px;background:var(--bohl);border:1px solid var(--botag)}
+ .mleg p{flex-basis:100%;margin:2px 0 0}
+ /* list view: roomier rows */
+ .list .wk{margin-top:14px}
+ .list h3{font-size:17px;flex-direction:column;gap:0}
+ .list h3 small{font-size:13.5px}
+ .ld{grid-template-columns:3.6em minmax(0,1fr);gap:10px;padding:10px 4px}
+ .ld .ev{font-size:14.5px;padding:4px 7px}
+ .ld .off,.ld .promo,.ld .hol{font-size:14px}
+ .ld .promo{white-space:normal}
+ /* day details: bottom sheet (or full-width card inside the website frame) */
+ .ov{padding:0;place-items:end center}
+ .pn{width:100%;border-radius:16px 16px 0 0;max-height:85vh;padding:18px 16px calc(18px + env(safe-area-inset-bottom))}
+ .inframe .ov{padding:0 8px;place-items:start center}
+ .inframe .pn{border-radius:14px}
+ .pn h3{font-size:20px}
+ .it{grid-template-columns:minmax(0,1fr)}
+ .it .ev{white-space:normal;font-size:15px}
+ .acts .btn{flex:1;min-height:46px}
+}
 </style>
 </head>
 <body>
@@ -262,6 +334,8 @@ function pFoot(first,last){
   let h=`<div class="legend">${TYPES.filter(([k])=>!["blackout","other","promo"].includes(k)).map(([k,n])=>`<span><i class="sw" style="background:var(--${k})"></i>${n}</span>`).join("")}<span><i class="sw" style="background:var(--bohl);border:1px solid var(--botag)"></i>No PTO (blackout)</span><span><span class="tag cov" style="font-size:10px">Coverage</span> see notes below</span><span>Dashed / italic = tentative</span></div>`;
   if(fl.length)h+=`<div class="covnotes"><h3>Coverage notes</h3><ul>${fl.map(x=>`<li><b>${fmt(x.d)}:</b> ${esc(x.msg)}</li>`).join("")}</ul></div>`;
   return h}
+const CMPQ=matchMedia("(max-width:640px)");const cmp=()=>!PR&&CMPQ.matches;
+function mLeg(){return `<div class="mleg">${TYPES.filter(([k])=>!["blackout","other"].includes(k)&&!st.hide.includes(k)).map(([k,n])=>`<span><i style="--c:var(--${k})"></i>${esc(n)}</span>`).join("")}<span><i class="sq"></i>No PTO</span><span><i style="--c:var(--event)"></i>Coverage check</span><p>Tap a day for details. P = Period, C = Cycle Week.</p></div>`}
 function render(){
   const[y,m]=st.ym.split("-").map(Number);$("mon").textContent=MON[m-1]+" "+y;
   document.querySelectorAll("#teams button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.dm?st.dms.includes(b.dataset.dm):!st.dms.length)));
@@ -269,14 +343,14 @@ function render(){
   $("types").innerHTML=`<span class="lbl">Show</span>`+TYPES.filter(([k])=>k!=="blackout").map(([k,n])=>`<button class="chip ty" data-ty="${k}" aria-pressed="${!st.hide.includes(k)}"><span class="dot" style="--c:var(--${k})"></span>${n}</button>`).join("");
   const first=`${st.ym}-01`,fd=D(first);let sun=add(first,-fd.getUTCDay());
   const last=S(new Date(Date.UTC(y,m,0)));const weeks=[];while(sun<=last){weeks.push(sun);sun=add(sun,7)}
-  const gut=w=>{const i=weekInfo(w);return i?`<div class="gut${i.start?" start":""}"><b>Period ${i.p}</b>Week ${i.wk} of ${i.of}<br><span class="cy">Cycle Week ${i.cy}</span></div>`:`<div class="gut">Before 2027 periods</div>`};
+  const gut=w=>{const i=weekInfo(w);if(i&&cmp())return `<div class="gut${i.start?" start":""}" title="Period ${i.p}, week ${i.wk} of ${i.of}, Cycle Week ${i.cy}"><b>P${i.p}</b>Wk ${i.wk}<br><span class="cy">C${i.cy}</span></div>`;return i?`<div class="gut${i.start?" start":""}"><b>Period ${i.p}</b>Week ${i.wk} of ${i.of}<br><span class="cy">Cycle Week ${i.cy}</span></div>`:`<div class="gut">Before 2027 periods</div>`};
   if(st.view==="month"){
-    let h=`<div class="grid"><div class="hd">Period</div>${DOW.map(d=>`<div class="hd">${d}</div>`).join("")}`;
+    const C=cmp();let h=`<div class="grid${C?" cmp":""}"><div class="hd">${C?"":"Period"}</div>${DOW.map(d=>`<div class="hd">${C?d.slice(0,2):d}</div>`).join("")}`;
     for(const w of weeks){h+=gut(w);for(let i=0;i<7;i++){const s=add(w,i);
       if(PR&&s.slice(0,7)!==st.ym){h+=`<div class="day out"><div class="top"><span class="n">${D(s).getUTCDate()}</span></div></div>`;continue}
-      const b=dayBits(s,PR?0:4),tent=b.bo&&b.bo.every(e=>e.status==="tentative");
+      const b=dayBits(s,PR||C?0:4),tent=b.bo&&b.bo.every(e=>e.status==="tentative");
       h+=`<div class="day${s.slice(0,7)!==st.ym?" out":""}${b.bo?" bo":""}${s===todayS&&!PR?" today":""}" data-d="${s}" tabindex="0" aria-label="${fmt(s)}"><div class="top"><span class="n">${D(s).getUTCDate()}</span>${b.bo?`<span class="tag${tent?" tent":""}" title="${esc(b.bo.map(e=>e.title).join("; "))}">No PTO</span>`:""}${(f=>f.length?`<span class="tag cov" title="${esc(f.map(x=>x.msg).join("; "))}">Coverage</span>`:"")(flags(s))}</div>${b.h}</div>`}}
-    $("main").innerHTML=(PR?pHead(y,m):"")+h+"</div>"+(PR?pFoot(first,last):"");$("main").className="";
+    $("main").innerHTML=(PR?pHead(y,m):"")+h+"</div>"+(PR?pFoot(first,last):"")+(C?mLeg():"");$("main").className="";
   }else{
     let h="";for(const w of weeks){const i=weekInfo(w);let days="";
       for(let k=0;k<7;k++){const s=add(w,k);if(s.slice(0,7)!==st.ym)continue;const b=dayBits(s,0);if(!b.any&&!b.h)continue;if(!b.h&&!b.bo)continue;
@@ -328,7 +402,7 @@ async function touch(){try{await db.doc("meta/info").set({updatedAt:new Date().t
 const close=()=>$("ov").classList.remove("on");
 function showUpd(){const t=meta&&meta.updatedAt;$("upd").innerHTML=t?`<strong>${esc(new Date(t).toLocaleString([], {month:"short",day:"numeric",year:"numeric",hour:"numeric",minute:"2-digit"}))}</strong>Last updated`:`<strong>Not yet</strong>Last updated`}
 if($("logo"))$("logo").src=LOGO;
-$("teams").innerHTML=`<button data-t="ALL">All</button>`+Object.entries(DMS).map(([k,d])=>`<button data-dm="${k}">${esc(d.n)}</button>`).join("");
+$("teams").innerHTML=`<button data-t="ALL">All</button>`+Object.entries(DMS).map(([k,d])=>`<button data-dm="${k}" aria-label="${esc(d.n)}"><span class="fl">${esc(d.n)}</span><span class="fn">${esc(d.n.split(" ")[0])}</span></button>`).join("");
 document.addEventListener("click",ev=>{const t=ev.target.closest("button,[data-d]");if(!t)return;
   if(t.dataset.t){location.hash=HASH[t.dataset.t];return}
   if(t.dataset.dm){const k=t.dataset.dm,n=st.dms.includes(k)?st.dms.filter(x=>x!==k):[...st.dms,k];location.hash=n.length?n.sort((a,b)=>DMORDER.indexOf(a)-DMORDER.indexOf(b)).join("-"):"all";return}
@@ -347,12 +421,13 @@ $("add").onclick=()=>openForm(null,todayS>=P_START?todayS:"2027-01-04");
 const DMORDER=Object.keys(DMS);
 function route(){if(PR){st.dms=PR.dms||[];render();return}st.dms=location.hash.slice(1).split("-").filter((k,i,a)=>DMS[k]&&a.indexOf(k)===i).sort((a,b)=>DMORDER.indexOf(a)-DMORDER.indexOf(b));render()}
 addEventListener("hashchange",route);route();
+try{CMPQ.addEventListener("change",()=>render())}catch(e){}
 /* Website build: reads calendar-data.json (or inline window.ALG_CAL_DATA) instead of Claude's database. Read-only. */
 let lastY=0;
 document.addEventListener("click",ev=>{lastY=ev.pageY||0},true);
 const postH=()=>{try{if(parent!==window)parent.postMessage({algCalHeight:Math.ceil(document.documentElement.scrollHeight)},"*")}catch(e){}};
 try{new ResizeObserver(postH).observe(document.body)}catch(e){}
-new MutationObserver(()=>{const o=$("ov");if(o.classList.contains("on")&&parent!==window)$("pn").style.marginTop=Math.max(16,lastY-160)+"px"}).observe($("ov"),{attributes:true,attributeFilter:["class"]});
+new MutationObserver(()=>{const o=$("ov");if(o.classList.contains("on")&&parent!==window){const pn=$("pn"),H=document.documentElement.clientHeight;pn.style.marginTop="0px";const ph=pn.offsetHeight;pn.style.marginTop=Math.max(16,Math.min(lastY-160,H-ph-16))+"px"}}).observe($("ov"),{attributes:true,attributeFilter:["class"]});
 (async()=>{
   if(PR){window.__READY=true;return}
   $("add").hidden=true;
