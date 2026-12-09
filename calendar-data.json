@@ -1,7 +1,7 @@
 {
 "meta": {
 "updatedAt": "2026-12-09T16:10:00Z",
-"note": "Exported from the ALG Sales Calendar. North (Syracuse) meetings are not included."
+"note": "Exported from the ALG Sales Calendar. North (Syracuse) meetings show in the All view only."
 },
 "events": [
 {
@@ -1491,6 +1491,66 @@
 "team": "PC,TC",
 "status": "confirmed",
 "notes": "Schedule lists DMs: Andrew, Bill, Dom. Source: Spring 2027 reset schedule (11/27/26)."
+},
+{
+"id": "mtg-2027-01-20-north",
+"type": "meeting",
+"title": "North Sales Meeting – In Person",
+"start": "2027-01-20",
+"end": "2027-01-20",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "Syracuse team\nFocus: 2026 Recap / 2027 Plan / Super Bowl Execution / Valentines\nKey dates: Super Bowl + Valentine's Day (both Sun 2/14); Ash Wednesday 2/10\nSource: 2027 Meeting Schedule"
+},
+{
+"id": "mtg-2027-02-17-north",
+"type": "meeting",
+"title": "North Sales Meeting – In Person",
+"start": "2027-02-17",
+"end": "2027-02-17",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "Syracuse team\nFocus: March Madness / 2027 New Items, focus on Big Bets\nKey dates: St. Patrick's Day 3/17; March Madness starts mid-March; Easter 3/28\nSource: 2027 Meeting Schedule"
+},
+{
+"id": "mtg-2027-04-21-north",
+"type": "meeting",
+"title": "North Sales Meeting – In Person",
+"start": "2027-04-21",
+"end": "2027-04-21",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "Syracuse team\nFocus: Prep for Peak, Graduation Season, Memorial Day\nKey dates: Cinco de Mayo 5/5; Mother's Day 5/9; graduations; Memorial Day 5/31\nSource: 2027 Meeting Schedule"
+},
+{
+"id": "mtg-2027-05-19-north",
+"type": "meeting",
+"title": "North Sales Meeting – In Person",
+"start": "2027-05-19",
+"end": "2027-05-19",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "Syracuse team\nFocus: Summer Holidays\nKey dates: Memorial Day 5/31; Father's Day 6/20; 4th of July (Sun 7/4)\nSource: 2027 Meeting Schedule"
+},
+{
+"id": "mtg-2027-09-22-north",
+"type": "meeting",
+"title": "North Sales Meeting – In Person",
+"start": "2027-09-22",
+"end": "2027-09-22",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "Syracuse team\nFocus: Holiday\nKey dates: Halloween 10/31; Thanksgiving Eve 11/24 (big bar night); Thanksgiving 11/25; Black Friday\nSource: 2027 Meeting Schedule"
+},
+{
+"id": "mtg-2027-10-20-north",
+"type": "meeting",
+"title": "North Sales Meeting – In Person",
+"start": "2027-10-20",
+"end": "2027-10-20",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "Syracuse team\nFocus: Final Holiday\nKey dates: Thanksgiving 11/25; Christmas 12/25; NYE 12/31\nSchedule listed 10/18 & 10/19; Mike confirmed South Tue 10/19, North Wed 10/20.\nSource: 2027 Meeting Schedule"
 }
 ]
 }
