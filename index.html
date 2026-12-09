@@ -219,6 +219,7 @@ html.print .gut{padding:6px}
  .grid.cmp .off{--c:var(--pto)}
  .grid.cmp .promo{--c:var(--promo)}
  .grid.cmp .more{display:none}
+ .grid.cmp [data-e]{pointer-events:none}
  .grid.cmp .day:not(.out){cursor:pointer}
  .mleg{display:flex;flex-wrap:wrap;gap:6px 14px;margin:12px 4px 0;font-size:13px;color:var(--mute);align-items:center}
  .mleg span{display:inline-flex;align-items:center;gap:6px}
@@ -243,6 +244,15 @@ html.print .gut{padding:6px}
  .it .ev{white-space:normal;font-size:15px}
  .acts .btn{flex:1;min-height:46px}
 }
+[data-e]{cursor:pointer}
+.day [data-e]:hover,.ld [data-e]:hover,.pn .it [data-e]:hover{outline:2px solid var(--c,var(--sky));outline-offset:1px}
+.off .pe:hover,.tag[data-e]:hover{outline:none;text-decoration:underline}
+.evt{color:var(--mute);font-weight:600}
+.evd{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px;margin:6px 0 10px;font-size:15px}
+.evd dt{color:var(--mute)}
+.evd dd{margin:0}
+.evn{border-top:1px solid var(--line);padding-top:10px;color:var(--mute);font-size:14px;line-height:1.5}
+html.print [data-e]{cursor:default}
 </style>
 </head>
 <body>
@@ -323,16 +333,16 @@ const visible=e=>{
 const onDay=(s,all)=>EV.filter(e=>e.start<=s&&(e.end||e.start)>=s&&(all||visible(e))).sort((a,b)=>tmin(a.time)-tmin(b.time)||String(a.title).localeCompare(b.title));
 const dmn=e=>String(e.dm||"").split(",").filter(k=>DMS[k]).map(k=>DMS[k].n);
 const who=e=>e.person?short(e.person):(PR&&st.dms.length===1&&String(e.dm||"")===st.dms[0])?"":dmn(e).map(short).join("/");
-const evLine=e=>`<div class="ev${e.status==="tentative"?" tent":""}" style="--c:var(--${esc(e.type)})" title="${esc(TN[e.type]+": "+(e.time?e.time+" ":"")+e.title+(who(e)?" — "+who(e):""))}">${e.time?`<i>${esc(e.time)}</i> `:""}${esc(e.title)}${who(e)?" · "+esc(who(e)):""}</div>`;
+const evLine=e=>`<div class="ev${e.status==="tentative"?" tent":""}" data-e="${esc(e.id)}" style="--c:var(--${esc(e.type)})" title="${esc(TN[e.type]+": "+(e.time?e.time+" ":"")+e.title+(who(e)?" — "+who(e):""))}">${e.time?`<i>${esc(e.time)}</i> `:""}${esc(e.title)}${who(e)?" · "+esc(who(e)):""}</div>`;
 const dayBits=(s,max)=>{
   const es=onDay(s),hol=es.filter(e=>e.type==="holiday"),bo=es.filter(e=>e.type==="blackout"),pto=es.filter(e=>e.type==="pto"),pr=PR?[]:es.filter(e=>e.type==="promo"&&(e.start===s||(s.slice(8)==="01"&&e.start<s))),rest=es.filter(e=>!["holiday","blackout","pto","promo","drive"].includes(e.type));
   const nm=e=>String(e.title).replace(/ Distribution Drive$/,"");
   const dv=es.filter(e=>e.type==="drive").map(e=>{const en=e.end||e.start;return e.start===s?{...e,title:nm(e)+" drive starts"}:en===s?{...e,title:nm(e)+" drive ends"}:(s.slice(8)==="01"&&e.start<s)?{...e,title:nm(e)+" drive (running)"}:null}).filter(Boolean);
   rest.unshift(...dv);
-  let h=hol.map(e=>`<div class="hol">${esc(e.title)}</div>`).join("");
-  h+=pr.map(e=>`<div class="promo${e.status==="tentative"?" tent":""}" title="${esc(e.title)}">${esc(e.title).replace(/^([^:]{1,24}):/,"$1:<span>")}</span></div>`).join("");
+  let h=hol.map(e=>`<div class="hol" data-e="${esc(e.id)}">${esc(e.title)}</div>`).join("");
+  h+=pr.map(e=>`<div class="promo${e.status==="tentative"?" tent":""}" data-e="${esc(e.id)}" title="${esc(e.title)}">${esc(e.title).replace(/^([^:]{1,24}):/,"$1:<span>")}</span></div>`).join("");
   const shown=max?rest.slice(0,max):rest;h+=shown.map(evLine).join("");
-  if(pto.length){const names=pto.map(e=>short(e.person||e.title)+(e.cover?" ("+String(e.cover).split("/").map(x=>short(x.trim())).join("/")+")":""));h+=`<div class="off"><b>PTO:</b> <span>${esc(max&&names.length>3?names.slice(0,3).join(", ")+" +"+(names.length-3):names.join(", "))}</span></div>`}
+  if(pto.length){const nm=e=>short(e.person||e.title)+(e.cover?" ("+String(e.cover).split("/").map(x=>short(x.trim())).join("/")+")":""),sh=max&&pto.length>3?pto.slice(0,3):pto;h+=`<div class="off"><b>PTO:</b> <span>${sh.map(e=>`<span class="pe" data-e="${esc(e.id)}">${esc(nm(e))}</span>`).join(", ")}${sh.length<pto.length?" +"+(pto.length-sh.length):""}</span></div>`}
   if(max&&rest.length>max)h+=`<div class="more">+${rest.length-max} more</div>`;
   return{h,bo:bo.length?bo:null,any:es.length}};
 const DUTY=["reset","meeting","event","abp","other"];
@@ -382,16 +392,29 @@ function render(){
     for(const w of weeks){h+=gut(w);for(let i=0;i<7;i++){const s=add(w,i);
       if(PR&&s.slice(0,7)!==st.ym){h+=`<div class="day out"><div class="top"><span class="n">${D(s).getUTCDate()}</span></div></div>`;continue}
       const b=dayBits(s,PR||C?0:4),tent=b.bo&&b.bo.every(e=>e.status==="tentative");
-      h+=`<div class="day${s.slice(0,7)!==st.ym?" out":""}${b.bo?" bo":""}${s===todayS&&!PR?" today":""}" data-d="${s}" tabindex="0" aria-label="${fmt(s)}"><div class="top"><span class="n">${D(s).getUTCDate()}</span>${b.bo?`<span class="tag${tent?" tent":""}" title="${esc(b.bo.map(e=>e.title).join("; "))}">No PTO</span>`:""}${(f=>f.length?`<span class="tag cov" title="${esc(f.map(x=>x.msg).join("; "))}">Coverage</span>`:"")(flags(s))}</div>${b.h}</div>`}}
+      h+=`<div class="day${s.slice(0,7)!==st.ym?" out":""}${b.bo?" bo":""}${s===todayS&&!PR?" today":""}" data-d="${s}" tabindex="0" aria-label="${fmt(s)}"><div class="top"><span class="n">${D(s).getUTCDate()}</span>${b.bo?`<span class="tag${tent?" tent":""}" data-e="${esc(b.bo[0].id)}" title="${esc(b.bo.map(e=>e.title).join("; "))}">No PTO</span>`:""}${(f=>f.length?`<span class="tag cov" title="${esc(f.map(x=>x.msg).join("; "))}">Coverage</span>`:"")(flags(s))}</div>${b.h}</div>`}}
     $("main").innerHTML=(PR?pHead(y,m):"")+h+"</div>"+(PR?pFoot(first,last):"")+(C?mLeg():"");$("main").className="";
   }else{
     let h="";for(const w of weeks){const i=weekInfo(w);let days="";
       for(let k=0;k<7;k++){const s=add(w,k);if(s.slice(0,7)!==st.ym)continue;const b=dayBits(s,0);if(!b.any&&!b.h)continue;if(!b.h&&!b.bo)continue;
-        const d=D(s);days+=`<div class="ld" data-d="${s}" tabindex="0"><div class="dd">${DOW[d.getUTCDay()]}<small>${MON[d.getUTCMonth()].slice(0,3)} ${d.getUTCDate()}</small></div><div class="items">${(f=>f.length?f.map(x=>`<div><span class="tag cov">Coverage</span> ${esc(x.msg)}</div>`).join(""):"")(flags(s))}${b.bo?`<div><span class="tag${b.bo.every(e=>e.status==="tentative")?" tent":""}">No PTO</span></div>`:""}${b.h}</div></div>`}
+        const d=D(s);days+=`<div class="ld" data-d="${s}" tabindex="0"><div class="dd">${DOW[d.getUTCDay()]}<small>${MON[d.getUTCMonth()].slice(0,3)} ${d.getUTCDate()}</small></div><div class="items">${(f=>f.length?f.map(x=>`<div><span class="tag cov">Coverage</span> ${esc(x.msg)}</div>`).join(""):"")(flags(s))}${b.bo?`<div><span class="tag${b.bo.every(e=>e.status==="tentative")?" tent":""}" data-e="${esc(b.bo[0].id)}">No PTO</span></div>`:""}${b.h}</div></div>`}
       h+=`<section class="wk"><h3>Week of ${fmt(w).slice(4)}${i?`<small>Period ${i.p} · week ${i.wk} of ${i.of} · Cycle Week ${i.cy}</small>`:""}</h3>${days||`<div class="empty">Nothing scheduled for this filter.</div>`}</section>`}
     $("main").innerHTML=h;$("main").className="list"}
 }
-function openDay(s){
+function openEv(id,s){
+  const e=EV.find(x=>x.id===id);if(!e){if(s)openDay(s);return}
+  const en=e.end||e.start,multi=en!==e.start,i=weekInfo(add(e.start,-D(e.start).getUTCDay()));
+  const rows=[["Type",TN[e.type]||e.type],["When",(multi?`${fmt(e.start)}, ${e.start.slice(0,4)} – ${fmt(en)}, ${en.slice(0,4)}`:`${fmt(e.start)}, ${e.start.slice(0,4)}`)+(e.time?" · "+e.time:"")],
+    ["Period",i?`Period ${i.p} · week ${i.wk} of ${i.of} · Cycle Week ${i.cy}`:""],["DM / team",dmn(e).length?dmn(e).join(" + "):tname(teamOf(e))],
+    ["Person",e.person||""],["Covered by",e.cover||""],["Status",e.status==="tentative"?"Tentative":"Confirmed"]].filter(r=>r[1]);
+  let h=`<h3>${e.time&&!multi?`<span class="evt">${esc(e.time)}</span> `:""}${esc(e.title)}</h3><p class="sub"><span class="dot" style="--c:var(--${esc(e.type)});display:inline-block;margin-right:6px"></span>${esc(TN[e.type]||"")}</p>`;
+  h+=`<dl class="evd">${rows.map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>`;
+  if(e.notes)h+=`<div class="evn">${esc(e.notes).replace(/\n/g,"<br>").replace(/ · /g,"<br>")}</div>`;
+  const day=s||e.start;
+  h+=`<div class="acts">${canEdit?`<button class="btn q" data-edit="${esc(e.id)}">Edit</button>`:""}<button class="btn q" data-day="${day}">See all of ${fmt(day)}</button><button class="btn q" data-close>Close</button></div>`;
+  $("pn").innerHTML=h;$("ov").classList.add("on")}
+let curDay="";
+function openDay(s){curDay=s;
   const es=onDay(s),i=weekInfo(add(s,-D(s).getUTCDay())),hidden=onDay(s,true).length-es.length;
   let h=`<h3>${fmt(s)}, ${s.slice(0,4)}</h3><p class="sub">${i?`Period ${i.p} · week ${i.wk} of ${i.of} · Cycle Week ${i.cy}`:""}${st.dms.length?" · showing "+esc(st.dms.map(k=>DMS[k].n).join(", ")):""}${hidden?` · ${hidden} hidden by filters`:""}</p>`;
   const fl=flags(s);if(fl.length)h+=`<div class="flagbox"><b>Coverage check</b><ul>${fl.map(x=>`<li>${esc(x.msg)}</li>`).join("")}</ul></div>`;
@@ -436,7 +459,8 @@ const close=()=>$("ov").classList.remove("on");
 function showUpd(){const t=meta&&meta.updatedAt;$("upd").innerHTML=t?`<strong>${esc(new Date(t).toLocaleString([], {month:"short",day:"numeric",year:"numeric",hour:"numeric",minute:"2-digit"}))}</strong>Last updated`:`<strong>Not yet</strong>Last updated`}
 if($("logo"))$("logo").src=LOGO;
 $("teams").innerHTML=`<div class="seg"><button data-t="ALL">All</button></div>`+GROUPS.map(([g,ks])=>`<span class="grp"><span class="glbl">${g}</span><div class="seg">${ks.map(k=>`<button data-dm="${k}" aria-label="${esc(DMS[k].n)}"><span class="fl">${esc(DMS[k].n)}</span><span class="fn">${esc(DMS[k].s)}</span></button>`).join("")}</div></span>`).join("");
-document.addEventListener("click",ev=>{const t=ev.target.closest("button,[data-d]");if(!t)return;
+document.addEventListener("click",ev=>{if(!PR){const ee=ev.target.closest("[data-e]");if(ee&&!ev.target.closest("button")){const dd=ee.closest("[data-d]");openEv(ee.dataset.e,dd?dd.dataset.d:(ee.closest("#pn")?curDay:""));return}}const t=ev.target.closest("button,[data-d]");if(!t)return;
+  if(t.dataset.day){openDay(t.dataset.day);return}
   if(t.dataset.t){location.hash=HASH[t.dataset.t];return}
   if(t.dataset.dm){const k=t.dataset.dm,n=st.dms.includes(k)?st.dms.filter(x=>x!==k):[...st.dms,k];location.hash=n.length?n.sort((a,b)=>DMORDER.indexOf(a)-DMORDER.indexOf(b)).join("-"):"all";return}
   if(t.dataset.ty){const k=t.dataset.ty;st.hide=st.hide.includes(k)?st.hide.filter(x=>x!==k):[...st.hide,k];save();render();return}
@@ -445,7 +469,7 @@ document.addEventListener("click",ev=>{const t=ev.target.closest("button,[data-d
   if(t.dataset.new!==undefined){openForm(null,t.dataset.new);return}
   if(t.hasAttribute("data-close")){close();return}
   if(t.dataset.d&&!t.closest("#pn"))openDay(t.dataset.d)});
-document.addEventListener("keydown",ev=>{if(ev.key==="Escape")close();if(ev.key==="Enter"&&ev.target.dataset&&ev.target.dataset.d)openDay(ev.target.dataset.d)});
+document.addEventListener("keydown",ev=>{if(ev.key==="Escape")close();if(ev.key==="Enter"&&ev.target.dataset&&ev.target.dataset.e){const dd=ev.target.closest("[data-d]");openEv(ev.target.dataset.e,dd?dd.dataset.d:"");return}if(ev.key==="Enter"&&ev.target.dataset&&ev.target.dataset.d)openDay(ev.target.dataset.d)});
 $("ov").addEventListener("click",ev=>{if(ev.target.id==="ov")close()});
 const shift=n=>{let[y,m]=st.ym.split("-").map(Number);m+=n;if(m<1){m=12;y--}if(m>12){m=1;y++}const ym=`${y}-${String(m).padStart(2,"0")}`;if(ym>="2026-12"&&ym<="2027-12"){st.ym=ym;render()}};
 $("prev").onclick=()=>shift(-1);$("next").onclick=()=>shift(1);
