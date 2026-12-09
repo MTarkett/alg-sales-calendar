@@ -103,7 +103,7 @@ main{padding:12px max(4vw,16px) 40px}
 .ov{position:fixed;inset:0;background:rgba(5,15,30,.55);display:none;place-items:center;padding:16px;z-index:20}
 .ov.on{display:grid}
 .inframe .ov{place-items:start center}
-.inframe .pn{max-height:min(640px,calc(100% - 32px))}
+.inframe .pn{max-height:640px}
 .pn{background:var(--bg);border-radius:14px;width:min(560px,100%);max-height:calc(100% - 32px);overflow:auto;padding:20px}
 .pn h3{margin:0 0 4px;font-size:22px}
 .pn .sub{color:var(--mute);margin:0 0 12px}
@@ -425,9 +425,14 @@ try{CMPQ.addEventListener("change",()=>render())}catch(e){}
 /* Website build: reads calendar-data.json (or inline window.ALG_CAL_DATA) instead of Claude's database. Read-only. */
 let lastY=0;
 document.addEventListener("click",ev=>{lastY=ev.pageY||0},true);
-const postH=()=>{try{if(parent!==window)parent.postMessage({algCalHeight:Math.ceil(document.documentElement.scrollHeight)},"*")}catch(e){}};
-try{new ResizeObserver(postH).observe(document.body)}catch(e){}
-new MutationObserver(()=>{const o=$("ov");if(o.classList.contains("on")&&parent!==window){const pn=$("pn"),H=document.documentElement.clientHeight;pn.style.marginTop="0px";const ph=pn.offsetHeight;pn.style.marginTop=Math.max(16,Math.min(lastY-160,H-ph-16))+"px"}}).observe($("ov"),{attributes:true,attributeFilter:["class"]});
+/* Report the real content height to the Squarespace page so the frame hugs the calendar (grows and shrinks). */
+let phQ=0;const postH=()=>{if(parent===window||phQ)return;phQ=requestAnimationFrame(()=>{phQ=0;
+  let h=Math.ceil(document.body.getBoundingClientRect().height);
+  if($("ov").classList.contains("on")){const r=$("pn").getBoundingClientRect();h=Math.max(h,Math.ceil(r.bottom+16))}
+  try{parent.postMessage({algCalHeight:h},"*")}catch(e){}})};
+try{const ro=new ResizeObserver(postH);ro.observe(document.body);ro.observe($("pn"))}catch(e){}
+addEventListener("load",postH);
+new MutationObserver(()=>{const o=$("ov");if(o.classList.contains("on")&&parent!==window){$("pn").style.marginTop=Math.max(16,lastY-160)+"px"}postH()}).observe($("ov"),{attributes:true,attributeFilter:["class"]});
 (async()=>{
   if(PR){window.__READY=true;return}
   $("add").hidden=true;
@@ -437,6 +442,7 @@ new MutationObserver(()=>{const o=$("ov");if(o.classList.contains("on")&&parent!
     $("status").textContent="";$("status").className="note";
   }catch(e){$("status").textContent="Calendar entries couldn't load. Refresh the page to try again.";$("status").className="note warn"}
   render();showUpd();postH();
+  new MutationObserver(postH).observe($("main"),{childList:true});
 })();
 }
 </script>
