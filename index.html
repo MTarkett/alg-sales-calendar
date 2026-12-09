@@ -146,6 +146,26 @@ html.print .gut{padding:6px}
 
 @media(max-width:600px){.f{grid-template-columns:minmax(0,1fr)}.nav h2{min-width:0;font-size:19px}.upd{text-align:left}}
 
+
+/* ===== Tablet portrait / narrow embeds (641-1024px): roomier cells, entries wrap to 2 lines ===== */
+@media(min-width:641px) and (max-width:1024px){
+ .band{padding:14px 24px}
+ .bar{padding:10px 24px}
+ main{padding:12px 16px 32px}
+ .grid{grid-template-columns:98px repeat(7,minmax(0,1fr))}
+ .hd{padding:6px 5px}
+ .gut{padding:7px 5px;font-size:12px}
+ .gut b{font-size:16px}
+ .gut .cy{font-size:10.5px;padding:1px 5px;margin-top:5px}
+ .day{min-height:104px;padding:3px 3px 6px}
+ .n{font-size:13.5px;width:24px;height:24px}
+ .tag{font-size:11px;padding:0 3px}
+ .ev,.promo{white-space:normal;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;font-size:12px;line-height:1.25;word-break:break-word}
+ .ev{padding:2px 4px;border-left-width:2px}
+ .hol{font-size:12px}
+ .off{font-size:12px}
+ .pn{width:min(600px,100%)}
+}
 /* ===== Phone layout (website build only; desktop and PDF unchanged) ===== */
 .fn{display:none}
 .mleg{display:none}
