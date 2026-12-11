@@ -1,6 +1,6 @@
 {
 "meta": {
-"updatedAt": "2026-12-11T03:00:00Z",
+"updatedAt": "2026-12-11T03:15:00Z",
 "note": "Exported from the ALG Sales Calendar (all teams)."
 },
 "events": [
@@ -3065,6 +3065,17 @@
 "team": "PC,TC",
 "status": "confirmed",
 "notes": "Schedule lists DMs: Andrew, Bill, Dom. Source: Spring 2027 reset schedule (11/27/26)."
+},
+{
+"id": "promo-wegmans-holiday-2026",
+"type": "promo",
+"title": "Wegmans: Holiday Seasonal Merchandising planner",
+"start": "2026-11-01",
+"end": "2027-01-02",
+"team": "PC,TC,NORTH",
+"dm": "marks,dinardo,barney,nessmiller,nabinger",
+"status": "confirmed",
+"notes": "Wegmans Wine, Liquor & Beer holiday seasonal merchandising planner, 11/1/26 – 1/2/27\n21 display questions (Hot Zone displays, pallets, case stacks, endcaps, Non-Alcohol Destination endcap) plus the NY beer holiday cross-merchandising list.\nInternal: do not share this version with outside personnel.\nSource: Holiday Planner 26 (PDF, 14 pages)"
 }
 ]
 }
