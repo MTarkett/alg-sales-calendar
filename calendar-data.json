@@ -1,6 +1,6 @@
 {
 "meta": {
-"updatedAt": "2026-12-09T20:15:00Z",
+"updatedAt": "2026-12-11T00:00:00Z",
 "note": "Exported from the ALG Sales Calendar (all teams)."
 },
 "events": [
@@ -268,6 +268,16 @@
 "notes": "Focus: 2026 Recap / 2027 Plan / Super Bowl Execution / Valentines\nKey dates: Super Bowl + Valentine's Day (both Sun 2/14); Ash Wednesday 2/10\nSource: 2027 Meeting Schedule"
 },
 {
+"id": "mtg-2027-01-20-north",
+"type": "meeting",
+"title": "North Sales Meeting – In Person",
+"start": "2027-01-20",
+"end": "2027-01-20",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "Syracuse team\nFocus: 2026 Recap / 2027 Plan / Super Bowl Execution / Valentines\nKey dates: Super Bowl + Valentine's Day (both Sun 2/14); Ash Wednesday 2/10\nSource: 2027 Meeting Schedule"
+},
+{
 "id": "mtg-2027-02-16-south",
 "type": "meeting",
 "title": "South Sales Meeting – In Person",
@@ -276,6 +286,16 @@
 "team": "ALL",
 "status": "confirmed",
 "notes": "Focus: March Madness / 2027 New Items, focus on Big Bets\nKey dates: St. Patrick's Day 3/17; March Madness starts mid-March; Easter 3/28\nSource: 2027 Meeting Schedule"
+},
+{
+"id": "mtg-2027-02-17-north",
+"type": "meeting",
+"title": "North Sales Meeting – In Person",
+"start": "2027-02-17",
+"end": "2027-02-17",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "Syracuse team\nFocus: March Madness / 2027 New Items, focus on Big Bets\nKey dates: St. Patrick's Day 3/17; March Madness starts mid-March; Easter 3/28\nSource: 2027 Meeting Schedule"
 },
 {
 "id": "mtg-2027-03-23-combined",
@@ -298,6 +318,16 @@
 "notes": "Focus: Prep for Peak, Graduation Season, Memorial Day\nKey dates: Cinco de Mayo 5/5; Mother's Day 5/9; graduations; Memorial Day 5/31\nSource: 2027 Meeting Schedule"
 },
 {
+"id": "mtg-2027-04-21-north",
+"type": "meeting",
+"title": "North Sales Meeting – In Person",
+"start": "2027-04-21",
+"end": "2027-04-21",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "Syracuse team\nFocus: Prep for Peak, Graduation Season, Memorial Day\nKey dates: Cinco de Mayo 5/5; Mother's Day 5/9; graduations; Memorial Day 5/31\nSource: 2027 Meeting Schedule"
+},
+{
 "id": "mtg-2027-05-18-south",
 "type": "meeting",
 "title": "South Sales Meeting – In Person",
@@ -306,6 +336,16 @@
 "team": "ALL",
 "status": "confirmed",
 "notes": "Focus: Summer Holidays\nKey dates: Memorial Day 5/31; Father's Day 6/20; 4th of July (Sun 7/4)\nSource: 2027 Meeting Schedule"
+},
+{
+"id": "mtg-2027-05-19-north",
+"type": "meeting",
+"title": "North Sales Meeting – In Person",
+"start": "2027-05-19",
+"end": "2027-05-19",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "Syracuse team\nFocus: Summer Holidays\nKey dates: Memorial Day 5/31; Father's Day 6/20; 4th of July (Sun 7/4)\nSource: 2027 Meeting Schedule"
 },
 {
 "id": "mtg-2027-06-22-combined",
@@ -348,6 +388,16 @@
 "notes": "Focus: Holiday\nKey dates: Halloween 10/31; Thanksgiving Eve 11/24 (big bar night); Thanksgiving 11/25; Black Friday\nSource: 2027 Meeting Schedule"
 },
 {
+"id": "mtg-2027-09-22-north",
+"type": "meeting",
+"title": "North Sales Meeting – In Person",
+"start": "2027-09-22",
+"end": "2027-09-22",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "Syracuse team\nFocus: Holiday\nKey dates: Halloween 10/31; Thanksgiving Eve 11/24 (big bar night); Thanksgiving 11/25; Black Friday\nSource: 2027 Meeting Schedule"
+},
+{
 "id": "mtg-2027-10-19-south",
 "type": "meeting",
 "title": "South Sales Meeting – In Person",
@@ -356,6 +406,16 @@
 "team": "ALL",
 "status": "confirmed",
 "notes": "Focus: Final Holiday\nKey dates: Thanksgiving 11/25; Christmas 12/25; NYE 12/31\nSchedule listed 10/18 & 10/19; Mike confirmed South Tue 10/19, North Wed 10/20.\nSource: 2027 Meeting Schedule"
+},
+{
+"id": "mtg-2027-10-20-north",
+"type": "meeting",
+"title": "North Sales Meeting – In Person",
+"start": "2027-10-20",
+"end": "2027-10-20",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "Syracuse team\nFocus: Final Holiday\nKey dates: Thanksgiving 11/25; Christmas 12/25; NYE 12/31\nSchedule listed 10/18 & 10/19; Mike confirmed South Tue 10/19, North Wed 10/20.\nSource: 2027 Meeting Schedule"
 },
 {
 "id": "mtg-2027-11-30-combined",
@@ -816,6 +876,464 @@
 "dm": "nanni"
 },
 {
+"id": "rs-2027-01-19-kwikfill-A0037",
+"type": "reset",
+"title": "Liverpool – Kwik Fill #A0037",
+"start": "2027-01-19",
+"end": "2027-01-19",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "7342 Oswego Rd., Liverpool · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"time": "3rd",
+"dm": "schirtz"
+},
+{
+"id": "rs-2027-01-19-kwikfill-M0365",
+"type": "reset",
+"title": "Baldwinsville – Kwik Fill #M0365",
+"start": "2027-01-19",
+"end": "2027-01-19",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "2371 W. Genesee St., Baldwinsville · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"time": "2nd",
+"dm": "schirtz"
+},
+{
+"id": "rs-2027-01-19-kwikfill-M0368",
+"type": "reset",
+"title": "N. Syracuse – Kwik Fill #M0368",
+"start": "2027-01-19",
+"end": "2027-01-19",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "5919 E. Taft Rd., N. Syracuse · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"time": "4th",
+"dm": "schirtz"
+},
+{
+"id": "rs-2027-01-19-kwikfill-M0377",
+"type": "reset",
+"title": "Skaneateles – Kwik Fill #M0377",
+"start": "2027-01-19",
+"end": "2027-01-19",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "Rt. 20, 797 W. Genesee St., Skaneateles · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"time": "8AM",
+"dm": "schirtz"
+},
+{
+"id": "rs-2027-01-20-kwikfill-A0022",
+"type": "reset",
+"title": "Cicero – Kwik Fill #A0022",
+"start": "2027-01-20",
+"end": "2027-01-20",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "6182 RT 31 Cicero, NY 13039, Cicero · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"time": "4th",
+"dm": "schirtz"
+},
+{
+"id": "rs-2027-01-20-kwikfill-A0062",
+"type": "reset",
+"title": "Syracuse – Kwik Fill #A0062",
+"start": "2027-01-20",
+"end": "2027-01-20",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "6254 Thompson Rd., Syracuse · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"time": "3rd",
+"dm": "schirtz"
+},
+{
+"id": "rs-2027-01-20-kwikfill-A0066",
+"type": "reset",
+"title": "E. Syracuse – Kwik Fill #A0066",
+"start": "2027-01-20",
+"end": "2027-01-20",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "6315 Fly Road, E. Syracuse · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"time": "2nd",
+"dm": "schirtz"
+},
+{
+"id": "rs-2027-01-20-kwikfill-M0366",
+"type": "reset",
+"title": "Cicero – Kwik Fill #M0366",
+"start": "2027-01-20",
+"end": "2027-01-20",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "5812 Route 31, P.O. Box 1297, Cicero · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"time": "5th",
+"dm": "schirtz"
+},
+{
+"id": "rs-2027-01-20-kwikfill-M0367",
+"type": "reset",
+"title": "E. Syracuse – Kwik Fill #M0367",
+"start": "2027-01-20",
+"end": "2027-01-20",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "7872 Manlius Center, E. Syracuse · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"time": "8AM",
+"dm": "schirtz"
+},
+{
+"id": "rs-2027-01-21-kwikfill-10",
+"type": "reset",
+"title": "Fulton – Kwik Fill #10",
+"start": "2027-01-21",
+"end": "2027-01-21",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "2718 State Rte 3, Fulton · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"time": "11AM",
+"dm": "nabinger"
+},
+{
+"id": "rs-2027-01-21-kwikfill-400",
+"type": "reset",
+"title": "Mexico – Kwik Fill #400",
+"start": "2027-01-21",
+"end": "2027-01-21",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "3307 Main Street, Mexico · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"time": "8AM",
+"dm": "nabinger"
+},
+{
+"id": "rs-2027-02-04-pilotflyingj-380",
+"type": "reset",
+"title": "Liverpool – Pilot Flying J #380",
+"start": "2027-02-04",
+"end": "2027-02-04",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "107 7th North Street, Liverpool · Soda · Source: Spring 2027 reset schedule (12/10/26), Sheehan tab",
+"dm": "schirtz"
+},
+{
+"id": "rs-2027-02-08-familydollar-10092",
+"type": "reset",
+"title": "Syracuse – Family Dollar #10092",
+"start": "2027-02-08",
+"end": "2027-02-08",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "2318 W. Genessee St., Syracuse · Beer · Schedule note: TJS · Source: Spring 2027 reset schedule (12/10/26), Sheehan tab",
+"dm": "schirtz"
+},
+{
+"id": "rs-2027-02-08-familydollar-10194",
+"type": "reset",
+"title": "Elmira – Family Dollar #10194",
+"start": "2027-02-08",
+"end": "2027-02-08",
+"team": "PC",
+"status": "confirmed",
+"notes": "100 West Chemung Place, Elmira · Beer · No DM assigned on schedule · Source: Spring 2027 reset schedule (12/10/26)",
+"time": "9AM"
+},
+{
+"id": "rs-2027-02-08-familydollar-10514",
+"type": "reset",
+"title": "Binghamton – Family Dollar #10514",
+"start": "2027-02-08",
+"end": "2027-02-08",
+"team": "BING",
+"status": "confirmed",
+"notes": "412 Chenango Street, Binghamton · Beer · Source: Spring 2027 reset schedule (12/10/26)",
+"time": "3rd",
+"dm": "nanni"
+},
+{
+"id": "rs-2027-02-08-familydollar-11818",
+"type": "reset",
+"title": "Syracuse – Family Dollar #11818",
+"start": "2027-02-08",
+"end": "2027-02-08",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "3822 South Salina Street, Syracuse · Beer · Schedule note: TJS · Source: Spring 2027 reset schedule (12/10/26), Sheehan tab",
+"dm": "schirtz"
+},
+{
+"id": "rs-2027-02-08-familydollar-12282",
+"type": "reset",
+"title": "Jordan – Family Dollar #12282",
+"start": "2027-02-08",
+"end": "2027-02-08",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "9 Mechanic Street, Jordan · Beer · Schedule note: ALG · Source: Spring 2027 reset schedule (12/10/26), Sheehan tab",
+"dm": "schirtz"
+},
+{
+"id": "rs-2027-02-08-familydollar-12507",
+"type": "reset",
+"title": "Williamstown – Family Dollar #12507",
+"start": "2027-02-08",
+"end": "2027-02-08",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "518 STATE ROUTE 13, Williamstown · Beer · Source: Spring 2027 reset schedule (12/10/26), Sheehan tab",
+"dm": "nabinger"
+},
+{
+"id": "rs-2027-02-08-familydollar-1877",
+"type": "reset",
+"title": "Binghamton – Family Dollar #1877",
+"start": "2027-02-08",
+"end": "2027-02-08",
+"team": "BING",
+"status": "confirmed",
+"notes": "457 COURT ST, Binghamton · Beer · Source: Spring 2027 reset schedule (12/10/26)",
+"time": "4th",
+"dm": "nanni"
+},
+{
+"id": "rs-2027-02-08-familydollar-2398",
+"type": "reset",
+"title": "East Syracuse – Family Dollar #2398",
+"start": "2027-02-08",
+"end": "2027-02-08",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "300 West Manilus St., East Syracuse · Beer · Schedule note: ALG · Source: Spring 2027 reset schedule (12/10/26), Sheehan tab",
+"dm": "schirtz"
+},
+{
+"id": "rs-2027-02-08-familydollar-3392",
+"type": "reset",
+"title": "Elmira – Family Dollar #3392",
+"start": "2027-02-08",
+"end": "2027-02-08",
+"team": "PC",
+"status": "confirmed",
+"notes": "322 William St, Elmira · Beer · No DM assigned on schedule · Source: Spring 2027 reset schedule (12/10/26)",
+"time": "3rd"
+},
+{
+"id": "rs-2027-02-08-familydollar-3617",
+"type": "reset",
+"title": "Pulaski – Family Dollar #3617",
+"start": "2027-02-08",
+"end": "2027-02-08",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "3822 Rome Rd., Pulaski · Beer · Source: Spring 2027 reset schedule (12/10/26), Sheehan tab",
+"dm": "nabinger"
+},
+{
+"id": "rs-2027-02-08-familydollar-3819",
+"type": "reset",
+"title": "Binghamton – Family Dollar #3819",
+"start": "2027-02-08",
+"end": "2027-02-08",
+"team": "BING",
+"status": "confirmed",
+"notes": "1173 Vestal Ave, Binghamton · Beer · Source: Spring 2027 reset schedule (12/10/26)",
+"time": "9AM",
+"dm": "nanni"
+},
+{
+"id": "rs-2027-02-08-familydollar-4058",
+"type": "reset",
+"title": "Syracuse – Family Dollar #4058",
+"start": "2027-02-08",
+"end": "2027-02-08",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "3120 James St., Syracuse · Beer · Schedule note: TJS · Source: Spring 2027 reset schedule (12/10/26), Sheehan tab",
+"dm": "schirtz"
+},
+{
+"id": "rs-2027-02-08-familydollar-4484",
+"type": "reset",
+"title": "Baldwinsville – Family Dollar #4484",
+"start": "2027-02-08",
+"end": "2027-02-08",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "2264 Downer Street Road, Baldwinsville · Beer · Schedule note: ALG · Source: Spring 2027 reset schedule (12/10/26), Sheehan tab",
+"dm": "schirtz"
+},
+{
+"id": "rs-2027-02-08-familydollar-4999",
+"type": "reset",
+"title": "N Syracuse – Family Dollar #4999",
+"start": "2027-02-08",
+"end": "2027-02-08",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "628 S MAIN ST, N Syracuse · Beer · Schedule note: ALG · Source: Spring 2027 reset schedule (12/10/26), Sheehan tab",
+"dm": "schirtz"
+},
+{
+"id": "rs-2027-02-08-familydollar-5066",
+"type": "reset",
+"title": "Elmira – Family Dollar #5066",
+"start": "2027-02-08",
+"end": "2027-02-08",
+"team": "PC",
+"status": "confirmed",
+"notes": "1141 BROADWAY ST, Elmira · Beer · No DM assigned on schedule · Source: Spring 2027 reset schedule (12/10/26)",
+"time": "2nd"
+},
+{
+"id": "rs-2027-02-08-familydollar-5071",
+"type": "reset",
+"title": "Syracuse – Family Dollar #5071",
+"start": "2027-02-08",
+"end": "2027-02-08",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "945 South Salina Street, Syracuse · Beer · Schedule note: TJS · Source: Spring 2027 reset schedule (12/10/26), Sheehan tab",
+"dm": "schirtz"
+},
+{
+"id": "rs-2027-02-08-familydollar-5096",
+"type": "reset",
+"title": "Syracuse – Family Dollar #5096",
+"start": "2027-02-08",
+"end": "2027-02-08",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "441 W ONONDAGA ST, Syracuse · Beer · Schedule note: TJS · Source: Spring 2027 reset schedule (12/10/26), Sheehan tab",
+"dm": "schirtz"
+},
+{
+"id": "rs-2027-02-08-familydollar-8307",
+"type": "reset",
+"title": "Syracuse – Family Dollar #8307",
+"start": "2027-02-08",
+"end": "2027-02-08",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "1915 Erie Boulevard East, Syracuse · Beer · Schedule note: ALG · Source: Spring 2027 reset schedule (12/10/26), Sheehan tab",
+"dm": "schirtz"
+},
+{
+"id": "rs-2027-02-08-familydollar-9038",
+"type": "reset",
+"title": "Syracuse – Family Dollar #9038",
+"start": "2027-02-08",
+"end": "2027-02-08",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "1701 North Salina Street, Syracuse · Beer · Schedule note: TJS · Source: Spring 2027 reset schedule (12/10/26), Sheehan tab",
+"dm": "schirtz"
+},
+{
+"id": "rs-2027-02-08-familydollar-9060",
+"type": "reset",
+"title": "Binghamton – Family Dollar #9060",
+"start": "2027-02-08",
+"end": "2027-02-08",
+"team": "BING",
+"status": "confirmed",
+"notes": "56 Main St, Binghamton · Beer · Source: Spring 2027 reset schedule (12/10/26)",
+"time": "2nd",
+"dm": "nanni"
+},
+{
+"id": "rs-2027-02-09-familydollar-10249",
+"type": "reset",
+"title": "Harpursville – Family Dollar #10249",
+"start": "2027-02-09",
+"end": "2027-02-09",
+"team": "BING",
+"status": "confirmed",
+"notes": "3605 New York State Rt 79, Harpursville · Beer · Source: Spring 2027 reset schedule (12/10/26)",
+"time": "9AM",
+"dm": "nanni"
+},
+{
+"id": "rs-2027-02-09-familydollar-2730",
+"type": "reset",
+"title": "Fulton – Family Dollar #2730",
+"start": "2027-02-09",
+"end": "2027-02-09",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "368 W 1ST ST S, Fulton · Beer · Source: Spring 2027 reset schedule (12/10/26), Sheehan tab",
+"dm": "nabinger"
+},
+{
+"id": "rs-2027-02-09-familydollar-4036",
+"type": "reset",
+"title": "Phoenix – Family Dollar #4036",
+"start": "2027-02-09",
+"end": "2027-02-09",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "219 COUNTY ROUTE 57, Phoenix · Beer · Source: Spring 2027 reset schedule (12/10/26), Sheehan tab",
+"dm": "nabinger"
+},
+{
+"id": "rs-2027-02-09-familydollar-4631",
+"type": "reset",
+"title": "Corning – Family Dollar #4631",
+"start": "2027-02-09",
+"end": "2027-02-09",
+"team": "PC",
+"status": "confirmed",
+"notes": "326 Park Ave, Corning · Beer · No DM assigned on schedule · Source: Spring 2027 reset schedule (12/10/26)",
+"time": "2nd"
+},
+{
+"id": "rs-2027-02-09-familydollar-5204",
+"type": "reset",
+"title": "Horseheads – Family Dollar #5204",
+"start": "2027-02-09",
+"end": "2027-02-09",
+"team": "PC",
+"status": "confirmed",
+"notes": "1020 CENTER ST STE 8, Horseheads · Beer · No DM assigned on schedule · Source: Spring 2027 reset schedule (12/10/26)",
+"time": "9AM"
+},
+{
+"id": "rs-2027-02-09-familydollar-7929",
+"type": "reset",
+"title": "Deposit – Family Dollar #7929",
+"start": "2027-02-09",
+"end": "2027-02-09",
+"team": "BING",
+"status": "confirmed",
+"notes": "417 State Highway 10, Deposit · Beer · Source: Spring 2027 reset schedule (12/10/26)",
+"time": "2nd",
+"dm": "nanni"
+},
+{
+"id": "rs-2027-02-10-familydollar-3202",
+"type": "reset",
+"title": "Bath – Family Dollar #3202",
+"start": "2027-02-10",
+"end": "2027-02-10",
+"team": "PC",
+"status": "confirmed",
+"notes": "328 W WASHINGTON ST, Bath · Beer · No DM assigned on schedule · Source: Spring 2027 reset schedule (12/10/26)",
+"time": "9AM"
+},
+{
+"id": "rs-2027-02-10-familydollar-9039",
+"type": "reset",
+"title": "Newark Valley – Family Dollar #9039",
+"start": "2027-02-10",
+"end": "2027-02-10",
+"team": "BING",
+"status": "confirmed",
+"notes": "25 North Main St, Newark Valley · Beer · Source: Spring 2027 reset schedule (12/10/26)",
+"time": "9AM",
+"dm": "nanni"
+},
+{
 "id": "rs-2027-02-15-7elevenspeed-35122",
 "type": "reset",
 "title": "Elmira Heights – 7 Eleven/Speedway #35122",
@@ -1019,6 +1537,54 @@
 "dm": "dinardo"
 },
 {
+"id": "rs-2027-03-08-7elevenspeed-40130",
+"type": "reset",
+"title": "Liverpool – 7 Eleven / Speedway #40130",
+"start": "2027-03-08",
+"end": "2027-03-08",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "5136 W Taft Rd, Liverpool · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"time": "11AM",
+"dm": "schirtz"
+},
+{
+"id": "rs-2027-03-08-7elevenspeed-40426",
+"type": "reset",
+"title": "Liverpool – 7 Eleven / Speedway #40426",
+"start": "2027-03-08",
+"end": "2027-03-08",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "4744 Buckley Rd, Liverpool · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"time": "10AM",
+"dm": "schirtz"
+},
+{
+"id": "rs-2027-03-08-7elevenspeed-7601",
+"type": "reset",
+"title": "Liverpool – 7 Eleven / Speedway #7601",
+"start": "2027-03-08",
+"end": "2027-03-08",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "7369 Oswego Road, Liverpool · Beer · Store ID 44900 · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"time": "12PM",
+"dm": "schirtz"
+},
+{
+"id": "rs-2027-03-08-7elevenspeed-7670",
+"type": "reset",
+"title": "Liverpool – 7 Eleven / Speedway #7670",
+"start": "2027-03-08",
+"end": "2027-03-08",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "1075 7Th North Street, Liverpool · Beer · Store ID 44935 · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"time": "8AM",
+"dm": "schirtz"
+},
+{
 "id": "rs-2027-03-08-7elevenspeed-9909",
 "type": "reset",
 "title": "Endicott – 7 Eleven/Speedway #9909",
@@ -1041,6 +1607,42 @@
 "notes": "1015 Union Center Maine H, Endicott · Beer · Source: Spring 2027 reset schedule (11/27/26)",
 "time": "8AM",
 "dm": "nanni"
+},
+{
+"id": "rs-2027-03-09-7eleven-35213",
+"type": "reset",
+"title": "N Syracuse – 7 Eleven #35213",
+"start": "2027-03-09",
+"end": "2027-03-09",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "123 N. MAIN STREET, N Syracuse · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"time": "1PM",
+"dm": "schirtz"
+},
+{
+"id": "rs-2027-03-09-7elevenspeed-40215",
+"type": "reset",
+"title": "Syracuse – 7 Eleven / Speedway #40215",
+"start": "2027-03-09",
+"end": "2027-03-09",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "1000 W Genesee St, Syracuse · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"time": "11AM",
+"dm": "schirtz"
+},
+{
+"id": "rs-2027-03-09-7elevenspeed-7869",
+"type": "reset",
+"title": "Baldwinsville – 7 Eleven / Speedway #7869",
+"start": "2027-03-09",
+"end": "2027-03-09",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "2211 Downer St Rd, Baldwinsville · Beer · Store ID 45053 · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"time": "8AM",
+"dm": "schirtz"
 },
 {
 "id": "rs-2027-03-09-7elevenspeed-9913",
@@ -1079,6 +1681,30 @@
 "dm": "nanni"
 },
 {
+"id": "rs-2027-03-10-7elevenspeed-7646",
+"type": "reset",
+"title": "Camillus – 7 Eleven / Speedway #7646",
+"start": "2027-03-10",
+"end": "2027-03-10",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "5323 W Genesee St, Camillus · Beer · Store ID 46896 · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"time": "11AM",
+"dm": "schirtz"
+},
+{
+"id": "rs-2027-03-10-7elevenspeed-7702",
+"type": "reset",
+"title": "Camillus – 7 Eleven / Speedway #7702",
+"start": "2027-03-10",
+"end": "2027-03-10",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "2053 W Genesee Tpke, Camillus · Store ID 44962 · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"time": "9:30AM",
+"dm": "schirtz"
+},
+{
 "id": "rs-2027-03-10-7elevenspeed-7725",
 "type": "reset",
 "title": "Binghamton – 7 Eleven/Speedway #7725",
@@ -1103,6 +1729,30 @@
 "dm": "nanni"
 },
 {
+"id": "rs-2027-03-10-7elevenspeed-9938",
+"type": "reset",
+"title": "Marcellus – 7 Eleven / Speedway #9938",
+"start": "2027-03-10",
+"end": "2027-03-10",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "2545 Pleasant Valley Road, Marcellus · Beer · Store ID 45115 · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"time": "8AM",
+"dm": "schirtz"
+},
+{
+"id": "rs-2027-03-11-7elevenspeed-7683",
+"type": "reset",
+"title": "Bridgeport – 7 Eleven / Speedway #7683",
+"start": "2027-03-11",
+"end": "2027-03-11",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "8018 Route 31, Bridgeport · Beer · Store ID 44946 · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"time": "11AM",
+"dm": "schirtz"
+},
+{
 "id": "rs-2027-03-11-7elevenspeed-7688",
 "type": "reset",
 "title": "Sanitaria Springs – 7 Eleven/Speedway #7688",
@@ -1115,6 +1765,30 @@
 "dm": "nanni"
 },
 {
+"id": "rs-2027-03-11-7elevenspeed-7732",
+"type": "reset",
+"title": "Cicero – 7 Eleven / Speedway #7732",
+"start": "2027-03-11",
+"end": "2027-03-11",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "5895 State Rt 31, Cicero · Store ID 44981 · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"time": "10AM",
+"dm": "schirtz"
+},
+{
+"id": "rs-2027-03-11-7elevenspeed-7741",
+"type": "reset",
+"title": "Cicero – 7 Eleven / Speedway #7741",
+"start": "2027-03-11",
+"end": "2027-03-11",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "7961 Brewerton Road, Cicero · Beer · Store ID 44989 · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"time": "8AM",
+"dm": "schirtz"
+},
+{
 "id": "rs-2027-03-11-7elevenspeed-9941",
 "type": "reset",
 "title": "Windsor – 7 Eleven/Speedway #9941",
@@ -1125,6 +1799,18 @@
 "notes": "16 North Road, Windsor · Beer · Source: Spring 2027 reset schedule (11/27/26)",
 "time": "8AM",
 "dm": "nanni"
+},
+{
+"id": "rs-2027-03-15-7elevenspeed-40141",
+"type": "reset",
+"title": "Manlius – 7 Eleven / Speedway #40141",
+"start": "2027-03-15",
+"end": "2027-03-15",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "101 Fayette St, Manlius · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"time": "8AM",
+"dm": "schirtz"
 },
 {
 "id": "rs-2027-03-15-7elevenspeed-7726",
@@ -1163,6 +1849,30 @@
 "dm": "barney"
 },
 {
+"id": "rs-2027-03-15-7elevenspeed-9981",
+"type": "reset",
+"title": "Fayetteville – 7 Eleven / Speedway #9981",
+"start": "2027-03-15",
+"end": "2027-03-15",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "224 W Genesee St, Fayetteville · Store ID 45153 · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"time": "8:30AM",
+"dm": "schirtz"
+},
+{
+"id": "rs-2027-03-15-7elevenspeed-9982",
+"type": "reset",
+"title": "Syracuse – 7 Eleven / Speedway #9982",
+"start": "2027-03-15",
+"end": "2027-03-15",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "357 Nottingham Road, Syracuse · Beer · Store ID 45154 · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"time": "10:30AM",
+"dm": "schirtz"
+},
+{
 "id": "rs-2027-03-15-cvs-502",
 "type": "reset",
 "title": "Ithaca – CVS #502",
@@ -1199,6 +1909,30 @@
 "dm": "barney"
 },
 {
+"id": "rs-2027-03-16-7elevenspeed-35213",
+"type": "reset",
+"title": "Syracuse – 7 Eleven / Speedway #35213",
+"start": "2027-03-16",
+"end": "2027-03-16",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "123 N Main St, Syracuse · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"time": "11AM",
+"dm": "schirtz"
+},
+{
+"id": "rs-2027-03-16-7elevenspeed-40198",
+"type": "reset",
+"title": "Syracuse – 7 Eleven / Speedway #40198",
+"start": "2027-03-16",
+"end": "2027-03-16",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "971 E Brighton Ave, Syracuse · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"time": "10AM",
+"dm": "schirtz"
+},
+{
 "id": "rs-2027-03-16-7elevenspeed-7656",
 "type": "reset",
 "title": "Johnson City – 7 Eleven/Speedway #7656",
@@ -1209,6 +1943,18 @@
 "notes": "709 Harry L Dr, Johnson City · Beer · Source: Spring 2027 reset schedule (11/27/26)",
 "time": "8AM",
 "dm": "nanni"
+},
+{
+"id": "rs-2027-03-16-7elevenspeed-9935",
+"type": "reset",
+"title": "Syracuse – 7 Eleven / Speedway #9935",
+"start": "2027-03-16",
+"end": "2027-03-16",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "6589 Thompson Rd, Syracuse · Beer · Store ID 45113 · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"time": "8AM",
+"dm": "schirtz"
 },
 {
 "id": "rs-2027-03-16-anabi7eleven-35251",
@@ -1283,6 +2029,30 @@
 "dm": "nanni"
 },
 {
+"id": "rs-2027-03-17-7elevenspeed-9934",
+"type": "reset",
+"title": "Mattydale – 7 Eleven / Speedway #9934",
+"start": "2027-03-17",
+"end": "2027-03-17",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "2723 Brewerton Road, Mattydale · Store ID 45112 · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"time": "8AM",
+"dm": "schirtz"
+},
+{
+"id": "rs-2027-03-17-7elevenspeed-9947",
+"type": "reset",
+"title": "East Syracuse – 7 Eleven / Speedway #9947",
+"start": "2027-03-17",
+"end": "2027-03-17",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "6396 East Molloy Road, East Syracuse · Beer · Store ID 45124 · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"time": "10AM",
+"dm": "schirtz"
+},
+{
 "id": "rs-2027-03-17-anabi7eleven-35261",
 "type": "reset",
 "title": "Cortland – Anabi 7-Eleven #35261",
@@ -1317,6 +2087,42 @@
 "notes": "13 PORT WATSON ST, Cortland · Beer · Source: Spring 2027 reset schedule (11/27/26)",
 "time": "3rd",
 "dm": "barney"
+},
+{
+"id": "rs-2027-03-18-7elevenspeed-7625",
+"type": "reset",
+"title": "Syracuse – 7 Eleven / Speedway #7625",
+"start": "2027-03-18",
+"end": "2027-03-18",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "3060 Court St, Syracuse · Beer · Store ID 44904 · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"time": "11AM",
+"dm": "schirtz"
+},
+{
+"id": "rs-2027-03-18-7elevenspeed-7748",
+"type": "reset",
+"title": "Syracuse – 7 Eleven / Speedway #7748",
+"start": "2027-03-18",
+"end": "2027-03-18",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "6020 S Salina St, Syracuse · Beer · Store ID 44995 · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"time": "8AM",
+"dm": "schirtz"
+},
+{
+"id": "rs-2027-03-18-7elevenspeed-9906",
+"type": "reset",
+"title": "Syracuse – 7 Eleven / Speedway #9906",
+"start": "2027-03-18",
+"end": "2027-03-18",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "3300 Erie Blvd East, Syracuse · Beer · Store ID 45089 · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"time": "9AM",
+"dm": "schirtz"
 },
 {
 "id": "rs-2027-03-18-7elevenspeed-9950",
@@ -1377,6 +2183,42 @@
 "notes": "7774 Ny-434, Apalachin · Beer · Source: Spring 2027 reset schedule (11/27/26)",
 "time": "8AM",
 "dm": "nanni"
+},
+{
+"id": "rs-2027-03-22-deltasonic-827",
+"type": "reset",
+"title": "Syracuse – Delta Sonic #827",
+"start": "2027-03-22",
+"end": "2027-03-22",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "3439 ERIE BLVD E, Syracuse · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"time": "3rd",
+"dm": "schirtz"
+},
+{
+"id": "rs-2027-03-22-deltasonic-830",
+"type": "reset",
+"title": "N Syracuse – Delta Sonic #830",
+"start": "2027-03-22",
+"end": "2027-03-22",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "3720 BREWERTON ROAD, N Syracuse · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"time": "2nd",
+"dm": "schirtz"
+},
+{
+"id": "rs-2027-03-22-deltasonic-833",
+"type": "reset",
+"title": "Fairmount – Delta Sonic #833",
+"start": "2027-03-22",
+"end": "2027-03-22",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "3328 W GENESEE ST, Fairmount · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"time": "8AM",
+"dm": "schirtz"
 },
 {
 "id": "rs-2027-03-23-7elevenspeed-9931",
@@ -1463,582 +2305,16 @@
 "dm": "nanni"
 },
 {
-"id": "rs-wegmans-2027-01-11-pc",
+"id": "rs-2027-03-29-circlek-4707602",
 "type": "reset",
-"title": "Wegmans Beer reset (week of)",
-"start": "2027-01-11",
-"end": "2027-01-15",
-"team": "PC,TC",
-"status": "confirmed",
-"notes": "Schedule lists DMs: Andrew, Bill, Dom. Source: Spring 2027 reset schedule (11/27/26)."
-},
-{
-"id": "rs-wegmans-2027-03-08-pc",
-"type": "reset",
-"title": "Wegmans Beer reset (week of)",
-"start": "2027-03-08",
-"end": "2027-03-12",
-"team": "PC,TC",
-"status": "confirmed",
-"notes": "Schedule lists DMs: Andrew, Bill, Dom. Source: Spring 2027 reset schedule (11/27/26)."
-},
-{
-"id": "rs-wegmans-2027-08-09-pc",
-"type": "reset",
-"title": "Wegmans Beer reset (week of)",
-"start": "2027-08-09",
-"end": "2027-08-13",
-"team": "PC,TC",
-"status": "confirmed",
-"notes": "Schedule lists DMs: Andrew, Bill, Dom. Source: Spring 2027 reset schedule (11/27/26)."
-},
-{
-"id": "mtg-2027-01-20-north",
-"type": "meeting",
-"title": "North Sales Meeting – In Person",
-"start": "2027-01-20",
-"end": "2027-01-20",
+"title": "Constantia – Circle K #4707602",
+"start": "2027-03-29",
+"end": "2027-03-29",
 "team": "NORTH",
 "status": "confirmed",
-"notes": "Syracuse team\nFocus: 2026 Recap / 2027 Plan / Super Bowl Execution / Valentines\nKey dates: Super Bowl + Valentine's Day (both Sun 2/14); Ash Wednesday 2/10\nSource: 2027 Meeting Schedule"
-},
-{
-"id": "mtg-2027-02-17-north",
-"type": "meeting",
-"title": "North Sales Meeting – In Person",
-"start": "2027-02-17",
-"end": "2027-02-17",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "Syracuse team\nFocus: March Madness / 2027 New Items, focus on Big Bets\nKey dates: St. Patrick's Day 3/17; March Madness starts mid-March; Easter 3/28\nSource: 2027 Meeting Schedule"
-},
-{
-"id": "mtg-2027-04-21-north",
-"type": "meeting",
-"title": "North Sales Meeting – In Person",
-"start": "2027-04-21",
-"end": "2027-04-21",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "Syracuse team\nFocus: Prep for Peak, Graduation Season, Memorial Day\nKey dates: Cinco de Mayo 5/5; Mother's Day 5/9; graduations; Memorial Day 5/31\nSource: 2027 Meeting Schedule"
-},
-{
-"id": "mtg-2027-05-19-north",
-"type": "meeting",
-"title": "North Sales Meeting – In Person",
-"start": "2027-05-19",
-"end": "2027-05-19",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "Syracuse team\nFocus: Summer Holidays\nKey dates: Memorial Day 5/31; Father's Day 6/20; 4th of July (Sun 7/4)\nSource: 2027 Meeting Schedule"
-},
-{
-"id": "mtg-2027-09-22-north",
-"type": "meeting",
-"title": "North Sales Meeting – In Person",
-"start": "2027-09-22",
-"end": "2027-09-22",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "Syracuse team\nFocus: Holiday\nKey dates: Halloween 10/31; Thanksgiving Eve 11/24 (big bar night); Thanksgiving 11/25; Black Friday\nSource: 2027 Meeting Schedule"
-},
-{
-"id": "mtg-2027-10-20-north",
-"type": "meeting",
-"title": "North Sales Meeting – In Person",
-"start": "2027-10-20",
-"end": "2027-10-20",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "Syracuse team\nFocus: Final Holiday\nKey dates: Thanksgiving 11/25; Christmas 12/25; NYE 12/31\nSchedule listed 10/18 & 10/19; Mike confirmed South Tue 10/19, North Wed 10/20.\nSource: 2027 Meeting Schedule"
-},
-{
-"id": "rs-wegmans-2027-01-11-north",
-"type": "reset",
-"title": "Wegmans Beer reset (week of)",
-"start": "2027-01-11",
-"end": "2027-01-15",
-"team": "NORTH",
-"dm": "nessmiller,nabinger",
-"status": "confirmed",
-"notes": "Schedule lists DMs: Nessmiller + Nabinger. Source: Spring 2027 reset schedule (11/27/26), Sheehan tab."
-},
-{
-"id": "rs-2027-01-19-kwikfill-M0377",
-"type": "reset",
-"title": "Skaneateles – Kwik Fill #M0377",
-"start": "2027-01-19",
-"end": "2027-01-19",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "Rt. 20, 797 W. Genesee St., Skaneateles · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
-"time": "8AM",
-"dm": "schirtz"
-},
-{
-"id": "rs-2027-01-19-kwikfill-M0365",
-"type": "reset",
-"title": "Baldwinsville – Kwik Fill #M0365",
-"start": "2027-01-19",
-"end": "2027-01-19",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "2371 W. Genesee St., Baldwinsville · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
-"time": "2nd",
-"dm": "schirtz"
-},
-{
-"id": "rs-2027-01-19-kwikfill-A0037",
-"type": "reset",
-"title": "Liverpool – Kwik Fill #A0037",
-"start": "2027-01-19",
-"end": "2027-01-19",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "7342 Oswego Rd., Liverpool · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
-"time": "3rd",
-"dm": "schirtz"
-},
-{
-"id": "rs-2027-01-19-kwikfill-M0368",
-"type": "reset",
-"title": "N. Syracuse – Kwik Fill #M0368",
-"start": "2027-01-19",
-"end": "2027-01-19",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "5919 E. Taft Rd., N. Syracuse · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
-"time": "4th",
-"dm": "schirtz"
-},
-{
-"id": "rs-2027-01-20-kwikfill-M0367",
-"type": "reset",
-"title": "E. Syracuse – Kwik Fill #M0367",
-"start": "2027-01-20",
-"end": "2027-01-20",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "7872 Manlius Center, E. Syracuse · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
-"time": "8AM",
-"dm": "schirtz"
-},
-{
-"id": "rs-2027-01-20-kwikfill-A0066",
-"type": "reset",
-"title": "E. Syracuse – Kwik Fill #A0066",
-"start": "2027-01-20",
-"end": "2027-01-20",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "6315 Fly Road, E. Syracuse · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
-"time": "2nd",
-"dm": "schirtz"
-},
-{
-"id": "rs-2027-01-20-kwikfill-A0062",
-"type": "reset",
-"title": "Syracuse – Kwik Fill #A0062",
-"start": "2027-01-20",
-"end": "2027-01-20",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "6254 Thompson Rd., Syracuse · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
-"time": "3rd",
-"dm": "schirtz"
-},
-{
-"id": "rs-2027-01-20-kwikfill-A0022",
-"type": "reset",
-"title": "Cicero – Kwik Fill #A0022",
-"start": "2027-01-20",
-"end": "2027-01-20",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "6182 RT 31 Cicero, NY 13039, Cicero · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
-"time": "4th",
-"dm": "schirtz"
-},
-{
-"id": "rs-2027-01-20-kwikfill-M0366",
-"type": "reset",
-"title": "Cicero – Kwik Fill #M0366",
-"start": "2027-01-20",
-"end": "2027-01-20",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "5812 Route 31, P.O. Box 1297, Cicero · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
-"time": "5th",
-"dm": "schirtz"
-},
-{
-"id": "rs-2027-01-21-kwikfill-400",
-"type": "reset",
-"title": "Mexico – Kwik Fill #400",
-"start": "2027-01-21",
-"end": "2027-01-21",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "3307 Main Street, Mexico · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"notes": "1403 State Route 49, Constantia · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
 "time": "8AM",
 "dm": "nabinger"
-},
-{
-"id": "rs-2027-01-21-kwikfill-10",
-"type": "reset",
-"title": "Fulton – Kwik Fill #10",
-"start": "2027-01-21",
-"end": "2027-01-21",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "2718 State Rte 3, Fulton · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
-"time": "11AM",
-"dm": "nabinger"
-},
-{
-"id": "rs-2027-02-04-pilotflyingj-380",
-"type": "reset",
-"title": "Liverpool – Pilot Flying J #380",
-"start": "2027-02-04",
-"end": "2027-02-04",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "107 7th North Street, Liverpool · Soda · No DM assigned on schedule · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab"
-},
-{
-"id": "rs-wegmans-2027-03-08-north",
-"type": "reset",
-"title": "Wegmans Beer reset (week of)",
-"start": "2027-03-08",
-"end": "2027-03-12",
-"team": "NORTH",
-"dm": "nessmiller,nabinger",
-"status": "confirmed",
-"notes": "Schedule lists DMs: Nessmiller + Nabinger. Source: Spring 2027 reset schedule (11/27/26), Sheehan tab."
-},
-{
-"id": "rs-2027-03-08-7elevenspeed-7670",
-"type": "reset",
-"title": "Liverpool – 7 Eleven / Speedway #7670",
-"start": "2027-03-08",
-"end": "2027-03-08",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "1075 7Th North Street, Liverpool · Beer · Store ID 44935 · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
-"time": "8AM",
-"dm": "schirtz"
-},
-{
-"id": "rs-2027-03-08-7elevenspeed-40426",
-"type": "reset",
-"title": "Liverpool – 7 Eleven / Speedway #40426",
-"start": "2027-03-08",
-"end": "2027-03-08",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "4744 Buckley Rd, Liverpool · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
-"time": "10AM",
-"dm": "schirtz"
-},
-{
-"id": "rs-2027-03-08-7elevenspeed-40130",
-"type": "reset",
-"title": "Liverpool – 7 Eleven / Speedway #40130",
-"start": "2027-03-08",
-"end": "2027-03-08",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "5136 W Taft Rd, Liverpool · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
-"time": "11AM",
-"dm": "schirtz"
-},
-{
-"id": "rs-2027-03-08-7elevenspeed-7601",
-"type": "reset",
-"title": "Liverpool – 7 Eleven / Speedway #7601",
-"start": "2027-03-08",
-"end": "2027-03-08",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "7369 Oswego Road, Liverpool · Beer · Store ID 44900 · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
-"time": "12PM",
-"dm": "schirtz"
-},
-{
-"id": "rs-2027-03-09-7elevenspeed-7869",
-"type": "reset",
-"title": "Baldwinsville – 7 Eleven / Speedway #7869",
-"start": "2027-03-09",
-"end": "2027-03-09",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "2211 Downer St Rd, Baldwinsville · Beer · Store ID 45053 · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
-"time": "8AM",
-"dm": "schirtz"
-},
-{
-"id": "rs-2027-03-09-7elevenspeed-40215",
-"type": "reset",
-"title": "Syracuse – 7 Eleven / Speedway #40215",
-"start": "2027-03-09",
-"end": "2027-03-09",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "1000 W Genesee St, Syracuse · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
-"time": "11AM",
-"dm": "schirtz"
-},
-{
-"id": "rs-2027-03-09-7eleven-35213",
-"type": "reset",
-"title": "N Syracuse – 7 Eleven #35213",
-"start": "2027-03-09",
-"end": "2027-03-09",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "123 N. MAIN STREET, N Syracuse · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
-"time": "1PM",
-"dm": "schirtz"
-},
-{
-"id": "rs-2027-03-10-7elevenspeed-9938",
-"type": "reset",
-"title": "Marcellus – 7 Eleven / Speedway #9938",
-"start": "2027-03-10",
-"end": "2027-03-10",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "2545 Pleasant Valley Road, Marcellus · Beer · Store ID 45115 · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
-"time": "8AM",
-"dm": "schirtz"
-},
-{
-"id": "rs-2027-03-10-7elevenspeed-7702",
-"type": "reset",
-"title": "Camillus – 7 Eleven / Speedway #7702",
-"start": "2027-03-10",
-"end": "2027-03-10",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "2053 W Genesee Tpke, Camillus · Store ID 44962 · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
-"time": "9:30AM",
-"dm": "schirtz"
-},
-{
-"id": "rs-2027-03-10-7elevenspeed-7646",
-"type": "reset",
-"title": "Camillus – 7 Eleven / Speedway #7646",
-"start": "2027-03-10",
-"end": "2027-03-10",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "5323 W Genesee St, Camillus · Beer · Store ID 46896 · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
-"time": "11AM",
-"dm": "schirtz"
-},
-{
-"id": "rs-2027-03-11-7elevenspeed-7741",
-"type": "reset",
-"title": "Cicero – 7 Eleven / Speedway #7741",
-"start": "2027-03-11",
-"end": "2027-03-11",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "7961 Brewerton Road, Cicero · Beer · Store ID 44989 · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
-"time": "8AM",
-"dm": "schirtz"
-},
-{
-"id": "rs-2027-03-11-7elevenspeed-7732",
-"type": "reset",
-"title": "Cicero – 7 Eleven / Speedway #7732",
-"start": "2027-03-11",
-"end": "2027-03-11",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "5895 State Rt 31, Cicero · Store ID 44981 · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
-"time": "10AM",
-"dm": "schirtz"
-},
-{
-"id": "rs-2027-03-11-7elevenspeed-7683",
-"type": "reset",
-"title": "Bridgeport – 7 Eleven / Speedway #7683",
-"start": "2027-03-11",
-"end": "2027-03-11",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "8018 Route 31, Bridgeport · Beer · Store ID 44946 · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
-"time": "11AM",
-"dm": "schirtz"
-},
-{
-"id": "rs-2027-03-15-7elevenspeed-40141",
-"type": "reset",
-"title": "Manlius – 7 Eleven / Speedway #40141",
-"start": "2027-03-15",
-"end": "2027-03-15",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "101 Fayette St, Manlius · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
-"time": "8AM",
-"dm": "schirtz"
-},
-{
-"id": "rs-2027-03-15-7elevenspeed-9981",
-"type": "reset",
-"title": "Fayetteville – 7 Eleven / Speedway #9981",
-"start": "2027-03-15",
-"end": "2027-03-15",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "224 W Genesee St, Fayetteville · Store ID 45153 · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
-"time": "8:30AM",
-"dm": "schirtz"
-},
-{
-"id": "rs-2027-03-15-7elevenspeed-9982",
-"type": "reset",
-"title": "Syracuse – 7 Eleven / Speedway #9982",
-"start": "2027-03-15",
-"end": "2027-03-15",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "357 Nottingham Road, Syracuse · Beer · Store ID 45154 · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
-"time": "10:30AM",
-"dm": "schirtz"
-},
-{
-"id": "rs-2027-03-16-7elevenspeed-9935",
-"type": "reset",
-"title": "Syracuse – 7 Eleven / Speedway #9935",
-"start": "2027-03-16",
-"end": "2027-03-16",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "6589 Thompson Rd, Syracuse · Beer · Store ID 45113 · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
-"time": "8AM",
-"dm": "schirtz"
-},
-{
-"id": "rs-2027-03-16-7elevenspeed-40198",
-"type": "reset",
-"title": "Syracuse – 7 Eleven / Speedway #40198",
-"start": "2027-03-16",
-"end": "2027-03-16",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "971 E Brighton Ave, Syracuse · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
-"time": "10AM",
-"dm": "schirtz"
-},
-{
-"id": "rs-2027-03-16-7elevenspeed-35213",
-"type": "reset",
-"title": "Syracuse – 7 Eleven / Speedway #35213",
-"start": "2027-03-16",
-"end": "2027-03-16",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "123 N Main St, Syracuse · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
-"time": "11AM",
-"dm": "schirtz"
-},
-{
-"id": "rs-2027-03-17-7elevenspeed-9934",
-"type": "reset",
-"title": "Mattydale – 7 Eleven / Speedway #9934",
-"start": "2027-03-17",
-"end": "2027-03-17",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "2723 Brewerton Road, Mattydale · Store ID 45112 · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
-"time": "8AM",
-"dm": "schirtz"
-},
-{
-"id": "rs-2027-03-17-7elevenspeed-9947",
-"type": "reset",
-"title": "East Syracuse – 7 Eleven / Speedway #9947",
-"start": "2027-03-17",
-"end": "2027-03-17",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "6396 East Molloy Road, East Syracuse · Beer · Store ID 45124 · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
-"time": "10AM",
-"dm": "schirtz"
-},
-{
-"id": "rs-2027-03-18-7elevenspeed-7748",
-"type": "reset",
-"title": "Syracuse – 7 Eleven / Speedway #7748",
-"start": "2027-03-18",
-"end": "2027-03-18",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "6020 S Salina St, Syracuse · Beer · Store ID 44995 · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
-"time": "8AM",
-"dm": "schirtz"
-},
-{
-"id": "rs-2027-03-18-7elevenspeed-9906",
-"type": "reset",
-"title": "Syracuse – 7 Eleven / Speedway #9906",
-"start": "2027-03-18",
-"end": "2027-03-18",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "3300 Erie Blvd East, Syracuse · Beer · Store ID 45089 · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
-"time": "9AM",
-"dm": "schirtz"
-},
-{
-"id": "rs-2027-03-18-7elevenspeed-7625",
-"type": "reset",
-"title": "Syracuse – 7 Eleven / Speedway #7625",
-"start": "2027-03-18",
-"end": "2027-03-18",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "3060 Court St, Syracuse · Beer · Store ID 44904 · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
-"time": "11AM",
-"dm": "schirtz"
-},
-{
-"id": "rs-2027-03-22-deltasonic-833",
-"type": "reset",
-"title": "Fairmount – Delta Sonic #833",
-"start": "2027-03-22",
-"end": "2027-03-22",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "3328 W GENESEE ST, Fairmount · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
-"time": "8AM",
-"dm": "schirtz"
-},
-{
-"id": "rs-2027-03-22-deltasonic-830",
-"type": "reset",
-"title": "N Syracuse – Delta Sonic #830",
-"start": "2027-03-22",
-"end": "2027-03-22",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "3720 BREWERTON ROAD, N Syracuse · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
-"time": "2nd",
-"dm": "schirtz"
-},
-{
-"id": "rs-2027-03-22-deltasonic-827",
-"type": "reset",
-"title": "Syracuse – Delta Sonic #827",
-"start": "2027-03-22",
-"end": "2027-03-22",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "3439 ERIE BLVD E, Syracuse · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
-"time": "3rd",
-"dm": "schirtz"
 },
 {
 "id": "rs-2027-03-29-circlek-4707612",
@@ -2065,18 +2341,6 @@
 "dm": "schirtz"
 },
 {
-"id": "rs-2027-03-29-circlek-4707602",
-"type": "reset",
-"title": "Constantia – Circle K #4707602",
-"start": "2027-03-29",
-"end": "2027-03-29",
-"team": "NORTH",
-"status": "confirmed",
-"notes": "1403 State Route 49, Constantia · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
-"time": "8AM",
-"dm": "nabinger"
-},
-{
 "id": "rs-2027-03-29-circlek-4707626",
 "type": "reset",
 "title": "Phoenix – Circle K #4707626",
@@ -2086,6 +2350,18 @@
 "status": "confirmed",
 "notes": "485 Main St, Phoenix · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
 "time": "2nd",
+"dm": "nabinger"
+},
+{
+"id": "rs-2027-03-30-circlek-4707608",
+"type": "reset",
+"title": "Williamstown – Circle K #4707608",
+"start": "2027-03-30",
+"end": "2027-03-30",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "461 State Route 13, Williamstown · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"time": "8AM",
 "dm": "nabinger"
 },
 {
@@ -2113,16 +2389,16 @@
 "dm": "schirtz"
 },
 {
-"id": "rs-2027-03-30-circlek-4707608",
+"id": "rs-2027-03-31-circlek-4707618",
 "type": "reset",
-"title": "Williamstown – Circle K #4707608",
-"start": "2027-03-30",
-"end": "2027-03-30",
+"title": "East Syracuse – Circle K #4707618",
+"start": "2027-03-31",
+"end": "2027-03-31",
 "team": "NORTH",
 "status": "confirmed",
-"notes": "461 State Route 13, Williamstown · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
-"time": "8AM",
-"dm": "nabinger"
+"notes": "6392 E Taft Rd, East Syracuse · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"time": "3rd",
+"dm": "schirtz"
 },
 {
 "id": "rs-2027-03-31-circlek-4707631",
@@ -2149,15 +2425,63 @@
 "dm": "schirtz"
 },
 {
-"id": "rs-2027-03-31-circlek-4707618",
+"id": "rs-2027-03-31-dandy-33",
 "type": "reset",
-"title": "East Syracuse – Circle K #4707618",
+"title": "Slaterville – Dandy #33",
 "start": "2027-03-31",
 "end": "2027-03-31",
+"team": "TC",
+"status": "confirmed",
+"notes": "2688 SLATERVILLE ROAD, Slaterville · Beer · Source: Spring 2027 reset schedule (12/10/26)",
+"time": "Following",
+"dm": "barney"
+},
+{
+"id": "rs-2027-03-31-dandy-47",
+"type": "reset",
+"title": "Freeville – Dandy #47",
+"start": "2027-03-31",
+"end": "2027-03-31",
+"team": "TC",
+"status": "confirmed",
+"notes": "781 FALL CREEK ROAD, Freeville · Beer · Schedule note: Team #2 · Source: Spring 2027 reset schedule (12/10/26)",
+"time": "9AM",
+"dm": "barney"
+},
+{
+"id": "rs-2027-03-31-dandy-71",
+"type": "reset",
+"title": "Pine Valley – Dandy #71",
+"start": "2027-03-31",
+"end": "2027-03-31",
+"team": "PC",
+"status": "confirmed",
+"notes": "3564 WATKINS ROAD, Pine Valley · Beer · Schedule note: Team #1 · Source: Spring 2027 reset schedule (12/10/26)",
+"time": "9AM",
+"dm": "marks"
+},
+{
+"id": "rs-2027-03-31-dandy-75",
+"type": "reset",
+"title": "Beaver Dams – Dandy #75",
+"start": "2027-03-31",
+"end": "2027-03-31",
+"team": "PC",
+"status": "confirmed",
+"notes": "179 STATE RT. 414, Beaver Dams · Beer · Source: Spring 2027 reset schedule (12/10/26)",
+"time": "Following",
+"dm": "marks"
+},
+{
+"id": "rs-2027-04-01-circlek-4707619",
+"type": "reset",
+"title": "Cicero – Circle K #4707619",
+"start": "2027-04-01",
+"end": "2027-04-01",
 "team": "NORTH",
 "status": "confirmed",
-"notes": "6392 E Taft Rd, East Syracuse · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
-"time": "3rd",
+"notes": "6406 State Route 31, Cicero · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"time": "2nd",
 "dm": "schirtz"
 },
 {
@@ -2173,16 +2497,76 @@
 "dm": "schirtz"
 },
 {
-"id": "rs-2027-04-01-circlek-4707619",
+"id": "rs-2027-04-01-dandy-24",
 "type": "reset",
-"title": "Cicero – Circle K #4707619",
+"title": "Elmira – Dandy #24",
 "start": "2027-04-01",
 "end": "2027-04-01",
-"team": "NORTH",
+"team": "PC",
 "status": "confirmed",
-"notes": "6406 State Route 31, Cicero · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
-"time": "2nd",
-"dm": "schirtz"
+"notes": "908 E. CHURCH STREET, Elmira · Beer · Schedule note: Team #1 · Source: Spring 2027 reset schedule (12/10/26)",
+"time": "9AM",
+"dm": "marks"
+},
+{
+"id": "rs-2027-04-01-dandy-52",
+"type": "reset",
+"title": "East Corning – Dandy #52",
+"start": "2027-04-01",
+"end": "2027-04-01",
+"team": "PC",
+"status": "confirmed",
+"notes": "11979 E. CORNING ROAD, East Corning · Beer · Schedule note: Team #2 · Source: Spring 2027 reset schedule (12/10/26)",
+"time": "9AM",
+"dm": "dinardo"
+},
+{
+"id": "rs-2027-04-01-dandy-57",
+"type": "reset",
+"title": "Horseheads – Dandy #57",
+"start": "2027-04-01",
+"end": "2027-04-01",
+"team": "PC",
+"status": "confirmed",
+"notes": "104 WYGANT ROAD, Horseheads · Beer · Source: Spring 2027 reset schedule (12/10/26)",
+"time": "Following",
+"dm": "marks"
+},
+{
+"id": "rs-2027-04-01-dandy-63",
+"type": "reset",
+"title": "Elmira Heights – Dandy #63",
+"start": "2027-04-01",
+"end": "2027-04-01",
+"team": "PC",
+"status": "confirmed",
+"notes": "1769 GRAND CENTRAL AVE, Elmira Heights · Beer · Source: Spring 2027 reset schedule (12/10/26)",
+"time": "Following",
+"dm": "marks"
+},
+{
+"id": "rs-2027-04-01-dandy-64",
+"type": "reset",
+"title": "Corning – Dandy #64",
+"start": "2027-04-01",
+"end": "2027-04-01",
+"team": "PC",
+"status": "confirmed",
+"notes": "48 DENISON PARKWAY W., Corning · Beer · Source: Spring 2027 reset schedule (12/10/26)",
+"time": "Following",
+"dm": "dinardo"
+},
+{
+"id": "rs-2027-04-01-dandy-84",
+"type": "reset",
+"title": "Corning – Dandy #84",
+"start": "2027-04-01",
+"end": "2027-04-01",
+"team": "PC",
+"status": "confirmed",
+"notes": "137 E. PULTNEY ST, Corning · Beer · Source: Spring 2027 reset schedule (12/10/26)",
+"time": "Following",
+"dm": "dinardo"
 },
 {
 "id": "rs-2027-04-02-cvs-7617",
@@ -2197,6 +2581,198 @@
 "dm": "schirtz"
 },
 {
+"id": "rs-2027-04-02-dandy-10",
+"type": "reset",
+"title": "Chemung – Dandy #10",
+"start": "2027-04-02",
+"end": "2027-04-02",
+"team": "PC",
+"status": "confirmed",
+"notes": "5268 COUNTY ROAD 60, Chemung · Beer · Schedule note: Team #1 · Source: Spring 2027 reset schedule (12/10/26)",
+"time": "9AM",
+"dm": "marks"
+},
+{
+"id": "rs-2027-04-02-dandy-11",
+"type": "reset",
+"title": "Big Flats – Dandy #11",
+"start": "2027-04-02",
+"end": "2027-04-02",
+"team": "PC",
+"status": "confirmed",
+"notes": "318 RT 352, Big Flats · Beer · Schedule note: Team #2 · Source: Spring 2027 reset schedule (12/10/26)",
+"time": "9AM",
+"dm": "dinardo"
+},
+{
+"id": "rs-2027-04-02-dandy-68",
+"type": "reset",
+"title": "Horseheads – Dandy #68",
+"start": "2027-04-02",
+"end": "2027-04-02",
+"team": "PC",
+"status": "confirmed",
+"notes": "1073 COUNTY ROUTE 64, Horseheads · Beer · Source: Spring 2027 reset schedule (12/10/26)",
+"time": "Following",
+"dm": "dinardo"
+},
+{
+"id": "rs-2027-04-02-dandy-79",
+"type": "reset",
+"title": "Waverly – Dandy #79",
+"start": "2027-04-02",
+"end": "2027-04-02",
+"team": "PC",
+"status": "confirmed",
+"notes": "452 CHEMUNG ST, Waverly · Beer · Source: Spring 2027 reset schedule (12/10/26)",
+"time": "Following",
+"dm": "marks"
+},
+{
+"id": "rs-2027-04-07-dandy-14",
+"type": "reset",
+"title": "Nichols – Dandy #14",
+"start": "2027-04-07",
+"end": "2027-04-07",
+"team": "BING",
+"status": "confirmed",
+"notes": "814 WEST RIVER ROAD, Nichols · Beer · Source: Spring 2027 reset schedule (12/10/26)",
+"time": "Following",
+"dm": "nanni"
+},
+{
+"id": "rs-2027-04-07-dandy-26",
+"type": "reset",
+"title": "Wellsburg – Dandy #26",
+"start": "2027-04-07",
+"end": "2027-04-07",
+"team": "PC",
+"status": "confirmed",
+"notes": "10 MAIN STREET, Wellsburg · Beer · Schedule note: Team #2 · Source: Spring 2027 reset schedule (12/10/26)",
+"time": "9AM",
+"dm": "marks"
+},
+{
+"id": "rs-2027-04-07-dandy-30",
+"type": "reset",
+"title": "Van Etten – Dandy #30",
+"start": "2027-04-07",
+"end": "2027-04-07",
+"team": "BING",
+"status": "confirmed",
+"notes": "4 GEE STREET, Van Etten · Beer · Source: Spring 2027 reset schedule (12/10/26)",
+"time": "9AM",
+"dm": "nanni"
+},
+{
+"id": "rs-2027-04-07-dandy-35",
+"type": "reset",
+"title": "Painted Post – Dandy #35",
+"start": "2027-04-07",
+"end": "2027-04-07",
+"team": "PC",
+"status": "confirmed",
+"notes": "304 S. HAMILTON ST, Painted Post · Beer · Source: Spring 2027 reset schedule (12/10/26)",
+"time": "Following",
+"dm": "dinardo"
+},
+{
+"id": "rs-2027-04-07-dandy-53",
+"type": "reset",
+"title": "Candor – Dandy #53",
+"start": "2027-04-07",
+"end": "2027-04-07",
+"team": "BING",
+"status": "confirmed",
+"notes": "2 OWEGO ROAD, Candor · Beer · Source: Spring 2027 reset schedule (12/10/26)",
+"time": "Following",
+"dm": "nanni"
+},
+{
+"id": "rs-2027-04-07-dandy-58",
+"type": "reset",
+"title": "Campbell – Dandy #58",
+"start": "2027-04-07",
+"end": "2027-04-07",
+"team": "PC",
+"status": "confirmed",
+"notes": "8708 MAIN ST, Campbell · Beer · Schedule note: Team #1 · Source: Spring 2027 reset schedule (12/10/26)",
+"time": "9AM",
+"dm": "dinardo"
+},
+{
+"id": "rs-2027-04-07-dandy-89",
+"type": "reset",
+"title": "Pine City – Dandy #89",
+"start": "2027-04-07",
+"end": "2027-04-07",
+"team": "PC",
+"status": "confirmed",
+"notes": "1156 BROADWAY ST, Pine City · Beer · Source: Spring 2027 reset schedule (12/10/26)",
+"time": "Following",
+"dm": "marks"
+},
+{
+"id": "rs-2027-04-08-dandy-31",
+"type": "reset",
+"title": "Cayuta – Dandy #31",
+"start": "2027-04-08",
+"end": "2027-04-08",
+"team": "PC",
+"status": "confirmed",
+"notes": "6034 STATE RT 13, Cayuta · Beer · Source: Spring 2027 reset schedule (12/10/26)",
+"time": "Following",
+"dm": "marks"
+},
+{
+"id": "rs-2027-04-08-dandy-34",
+"type": "reset",
+"title": "Breesport – Dandy #34",
+"start": "2027-04-08",
+"end": "2027-04-08",
+"team": "PC",
+"status": "confirmed",
+"notes": "630 MAIN ST., Breesport · Beer · Source: Spring 2027 reset schedule (12/10/26)",
+"time": "Following",
+"dm": "marks"
+},
+{
+"id": "rs-2027-04-08-dandy-38",
+"type": "reset",
+"title": "Odessa – Dandy #38",
+"start": "2027-04-08",
+"end": "2027-04-08",
+"team": "PC",
+"status": "confirmed",
+"notes": "102 E. MAIN ST., Odessa · Beer · Schedule note: Team #1 · Source: Spring 2027 reset schedule (12/10/26)",
+"time": "9AM",
+"dm": "marks"
+},
+{
+"id": "rs-2027-04-08-dandy-77",
+"type": "reset",
+"title": "Enfield – Dandy #77",
+"start": "2027-04-08",
+"end": "2027-04-08",
+"team": "TC",
+"status": "confirmed",
+"notes": "2102 MECKLENBURG RD, Enfield · Beer · Schedule note: Team #2 · Source: Spring 2027 reset schedule (12/10/26)",
+"time": "9AM",
+"dm": "barney"
+},
+{
+"id": "rs-2027-04-08-dandy-82",
+"type": "reset",
+"title": "Ithaca Petes – Dandy #82",
+"start": "2027-04-08",
+"end": "2027-04-08",
+"team": "TC",
+"status": "confirmed",
+"notes": "805 W. BUFFALO ST., Ithaca Petes · Beer · Source: Spring 2027 reset schedule (12/10/26)",
+"time": "Following",
+"dm": "barney"
+},
+{
 "id": "rs-2027-04-09-cvs-5024",
 "type": "reset",
 "title": "Skaneateles – CVS #5024",
@@ -2209,16 +2785,61 @@
 "dm": "schirtz"
 },
 {
-"id": "rs-2027-04-19-walmart-5242",
+"id": "rs-2027-04-09-dandy-49",
 "type": "reset",
-"title": "Cicero – Walmart #5242",
-"start": "2027-04-19",
-"end": "2027-04-19",
+"title": "Burdett – Dandy #49",
+"start": "2027-04-09",
+"end": "2027-04-09",
+"team": "PC",
+"status": "confirmed",
+"notes": "4083 LAKE AVE., Burdett · Beer · Schedule note: Team #1 · Source: Spring 2027 reset schedule (12/10/26)",
+"time": "9AM",
+"dm": "marks"
+},
+{
+"id": "rs-2027-04-09-dandy-55",
+"type": "reset",
+"title": "Hector – Dandy #55",
+"start": "2027-04-09",
+"end": "2027-04-09",
+"team": "PC",
+"status": "confirmed",
+"notes": "NYS ROUTE 414, Hector · Beer · Source: Spring 2027 reset schedule (12/10/26)",
+"time": "Following",
+"dm": "marks"
+},
+{
+"id": "rs-2027-04-11-deltasonic-827",
+"type": "reset",
+"title": "Dewitt – Delta Sonic #827",
+"start": "2027-04-11",
+"end": "2027-04-11",
 "team": "NORTH",
 "status": "confirmed",
-"notes": "8064 BREWERTON RD, Cicero · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
-"time": "8AM",
-"dm": "nessmiller"
+"notes": "3449 ERIE BLVD EAST, Dewitt · Soda · Schedule note: Sunday? · No DM assigned on schedule · Source: Spring 2027 reset schedule (12/10/26), Sheehan tab",
+"time": "8AM"
+},
+{
+"id": "rs-2027-04-11-deltasonic-830",
+"type": "reset",
+"title": "N Syracuse – Delta Sonic #830",
+"start": "2027-04-11",
+"end": "2027-04-11",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "3720 BREWERTON ROAD, N Syracuse · Soda · Schedule note: Sunday? · No DM assigned on schedule · Source: Spring 2027 reset schedule (12/10/26), Sheehan tab",
+"time": "2nd"
+},
+{
+"id": "rs-2027-04-12-deltasonic-833",
+"type": "reset",
+"title": "Fairmount – Delta Sonic #833",
+"start": "2027-04-12",
+"end": "2027-04-12",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "3328 W GENESSEE ST, Fairmount · Soda · No DM assigned on schedule · Source: Spring 2027 reset schedule (12/10/26), Sheehan tab",
+"time": "8AM"
 },
 {
 "id": "rs-2027-04-19-walmart-1831",
@@ -2245,14 +2866,14 @@
 "dm": "nabinger"
 },
 {
-"id": "rs-2027-04-20-walmart-2581",
+"id": "rs-2027-04-19-walmart-5242",
 "type": "reset",
-"title": "Camillus – Walmart #2581",
-"start": "2027-04-20",
-"end": "2027-04-20",
+"title": "Cicero – Walmart #5242",
+"start": "2027-04-19",
+"end": "2027-04-19",
 "team": "NORTH",
 "status": "confirmed",
-"notes": "5399 W GENESEE ST, Camillus · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"notes": "8064 BREWERTON RD, Cicero · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
 "time": "8AM",
 "dm": "nessmiller"
 },
@@ -2266,6 +2887,18 @@
 "status": "confirmed",
 "notes": "6438 BASILE ROWE, East Syracuse · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
 "time": "2nd",
+"dm": "nessmiller"
+},
+{
+"id": "rs-2027-04-20-walmart-2581",
+"type": "reset",
+"title": "Camillus – Walmart #2581",
+"start": "2027-04-20",
+"end": "2027-04-20",
+"team": "NORTH",
+"status": "confirmed",
+"notes": "5399 W GENESEE ST, Camillus · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
+"time": "8AM",
 "dm": "nessmiller"
 },
 {
@@ -2293,6 +2926,48 @@
 "dm": "nabinger"
 },
 {
+"id": "rs-wegmans-2027-01-11-north",
+"type": "reset",
+"title": "Wegmans Beer reset (week of)",
+"start": "2027-01-11",
+"end": "2027-01-15",
+"team": "NORTH",
+"dm": "nessmiller,nabinger",
+"status": "confirmed",
+"notes": "Schedule lists DMs: Nessmiller + Nabinger. Source: Spring 2027 reset schedule (11/27/26), Sheehan tab."
+},
+{
+"id": "rs-wegmans-2027-01-11-pc",
+"type": "reset",
+"title": "Wegmans Beer reset (week of)",
+"start": "2027-01-11",
+"end": "2027-01-15",
+"team": "PC,TC",
+"status": "confirmed",
+"notes": "Schedule lists DMs: Andrew, Bill, Dom. Source: Spring 2027 reset schedule (11/27/26)."
+},
+{
+"id": "rs-wegmans-2027-03-08-north",
+"type": "reset",
+"title": "Wegmans Beer reset (week of)",
+"start": "2027-03-08",
+"end": "2027-03-12",
+"team": "NORTH",
+"dm": "nessmiller,nabinger",
+"status": "confirmed",
+"notes": "Schedule lists DMs: Nessmiller + Nabinger. Source: Spring 2027 reset schedule (11/27/26), Sheehan tab."
+},
+{
+"id": "rs-wegmans-2027-03-08-pc",
+"type": "reset",
+"title": "Wegmans Beer reset (week of)",
+"start": "2027-03-08",
+"end": "2027-03-12",
+"team": "PC,TC",
+"status": "confirmed",
+"notes": "Schedule lists DMs: Andrew, Bill, Dom. Source: Spring 2027 reset schedule (11/27/26)."
+},
+{
 "id": "rs-wegmans-2027-08-09-north",
 "type": "reset",
 "title": "Wegmans Beer reset (week of)",
@@ -2302,6 +2977,16 @@
 "dm": "nessmiller,nabinger",
 "status": "confirmed",
 "notes": "Schedule lists DMs: Nessmiller + Nabinger. Source: Spring 2027 reset schedule (11/27/26), Sheehan tab."
+},
+{
+"id": "rs-wegmans-2027-08-09-pc",
+"type": "reset",
+"title": "Wegmans Beer reset (week of)",
+"start": "2027-08-09",
+"end": "2027-08-13",
+"team": "PC,TC",
+"status": "confirmed",
+"notes": "Schedule lists DMs: Andrew, Bill, Dom. Source: Spring 2027 reset schedule (11/27/26)."
 }
 ]
 }
