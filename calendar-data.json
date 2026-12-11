@@ -1,6 +1,6 @@
 {
 "meta": {
-"updatedAt": "2026-12-11T00:00:00Z",
+"updatedAt": "2026-12-11T03:00:00Z",
 "note": "Exported from the ALG Sales Calendar (all teams)."
 },
 "events": [
@@ -436,7 +436,13 @@
 "team": "PC,BING",
 "dm": "marks,krenner",
 "status": "confirmed",
-"notes": "Weis Markets KDP ad, 12/3–12/9\n1. CSD .5L 6pk – B2G2F\n2. CSD 2-Liter – B2G2F\n3. Polar 1L Single-M – $1.00\n4. Polar 12oz 12pk-M – 2/$12\nSource: KDP Q4 Priorities – Weis (Dec–Feb)"
+"notes": "Weis Markets KDP ad, 12/3–12/9\n1. CSD .5L 6pk – B2G2F\n2. CSD 2-Liter – B2G2F\n3. Polar 1L Single-M – $1.00\n4. Polar 12oz 12pk-M – 2/$12\nSource: KDP Q4 Priorities – Weis (Dec–Feb)",
+"files": [
+{
+"name": "Weis KDP Q4 Priorities (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/weis-kdp-q4-priorities-2027.pdf"
+}
+]
 },
 {
 "id": "promo-weis-kdp-2026-12-10",
@@ -447,7 +453,13 @@
 "team": "PC,BING",
 "dm": "marks,krenner",
 "status": "confirmed",
-"notes": "Weis Markets KDP ad, 12/10–12/16\n1. CSD .5L 6pk – B2G2F\n2. CSD 2-Liter – B2G2F\n3. Polar 1L Single-M – $1.00\n4. Polar 12oz 12pk-M – 2/$12\nSource: KDP Q4 Priorities – Weis (Dec–Feb)"
+"notes": "Weis Markets KDP ad, 12/10–12/16\n1. CSD .5L 6pk – B2G2F\n2. CSD 2-Liter – B2G2F\n3. Polar 1L Single-M – $1.00\n4. Polar 12oz 12pk-M – 2/$12\nSource: KDP Q4 Priorities – Weis (Dec–Feb)",
+"files": [
+{
+"name": "Weis KDP Q4 Priorities (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/weis-kdp-q4-priorities-2027.pdf"
+}
+]
 },
 {
 "id": "promo-weis-kdp-2026-12-17",
@@ -458,7 +470,13 @@
 "team": "PC,BING",
 "dm": "marks,krenner",
 "status": "confirmed",
-"notes": "Weis Markets KDP ad, 12/17–12/26 (per updated KDP sheet; overlaps the 12/24 ad)\n1. CSD .5L 6pk – B2G2F\n2. CSD 12oz 24pk – $10.99\n3. Snapple 16oz 12pk – B2G1F\n4. CSD 2-Liter – B2G2F\n5. Polar 1L Single-M – $1.00\n6. Polar 12oz 12pk-M – 2/$12\nSource: KDP Q4 Priorities – Weis (Dec 3 – Mar 3, updated sheet)"
+"notes": "Weis Markets KDP ad, 12/17–12/26 (per updated KDP sheet; overlaps the 12/24 ad)\n1. CSD .5L 6pk – B2G2F\n2. CSD 12oz 24pk – $10.99\n3. Snapple 16oz 12pk – B2G1F\n4. CSD 2-Liter – B2G2F\n5. Polar 1L Single-M – $1.00\n6. Polar 12oz 12pk-M – 2/$12\nSource: KDP Q4 Priorities – Weis (Dec 3 – Mar 3, updated sheet)",
+"files": [
+{
+"name": "Weis KDP Q4 Priorities (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/weis-kdp-q4-priorities-2027.pdf"
+}
+]
 },
 {
 "id": "promo-weis-kdp-2026-12-24",
@@ -469,7 +487,13 @@
 "team": "PC,BING",
 "dm": "marks,krenner",
 "status": "confirmed",
-"notes": "Weis Markets KDP ad, 12/24–12/30\n1. CSD .5L 6pk – B2G2F\n2. CSD 2-Liter – B2G2F\n3. Polar 1L Single-M – $1.00\n4. Polar 12oz 12pk-M – 2/$12\nSource: KDP Q4 Priorities – Weis (Dec–Feb)"
+"notes": "Weis Markets KDP ad, 12/24–12/30\n1. CSD .5L 6pk – B2G2F\n2. CSD 2-Liter – B2G2F\n3. Polar 1L Single-M – $1.00\n4. Polar 12oz 12pk-M – 2/$12\nSource: KDP Q4 Priorities – Weis (Dec–Feb)",
+"files": [
+{
+"name": "Weis KDP Q4 Priorities (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/weis-kdp-q4-priorities-2027.pdf"
+}
+]
 },
 {
 "id": "promo-weis-kdp-2026-12-31",
@@ -480,7 +504,13 @@
 "team": "PC,BING",
 "dm": "marks,krenner",
 "status": "tentative",
-"notes": "Weis Markets KDP ad, 12/31–1/6\n1. CSD .5L 6pk – B2G2F\n2. CSD 2-Liter – B2G2F\nAd marked PENDING on KDP sheet.\nSource: KDP Q4 Priorities – Weis (Dec–Feb)"
+"notes": "Weis Markets KDP ad, 12/31–1/6\n1. CSD .5L 6pk – B2G2F\n2. CSD 2-Liter – B2G2F\nAd marked PENDING on KDP sheet.\nSource: KDP Q4 Priorities – Weis (Dec–Feb)",
+"files": [
+{
+"name": "Weis KDP Q4 Priorities (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/weis-kdp-q4-priorities-2027.pdf"
+}
+]
 },
 {
 "id": "promo-weis-kdp-2027-01-07",
@@ -491,7 +521,13 @@
 "team": "PC,BING",
 "dm": "marks,krenner",
 "status": "confirmed",
-"notes": "Weis Markets KDP ad, 1/7–1/13\n1. BAI 14oz 6pk – B2G1F\n2. Polar 1L Single-M – $1.00\n3. Electrolit 21oz LS-M – 2/$5\n4. Bloom Pop 4pk-M – $6.99\nSource: KDP Q4 Priorities – Weis (Dec–Feb)"
+"notes": "Weis Markets KDP ad, 1/7–1/13\n1. BAI 14oz 6pk – B2G1F\n2. Polar 1L Single-M – $1.00\n3. Electrolit 21oz LS-M – 2/$5\n4. Bloom Pop 4pk-M – $6.99\nSource: KDP Q4 Priorities – Weis (Dec–Feb)",
+"files": [
+{
+"name": "Weis KDP Q4 Priorities (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/weis-kdp-q4-priorities-2027.pdf"
+}
+]
 },
 {
 "id": "promo-weis-kdp-2027-01-14",
@@ -502,7 +538,13 @@
 "team": "PC,BING",
 "dm": "marks,krenner",
 "status": "confirmed",
-"notes": "Weis Markets KDP ad, 1/14–1/20\n1. CSD 12pk - Hot Buy – B2G2F\n2. Polar 1L Single-M – $1.00\n3. Electrolit 21oz LS-M – 2/$5\n4. Bloom Pop 4pk-M – $6.99\nSource: KDP Q4 Priorities – Weis (Dec–Feb)"
+"notes": "Weis Markets KDP ad, 1/14–1/20\n1. CSD 12pk - Hot Buy – B2G2F\n2. Polar 1L Single-M – $1.00\n3. Electrolit 21oz LS-M – 2/$5\n4. Bloom Pop 4pk-M – $6.99\nSource: KDP Q4 Priorities – Weis (Dec–Feb)",
+"files": [
+{
+"name": "Weis KDP Q4 Priorities (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/weis-kdp-q4-priorities-2027.pdf"
+}
+]
 },
 {
 "id": "promo-weis-kdp-2027-01-21",
@@ -513,7 +555,13 @@
 "team": "PC,BING",
 "dm": "marks,krenner",
 "status": "confirmed",
-"notes": "Weis Markets KDP ad, 1/21–1/27\n1. CSD .5L 6pk - Hot Buy – B2G3F\n2. CSD 12oz 24pk – $10.99\n3. CSD 7.5oz 10pk – 2/$13\n4. CSD 2-Liter – B2G2F\n5. Polar 1L Single-M – $1.00\n6. Electrolit 21oz LS-M – 2/$5\n7. Bloom Pop 4pk-M – $6.99\nSource: KDP Q4 Priorities – Weis (Dec–Feb)"
+"notes": "Weis Markets KDP ad, 1/21–1/27\n1. CSD .5L 6pk - Hot Buy – B2G3F\n2. CSD 12oz 24pk – $10.99\n3. CSD 7.5oz 10pk – 2/$13\n4. CSD 2-Liter – B2G2F\n5. Polar 1L Single-M – $1.00\n6. Electrolit 21oz LS-M – 2/$5\n7. Bloom Pop 4pk-M – $6.99\nSource: KDP Q4 Priorities – Weis (Dec–Feb)",
+"files": [
+{
+"name": "Weis KDP Q4 Priorities (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/weis-kdp-q4-priorities-2027.pdf"
+}
+]
 },
 {
 "id": "promo-weis-kdp-2027-01-28",
@@ -524,7 +572,13 @@
 "team": "PC,BING",
 "dm": "marks,krenner",
 "status": "confirmed",
-"notes": "Weis Markets KDP ad, 1/28–2/3\n1. BAI 18oz 12LS – B2G2F\n2. Polar 1L Single-M – $1.00\n3. Electrolit 21oz LS-M – 2/$5\n4. Bloom Pop 4pk-M – $6.99\nSource: KDP Q4 Priorities – Weis (Dec–Feb)"
+"notes": "Weis Markets KDP ad, 1/28–2/3\n1. BAI 18oz 12LS – B2G2F\n2. Polar 1L Single-M – $1.00\n3. Electrolit 21oz LS-M – 2/$5\n4. Bloom Pop 4pk-M – $6.99\nSource: KDP Q4 Priorities – Weis (Dec–Feb)",
+"files": [
+{
+"name": "Weis KDP Q4 Priorities (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/weis-kdp-q4-priorities-2027.pdf"
+}
+]
 },
 {
 "id": "promo-weis-kdp-2027-02-04",
@@ -535,7 +589,13 @@
 "team": "PC,BING",
 "dm": "marks,krenner",
 "status": "confirmed",
-"notes": "Weis Markets KDP ad, 2/4–2/10\n1. BAI 14oz 6pk – B2G1F\n2. Snapple 16oz 12pk – B2G1F\n3. Polar 12oz 12pk-M – 2/$12\n4. Bloom Pop 12oz-M – 2/$4\nSource: KDP Q4 Priorities – Weis (Dec–Feb)"
+"notes": "Weis Markets KDP ad, 2/4–2/10\n1. BAI 14oz 6pk – B2G1F\n2. Snapple 16oz 12pk – B2G1F\n3. Polar 12oz 12pk-M – 2/$12\n4. Bloom Pop 12oz-M – 2/$4\nSource: KDP Q4 Priorities – Weis (Dec–Feb)",
+"files": [
+{
+"name": "Weis KDP Q4 Priorities (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/weis-kdp-q4-priorities-2027.pdf"
+}
+]
 },
 {
 "id": "promo-weis-kdp-2027-02-11",
@@ -546,7 +606,13 @@
 "team": "PC,BING",
 "dm": "marks,krenner",
 "status": "confirmed",
-"notes": "Weis Markets KDP ad, 2/11–2/17\n1. CSD .5L 6pk - Hot Buy – B2G3F\n2. Snapple 64oz - Hot Buy – B2G3F\n3. CSD 12oz 24pk – $10.99 (TBD)\n4. Polar 12oz 12pk-M – 2/$12\n5. Bloom Pop 12oz-M – 2/$4\nSource: KDP Q4 Priorities – Weis (Dec–Feb)"
+"notes": "Weis Markets KDP ad, 2/11–2/17\n1. CSD .5L 6pk - Hot Buy – B2G3F\n2. Snapple 64oz - Hot Buy – B2G3F\n3. CSD 12oz 24pk – $10.99 (TBD)\n4. Polar 12oz 12pk-M – 2/$12\n5. Bloom Pop 12oz-M – 2/$4\nSource: KDP Q4 Priorities – Weis (Dec–Feb)",
+"files": [
+{
+"name": "Weis KDP Q4 Priorities (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/weis-kdp-q4-priorities-2027.pdf"
+}
+]
 },
 {
 "id": "promo-weis-kdp-2027-02-18",
@@ -557,7 +623,13 @@
 "team": "PC,BING",
 "dm": "marks,krenner",
 "status": "confirmed",
-"notes": "Weis Markets KDP ad, 2/18–2/24\n1. Polar 12oz 12pk-M – 2/$12\n2. Bloom Pop 12oz-M – 2/$4\nSource: KDP Q4 Priorities – Weis (Dec–Feb)"
+"notes": "Weis Markets KDP ad, 2/18–2/24\n1. Polar 12oz 12pk-M – 2/$12\n2. Bloom Pop 12oz-M – 2/$4\nSource: KDP Q4 Priorities – Weis (Dec–Feb)",
+"files": [
+{
+"name": "Weis KDP Q4 Priorities (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/weis-kdp-q4-priorities-2027.pdf"
+}
+]
 },
 {
 "id": "promo-weis-kdp-2027-02-25",
@@ -568,7 +640,13 @@
 "team": "PC,BING",
 "dm": "marks,krenner",
 "status": "confirmed",
-"notes": "Weis Markets KDP ad, 2/25–3/3\n1. CSD 12oz 12pk – B2G2F\n2. BAI 18oz 12LS – B2G2F\n3. Polar 12oz 12pk-M – 2/$12\n4. Bloom Pop 12oz-M – 2/$4\nSource: KDP Q4 Priorities – Weis (Dec–Feb)"
+"notes": "Weis Markets KDP ad, 2/25–3/3\n1. CSD 12oz 12pk – B2G2F\n2. BAI 18oz 12LS – B2G2F\n3. Polar 12oz 12pk-M – 2/$12\n4. Bloom Pop 12oz-M – 2/$4\nSource: KDP Q4 Priorities – Weis (Dec–Feb)",
+"files": [
+{
+"name": "Weis KDP Q4 Priorities (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/weis-kdp-q4-priorities-2027.pdf"
+}
+]
 },
 {
 "id": "pto-craig-masker-2027-01-11",

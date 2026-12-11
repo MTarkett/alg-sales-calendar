@@ -253,6 +253,12 @@ html.print .gut{padding:6px}
 .evd dd{margin:0}
 .evn{border-top:1px solid var(--line);padding-top:10px;color:var(--mute);font-size:14px;line-height:1.5}
 html.print [data-e]{cursor:default}
+.clip{font-size:.85em;margin-left:3px;font-style:normal}
+.clip.cl0{margin:0 3px 0 0}
+.flink{display:block;margin-top:4px;font-weight:600;color:var(--meeting)}
+.evf{border-top:1px solid var(--line);margin-top:10px;padding-top:10px;display:grid;gap:8px}
+.evf b{font-size:14px}
+.fbtn{display:flex;align-items:center;justify-content:center;text-decoration:none;min-height:44px}
 </style>
 </head>
 <body>
@@ -333,14 +339,14 @@ const visible=e=>{
 const onDay=(s,all)=>EV.filter(e=>e.start<=s&&(e.end||e.start)>=s&&(all||visible(e))).sort((a,b)=>tmin(a.time)-tmin(b.time)||String(a.title).localeCompare(b.title));
 const dmn=e=>String(e.dm||"").split(",").filter(k=>DMS[k]).map(k=>DMS[k].n);
 const who=e=>e.person?short(e.person):(PR&&st.dms.length===1&&String(e.dm||"")===st.dms[0])?"":dmn(e).map(short).join("/");
-const evLine=e=>`<div class="ev${e.status==="tentative"?" tent":""}" data-e="${esc(e.id)}" style="--c:var(--${esc(e.type)})" title="${esc(TN[e.type]+": "+(e.time?e.time+" ":"")+e.title+(who(e)?" — "+who(e):""))}">${e.time?`<i>${esc(e.time)}</i> `:""}${esc(e.title)}${who(e)?" · "+esc(who(e)):""}</div>`;
+const evLine=e=>`<div class="ev${e.status==="tentative"?" tent":""}" data-e="${esc(e.id)}" style="--c:var(--${esc(e.type)})" title="${esc(TN[e.type]+": "+(e.time?e.time+" ":"")+e.title+(who(e)?" — "+who(e):""))}">${e.time?`<i>${esc(e.time)}</i> `:""}${esc(e.title)}${who(e)?" · "+esc(who(e)):""}${(e.files||[]).length&&!PR?`<span class="clip" title="Has a source document">&#128206;</span>`:""}</div>`;
 const dayBits=(s,max)=>{
   const es=onDay(s),hol=es.filter(e=>e.type==="holiday"),bo=es.filter(e=>e.type==="blackout"),pto=es.filter(e=>e.type==="pto"),pr=PR?[]:es.filter(e=>e.type==="promo"&&(e.start===s||(s.slice(8)==="01"&&e.start<s))),rest=es.filter(e=>!["holiday","blackout","pto","promo","drive"].includes(e.type));
   const nm=e=>String(e.title).replace(/ Distribution Drive$/,"");
   const dv=es.filter(e=>e.type==="drive").map(e=>{const en=e.end||e.start;return e.start===s?{...e,title:nm(e)+" drive starts"}:en===s?{...e,title:nm(e)+" drive ends"}:(s.slice(8)==="01"&&e.start<s)?{...e,title:nm(e)+" drive (running)"}:null}).filter(Boolean);
   rest.unshift(...dv);
   let h=hol.map(e=>`<div class="hol" data-e="${esc(e.id)}">${esc(e.title)}</div>`).join("");
-  h+=pr.map(e=>`<div class="promo${e.status==="tentative"?" tent":""}" data-e="${esc(e.id)}" title="${esc(e.title)}">${esc(e.title).replace(/^([^:]{1,24}):/,"$1:<span>")}</span></div>`).join("");
+  h+=pr.map(e=>`<div class="promo${e.status==="tentative"?" tent":""}" data-e="${esc(e.id)}" title="${esc(e.title)}">${(e.files||[]).length&&!PR?`<span class="clip cl0" title="Has a source document">&#128206;</span>`:""}${esc(e.title).replace(/^([^:]{1,24}):/,"$1:<span>")}</span></div>`).join("");
   const shown=max?rest.slice(0,max):rest;h+=shown.map(evLine).join("");
   if(pto.length){const nm=e=>short(e.person||e.title)+(e.cover?" ("+String(e.cover).split("/").map(x=>short(x.trim())).join("/")+")":""),sh=max&&pto.length>3?pto.slice(0,3):pto;h+=`<div class="off"><b>PTO:</b> <span>${sh.map(e=>`<span class="pe" data-e="${esc(e.id)}">${esc(nm(e))}</span>`).join(", ")}${sh.length<pto.length?" +"+(pto.length-sh.length):""}</span></div>`}
   if(max&&rest.length>max)h+=`<div class="more">+${rest.length-max} more</div>`;
@@ -410,6 +416,7 @@ function openEv(id,s){
   let h=`<h3>${e.time&&!multi?`<span class="evt">${esc(e.time)}</span> `:""}${esc(e.title)}</h3><p class="sub"><span class="dot" style="--c:var(--${esc(e.type)});display:inline-block;margin-right:6px"></span>${esc(TN[e.type]||"")}</p>`;
   h+=`<dl class="evd">${rows.map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>`;
   if(e.notes)h+=`<div class="evn">${esc(e.notes).replace(/\n/g,"<br>").replace(/ · /g,"<br>")}</div>`;
+  if((e.files||[]).length)h+=`<div class="evf"><b>Source document${e.files.length>1?"s":""}</b>${e.files.map(f=>`<a class="btn fbtn" href="${esc(f.url)}" target="_blank" rel="noopener">&#128196; Open ${esc(f.name)}</a>`).join("")}</div>`;
   const day=s||e.start;
   h+=`<div class="acts">${canEdit?`<button class="btn q" data-edit="${esc(e.id)}">Edit</button>`:""}<button class="btn q" data-day="${day}">See all of ${fmt(day)}</button><button class="btn q" data-close>Close</button></div>`;
   $("pn").innerHTML=h;$("ov").classList.add("on")}
@@ -418,7 +425,7 @@ function openDay(s){curDay=s;
   const es=onDay(s),i=weekInfo(add(s,-D(s).getUTCDay())),hidden=onDay(s,true).length-es.length;
   let h=`<h3>${fmt(s)}, ${s.slice(0,4)}</h3><p class="sub">${i?`Period ${i.p} · week ${i.wk} of ${i.of} · Cycle Week ${i.cy}`:""}${st.dms.length?" · showing "+esc(st.dms.map(k=>DMS[k].n).join(", ")):""}${hidden?` · ${hidden} hidden by filters`:""}</p>`;
   const fl=flags(s);if(fl.length)h+=`<div class="flagbox"><b>Coverage check</b><ul>${fl.map(x=>`<li>${esc(x.msg)}</li>`).join("")}</ul></div>`;
-  h+=es.length?es.map(e=>`<div class="it"><div>${evLine(e)}<p>${esc(TN[e.type])}${e.end&&e.end!==e.start?` · ${fmt(e.start)} – ${fmt(e.end)}`:""} · ${esc(dmn(e).length?dmn(e).join(" + "):tname(teamOf(e)))}${e.cover?" · covered by "+esc(e.cover):""}${e.status==="tentative"?" · tentative":""}${e.notes?"<br>"+esc(e.notes).replace(/\n/g,"<br>"):""}</p></div>${canEdit?`<button class="btn q" data-edit="${esc(e.id)}">Edit</button>`:""}</div>`).join(""):`<p class="empty">Nothing on this day for the current filter.</p>`;
+  h+=es.length?es.map(e=>`<div class="it"><div>${evLine(e)}<p>${esc(TN[e.type])}${e.end&&e.end!==e.start?` · ${fmt(e.start)} – ${fmt(e.end)}`:""} · ${esc(dmn(e).length?dmn(e).join(" + "):tname(teamOf(e)))}${e.cover?" · covered by "+esc(e.cover):""}${e.status==="tentative"?" · tentative":""}${e.notes?"<br>"+esc(e.notes).replace(/\n/g,"<br>"):""}${(e.files||[]).map(f=>`<a class="flink" href="${esc(f.url)}" target="_blank" rel="noopener">&#128196; ${esc(f.name)}</a>`).join("")}</p></div>${canEdit?`<button class="btn q" data-edit="${esc(e.id)}">Edit</button>`:""}</div>`).join(""):`<p class="empty">Nothing on this day for the current filter.</p>`;
   h+=`<div class="acts">${canEdit?`<button class="btn" data-new="${s}">Add entry on this day</button>`:""}<button class="btn q" data-close>Close</button></div>`;
   $("pn").innerHTML=h;$("ov").classList.add("on")}
 function openForm(e,day){
@@ -447,7 +454,7 @@ function openForm(e,day){
     const v=k=>$("f-"+k).value.trim(),start=v("start"),end=v("end")||start;
     if(!v("title")||!start){$("fmsg").textContent="Title and start date are required.";return}
     if(end<start){$("fmsg").textContent="End date is before the start date.";return}
-    const doc={type:v("type"),status:v("status"),title:v("title"),start,end,time:v("time"),person:v("person"),team:v("team"),dm:v("dm"),cover:v("cover"),notes:v("notes"),updated:new Date().toISOString()};
+    const doc={type:v("type"),status:v("status"),title:v("title"),start,end,time:v("time"),person:v("person"),team:v("team"),dm:v("dm"),cover:v("cover"),notes:v("notes"),...(e.files?{files:e.files}:{}),updated:new Date().toISOString()};
     $("fsave").disabled=true;
     try{await (e.id?db.collection("events").doc(e.id):db.collection("events").doc()).set(doc);await touch();close()}
     catch(err){$("fmsg").textContent=err&&err.code==="invalid_argument"?"You don't have edit access to this calendar.":"Couldn't save: "+(err&&err.message||"try again");$("fsave").disabled=false}};
