@@ -1,6 +1,6 @@
 {
 "meta": {
-"updatedAt": "2026-12-11T04:00:00Z",
+"updatedAt": "2026-12-11T04:05:00Z",
 "note": "Exported from the ALG Sales Calendar (all teams)."
 },
 "events": [
@@ -3083,7 +3083,6 @@
 "title": "NYS Fair",
 "start": "2027-08-25",
 "end": "2027-09-06",
-"time": "Gates 9AM",
 "team": "NORTH",
 "status": "confirmed",
 "notes": "13 days, Wed 8/25 through Labor Day, Mon 9/6. Fairgrounds open 9:00 AM daily.\nLocation: New York State Fairgrounds, Syracuse, NY\nAffects the North (Syracuse) DMs.\nSource: nysfair.ny.gov (2027 Great New York State Fair event page)"
