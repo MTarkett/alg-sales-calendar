@@ -303,6 +303,7 @@ const ROSTER=[
 ["Matt Nabinger","DM","nabinger"],["Dave Seaman","Rep 142","nabinger"],["Bill Russ","Rep 143","nabinger"],["D Lamanteer","Rep 144","nabinger"],["Eric Rapini","Rep 145","nabinger"]];
 const TYPES=[["reset","Reset"],["meeting","Meetings"],["event","Special Events"],["promo","Retail promotion"],["drive","Distribution Drive"],["abp","ABP"],["pto","PTO"],["blackout","No PTO (blackout)"],["holiday","Holiday"],["other","Other"]];
 const TN=Object.fromEntries(TYPES);
+const ALWAYS=["blackout","holiday","other"];/* always shown, no Show button */
 /* 2027 fiscal periods (53 weeks, Sun–Sat) and weekly frequency cycle, from the 2027 Period Dates and Cycle Schedule files */
 const P_START="2026-12-27",P_WEEKS=[4,4,5,4,4,5,4,4,5,4,5,5];
 const CYCLES="34123412341234123412341234123412341234123412341234123";
@@ -330,7 +331,7 @@ const $=id=>document.getElementById(id);
 const teamOf=e=>e.team||"ALL";
 const tname=t=>t.split(",").map(x=>TEAMS[x]||x).join(" + ");
 const visible=e=>{
-  if(e.type!=="blackout"&&st.hide.includes(e.type))return false;
+  if(!ALWAYS.includes(e.type)&&st.hide.includes(e.type))return false;
   const t=teamOf(e);
   const ts=t.split(","),ed=String(e.dm||"").split(",").filter(Boolean);
   if(st.dms.length&&t!=="ALL"&&!st.dms.some(k=>ts.includes(DMS[k].t)&&(!ed.length||ed.includes(k))))return false;
@@ -389,7 +390,7 @@ function render(){
   const[y,m]=st.ym.split("-").map(Number);$("mon").textContent=MON[m-1]+" "+y;
   document.querySelectorAll("#teams button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.dm?st.dms.includes(b.dataset.dm):!st.dms.length)));
   document.querySelectorAll("#views button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.v===st.view)));
-  $("types").innerHTML=`<span class="lbl">Show</span>`+TYPES.filter(([k])=>k!=="blackout").map(([k,n])=>`<button class="chip ty" data-ty="${k}" aria-pressed="${!st.hide.includes(k)}"><span class="dot" style="--c:var(--${k})"></span>${n}</button>`).join("");
+  $("types").innerHTML=`<span class="lbl">Show</span>`+TYPES.filter(([k])=>!ALWAYS.includes(k)).map(([k,n])=>`<button class="chip ty" data-ty="${k}" aria-pressed="${!st.hide.includes(k)}"><span class="dot" style="--c:var(--${k})"></span>${n}</button>`).join("");
   const first=`${st.ym}-01`,fd=D(first);let sun=add(first,-fd.getUTCDay());
   const last=S(new Date(Date.UTC(y,m,0)));const weeks=[];while(sun<=last){weeks.push(sun);sun=add(sun,7)}
   const gut=w=>{const i=weekInfo(w);if(i&&cmp())return `<div class="gut${i.start?" start":""}" title="Period ${i.p}, week ${i.wk} of ${i.of}, Cycle Week ${i.cy}"><b>P${i.p}</b>Wk ${i.wk}<br><span class="cy">C${i.cy}</span></div>`;return i?`<div class="gut${i.start?" start":""}"><b>Period ${i.p}</b>Week ${i.wk} of ${i.of}<br><span class="cy">Cycle Week ${i.cy}</span></div>`:`<div class="gut">Before 2027 periods</div>`};
