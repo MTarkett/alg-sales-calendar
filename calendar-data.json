@@ -1,6 +1,6 @@
 {
 "meta": {
-"updatedAt": "2026-12-11T03:45:00Z",
+"updatedAt": "2026-12-11T04:00:00Z",
 "note": "Exported from the ALG Sales Calendar (all teams)."
 },
 "events": [
@@ -3080,7 +3080,7 @@
 {
 "id": "event-nys-fair-2027",
 "type": "event",
-"title": "Great New York State Fair",
+"title": "NYS Fair",
 "start": "2027-08-25",
 "end": "2027-09-06",
 "time": "Gates 9AM",
