@@ -1,6 +1,6 @@
 {
 "meta": {
-"updatedAt": "2026-12-11T04:05:00Z",
+"updatedAt": "2026-12-12T15:00:00Z",
 "note": "Exported from the ALG Sales Calendar (all teams)."
 },
 "events": [
@@ -759,7 +759,13 @@
 "status": "confirmed",
 "notes": "6765 South Rt 415, Bath · Beer · Source: Spring 2027 reset schedule (11/27/26)",
 "time": "2:30PM",
-"dm": "dinardo"
+"dm": "dinardo",
+"files": [
+{
+"name": "Kwik Fill #146 (M0059) Fall 2026 reset (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/kwikfill/kwik-fill-146-m0059-fall-2026.pdf"
+}
+]
 },
 {
 "id": "rs-2026-12-15-kwikfill-34",
@@ -771,7 +777,13 @@
 "status": "confirmed",
 "notes": "7219 State Rte 54, Bath · Beer · Source: Spring 2027 reset schedule (11/27/26)",
 "time": "11:30AM",
-"dm": "dinardo"
+"dm": "dinardo",
+"files": [
+{
+"name": "Kwik Fill #34 (A0008) Fall 2026 reset (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/kwikfill/kwik-fill-34-a0008-fall-2026.pdf"
+}
+]
 },
 {
 "id": "rs-2026-12-15-kwikfill-43",
@@ -783,7 +795,13 @@
 "status": "confirmed",
 "notes": "346 W. Morris St., Bath · Beer · Source: Spring 2027 reset schedule (11/27/26)",
 "time": "8:30AM",
-"dm": "dinardo"
+"dm": "dinardo",
+"files": [
+{
+"name": "Kwik Fill #43 (M0192) Fall 2026 reset (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/kwikfill/kwik-fill-43-m0192-fall-2026.pdf"
+}
+]
 },
 {
 "id": "rs-2026-12-16-kwikfill-142",
@@ -795,7 +813,13 @@
 "status": "confirmed",
 "notes": "7270 Seneca St., Hornell · Beer · Source: Spring 2027 reset schedule (11/27/26)",
 "time": "8:30AM",
-"dm": "dinardo"
+"dm": "dinardo",
+"files": [
+{
+"name": "Kwik Fill #142 (M0043) Fall 2026 reset (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/kwikfill/kwik-fill-142-m0043-fall-2026.pdf"
+}
+]
 },
 {
 "id": "rs-2026-12-16-kwikfill-379",
@@ -831,7 +855,13 @@
 "status": "confirmed",
 "notes": "162 Homer Avenue, Cortland · Beer · Source: Spring 2027 reset schedule (11/27/26)",
 "time": "8:30AM",
-"dm": "barney"
+"dm": "barney",
+"files": [
+{
+"name": "Kwik Fill #302 (M0199) Fall 2026 reset (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/kwikfill/kwik-fill-302-m0199-fall-2026.pdf"
+}
+]
 },
 {
 "id": "rs-2026-12-17-kwikfill-339",
@@ -843,7 +873,13 @@
 "status": "confirmed",
 "notes": "1040 McLean Road, Cortland · Beer · Source: Spring 2027 reset schedule (11/27/26)",
 "time": "11:30AM",
-"dm": "barney"
+"dm": "barney",
+"files": [
+{
+"name": "Kwik Fill #339 (M0339) Fall 2026 reset (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/kwikfill/kwik-fill-339-m0339-fall-2026.pdf"
+}
+]
 },
 {
 "id": "rs-2026-12-18-kwikfill-38",
@@ -855,7 +891,13 @@
 "status": "confirmed",
 "notes": "303 Elmira Rd., Ithaca · Beer · Source: Spring 2027 reset schedule (11/27/26)",
 "time": "8:30AM",
-"dm": "barney"
+"dm": "barney",
+"files": [
+{
+"name": "Kwik Fill #38 (A0033) Fall 2026 reset (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/kwikfill/kwik-fill-38-a0033-fall-2026.pdf"
+}
+]
 },
 {
 "id": "rs-2027-01-11-kwikfill-23",
@@ -867,7 +909,13 @@
 "status": "confirmed",
 "notes": "267 Main St., Binghamton · Beer · Source: Spring 2027 reset schedule (11/27/26)",
 "time": "12PM",
-"dm": "nanni"
+"dm": "nanni",
+"files": [
+{
+"name": "Kwik Fill #23 (A0009) Fall 2026 reset (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/kwikfill/kwik-fill-23-a0009-fall-2026.pdf"
+}
+]
 },
 {
 "id": "rs-2027-01-11-kwikfill-26",
@@ -879,7 +927,13 @@
 "status": "confirmed",
 "notes": "3408 E. Main St., Endwell · Beer · Source: Spring 2027 reset schedule (11/27/26)",
 "time": "8AM",
-"dm": "nanni"
+"dm": "nanni",
+"files": [
+{
+"name": "Kwik Fill #26 (A0027) Fall 2026 reset (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/kwikfill/kwik-fill-26-a0027-fall-2026.pdf"
+}
+]
 },
 {
 "id": "rs-2027-01-11-kwikfill-357",
@@ -903,7 +957,13 @@
 "status": "confirmed",
 "notes": "1053 Front St., Binghamton · Beer · Source: Spring 2027 reset schedule (11/27/26)",
 "time": "12PM",
-"dm": "nanni"
+"dm": "nanni",
+"files": [
+{
+"name": "Kwik Fill #24 (A0010) Fall 2026 reset (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/kwikfill/kwik-fill-24-a0010-fall-2026.pdf"
+}
+]
 },
 {
 "id": "rs-2027-01-12-kwikfill-27",
@@ -915,7 +975,13 @@
 "status": "confirmed",
 "notes": "200 Harry L Dr., Johnson City · Beer · Source: Spring 2027 reset schedule (11/27/26)",
 "time": "8AM",
-"dm": "nanni"
+"dm": "nanni",
+"files": [
+{
+"name": "Kwik Fill #27 (A0034) Fall 2026 reset (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/kwikfill/kwik-fill-27-a0034-fall-2026.pdf"
+}
+]
 },
 {
 "id": "rs-2027-01-12-kwikfill-356",
@@ -951,7 +1017,13 @@
 "status": "confirmed",
 "notes": "450 North Ave., Owego · Beer · Source: Spring 2027 reset schedule (11/27/26)",
 "time": "8AM",
-"dm": "nanni"
+"dm": "nanni",
+"files": [
+{
+"name": "Kwik Fill #41 (A0050) Fall 2026 reset (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/kwikfill/kwik-fill-41-a0050-fall-2026.pdf"
+}
+]
 },
 {
 "id": "rs-2027-01-19-kwikfill-A0037",
@@ -963,7 +1035,13 @@
 "status": "confirmed",
 "notes": "7342 Oswego Rd., Liverpool · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
 "time": "3rd",
-"dm": "schirtz"
+"dm": "schirtz",
+"files": [
+{
+"name": "Kwik Fill #3 (A0037) Fall 2026 reset (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/kwikfill/kwik-fill-3-a0037-fall-2026.pdf"
+}
+]
 },
 {
 "id": "rs-2027-01-19-kwikfill-M0365",
@@ -1011,7 +1089,13 @@
 "status": "confirmed",
 "notes": "6182 RT 31 Cicero, NY 13039, Cicero · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
 "time": "4th",
-"dm": "schirtz"
+"dm": "schirtz",
+"files": [
+{
+"name": "Kwik Fill #2 (A0022) Fall 2026 reset (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/kwikfill/kwik-fill-2-a0022-fall-2026.pdf"
+}
+]
 },
 {
 "id": "rs-2027-01-20-kwikfill-A0062",
@@ -1023,7 +1107,13 @@
 "status": "confirmed",
 "notes": "6254 Thompson Rd., Syracuse · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
 "time": "3rd",
-"dm": "schirtz"
+"dm": "schirtz",
+"files": [
+{
+"name": "Kwik Fill #16 (A0062) Fall 2026 reset (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/kwikfill/kwik-fill-16-a0062-fall-2026.pdf"
+}
+]
 },
 {
 "id": "rs-2027-01-20-kwikfill-A0066",
@@ -1035,7 +1125,13 @@
 "status": "confirmed",
 "notes": "6315 Fly Road, E. Syracuse · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
 "time": "2nd",
-"dm": "schirtz"
+"dm": "schirtz",
+"files": [
+{
+"name": "Kwik Fill #19 (A0066) Fall 2026 reset (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/kwikfill/kwik-fill-19-a0066-fall-2026.pdf"
+}
+]
 },
 {
 "id": "rs-2027-01-20-kwikfill-M0366",
@@ -1071,7 +1167,13 @@
 "status": "confirmed",
 "notes": "2718 State Rte 3, Fulton · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
 "time": "11AM",
-"dm": "nabinger"
+"dm": "nabinger",
+"files": [
+{
+"name": "Kwik Fill #10 (M0118) Fall 2026 reset (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/kwikfill/kwik-fill-10-m0118-fall-2026.pdf"
+}
+]
 },
 {
 "id": "rs-2027-01-21-kwikfill-400",
