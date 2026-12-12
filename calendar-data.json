@@ -1,6 +1,6 @@
 {
 "meta": {
-"updatedAt": "2026-12-12T15:00:00Z",
+"updatedAt": "2026-12-12T16:00:00Z",
 "note": "Exported from the ALG Sales Calendar (all teams)."
 },
 "events": [
@@ -723,7 +723,13 @@
 "status": "confirmed",
 "notes": "845 Addison Rd., Route 417, Painted Post · Beer · Source: Spring 2027 reset schedule (11/27/26)",
 "time": "8:30AM",
-"dm": "dinardo"
+"dm": "dinardo",
+"files": [
+{
+"name": "Kwik Fill #402 (M0402) Fall 2026 reset (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/kwikfill/kwik-fill-402-m0402-fall-2026.pdf"
+}
+]
 },
 {
 "id": "rs-2026-12-14-kwikfill-403",
@@ -735,7 +741,13 @@
 "status": "confirmed",
 "notes": "21 County Route 115, Lindley · Beer · Source: Spring 2027 reset schedule (11/27/26)",
 "time": "11:30AM",
-"dm": "dinardo"
+"dm": "dinardo",
+"files": [
+{
+"name": "Kwik Fill #403 (M0403) Fall 2026 reset (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/kwikfill/kwik-fill-403-m0403-fall-2026.pdf"
+}
+]
 },
 {
 "id": "rs-2026-12-14-kwikfill-405",
@@ -747,7 +759,13 @@
 "status": "confirmed",
 "notes": "121 Front St., Addison · Beer · Source: Spring 2027 reset schedule (11/27/26)",
 "time": "2:30PM",
-"dm": "dinardo"
+"dm": "dinardo",
+"files": [
+{
+"name": "Kwik Fill #405 (M0405) Fall 2026 reset (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/kwikfill/kwik-fill-405-m0405-fall-2026.pdf"
+}
+]
 },
 {
 "id": "rs-2026-12-15-kwikfill-146",
@@ -831,7 +849,13 @@
 "status": "confirmed",
 "notes": "149 Seneca Street, Hornell · Beer · Source: Spring 2027 reset schedule (11/27/26)",
 "time": "11:30AM",
-"dm": "dinardo"
+"dm": "dinardo",
+"files": [
+{
+"name": "Kwik Fill #379 (M0379) Fall 2026 reset (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/kwikfill/kwik-fill-379-m0379-fall-2026.pdf"
+}
+]
 },
 {
 "id": "rs-2026-12-16-kwikfill-406",
@@ -843,7 +867,13 @@
 "status": "confirmed",
 "notes": "12 W. Main St., Canisteo · Beer · Source: Spring 2027 reset schedule (11/27/26)",
 "time": "2:30PM",
-"dm": "dinardo"
+"dm": "dinardo",
+"files": [
+{
+"name": "Kwik Fill #406 (M0406) Fall 2026 reset (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/kwikfill/kwik-fill-406-m0406-fall-2026.pdf"
+}
+]
 },
 {
 "id": "rs-2026-12-17-kwikfill-302",
@@ -945,7 +975,13 @@
 "status": "confirmed",
 "notes": "23 Floral Ave., Binghamton · Beer · Source: Spring 2027 reset schedule (11/27/26)",
 "time": "10AM",
-"dm": "nanni"
+"dm": "nanni",
+"files": [
+{
+"name": "Kwik Fill #357 (M0357) Fall 2026 reset (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/kwikfill/kwik-fill-357-m0357-fall-2026.pdf"
+}
+]
 },
 {
 "id": "rs-2027-01-12-kwikfill-24",
@@ -993,7 +1029,13 @@
 "status": "confirmed",
 "notes": "P.O. Box 277, 27 Albany St., Port Crane · Beer · Source: Spring 2027 reset schedule (11/27/26)",
 "time": "10AM",
-"dm": "nanni"
+"dm": "nanni",
+"files": [
+{
+"name": "Kwik Fill #356 (M0356) Fall 2026 reset (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/kwikfill/kwik-fill-356-m0356-fall-2026.pdf"
+}
+]
 },
 {
 "id": "rs-2027-01-13-kwikfill-353",
@@ -1005,7 +1047,13 @@
 "status": "confirmed",
 "notes": "8894 Rt 434, Apalachin · Beer · Source: Spring 2027 reset schedule (11/27/26)",
 "time": "10AM",
-"dm": "nanni"
+"dm": "nanni",
+"files": [
+{
+"name": "Kwik Fill #353 (M0353) Fall 2026 reset (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/kwikfill/kwik-fill-353-m0353-fall-2026.pdf"
+}
+]
 },
 {
 "id": "rs-2027-01-13-kwikfill-41",
@@ -1053,7 +1101,13 @@
 "status": "confirmed",
 "notes": "2371 W. Genesee St., Baldwinsville · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
 "time": "2nd",
-"dm": "schirtz"
+"dm": "schirtz",
+"files": [
+{
+"name": "Kwik Fill #365 (M0365) Fall 2026 reset (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/kwikfill/kwik-fill-365-m0365-fall-2026.pdf"
+}
+]
 },
 {
 "id": "rs-2027-01-19-kwikfill-M0368",
@@ -1065,7 +1119,13 @@
 "status": "confirmed",
 "notes": "5919 E. Taft Rd., N. Syracuse · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
 "time": "4th",
-"dm": "schirtz"
+"dm": "schirtz",
+"files": [
+{
+"name": "Kwik Fill #368 (M0368) Fall 2026 reset (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/kwikfill/kwik-fill-368-m0368-fall-2026.pdf"
+}
+]
 },
 {
 "id": "rs-2027-01-19-kwikfill-M0377",
@@ -1077,7 +1137,13 @@
 "status": "confirmed",
 "notes": "Rt. 20, 797 W. Genesee St., Skaneateles · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
 "time": "8AM",
-"dm": "schirtz"
+"dm": "schirtz",
+"files": [
+{
+"name": "Kwik Fill #377 (M0377) Fall 2026 reset (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/kwikfill/kwik-fill-377-m0377-fall-2026.pdf"
+}
+]
 },
 {
 "id": "rs-2027-01-20-kwikfill-A0022",
@@ -1143,7 +1209,13 @@
 "status": "confirmed",
 "notes": "5812 Route 31, P.O. Box 1297, Cicero · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
 "time": "5th",
-"dm": "schirtz"
+"dm": "schirtz",
+"files": [
+{
+"name": "Kwik Fill #366 (M0366) Fall 2026 reset (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/kwikfill/kwik-fill-366-m0366-fall-2026.pdf"
+}
+]
 },
 {
 "id": "rs-2027-01-20-kwikfill-M0367",
@@ -1155,7 +1227,13 @@
 "status": "confirmed",
 "notes": "7872 Manlius Center, E. Syracuse · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
 "time": "8AM",
-"dm": "schirtz"
+"dm": "schirtz",
+"files": [
+{
+"name": "Kwik Fill #367 (M0367) Fall 2026 reset (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/kwikfill/kwik-fill-367-m0367-fall-2026.pdf"
+}
+]
 },
 {
 "id": "rs-2027-01-21-kwikfill-10",
@@ -1185,7 +1263,13 @@
 "status": "confirmed",
 "notes": "3307 Main Street, Mexico · Beer · Source: Spring 2027 reset schedule (11/27/26), Sheehan tab",
 "time": "8AM",
-"dm": "nabinger"
+"dm": "nabinger",
+"files": [
+{
+"name": "Kwik Fill #400 (M0400) Fall 2026 reset (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/kwikfill/kwik-fill-400-m0400-fall-2026.pdf"
+}
+]
 },
 {
 "id": "rs-2027-02-04-pilotflyingj-380",
