@@ -1,6 +1,6 @@
 {
 "meta": {
-"updatedAt": "2026-12-15T15:00:00Z",
+"updatedAt": "2026-12-15T16:00:00Z",
 "note": "Exported from the ALG Sales Calendar (all teams)."
 },
 "events": [
@@ -3282,6 +3282,28 @@
 "team": "PC,BING,TC",
 "status": "confirmed",
 "notes": "Fri 9/17 – ARCA Menards Series\nSat 9/18 – NASCAR O'Reilly Auto Parts Series (Mission Foods 200 at The Glen)\nSun 9/19 – NASCAR Cup Series race\nLocation: Watkins Glen International, Watkins Glen, NY\nAffects the South DMs.\nSource: theglen.com (WGI NASCAR weekend moves to the Chase in 2027)"
+},
+{
+"id": "rs-2027-01-07-ranchgrocery",
+"type": "reset",
+"title": "Ranch Grocery",
+"start": "2027-01-07",
+"end": "2027-01-07",
+"time": "9AM",
+"team": "PC",
+"dm": "dinardo",
+"status": "confirmed",
+"notes": "Ranch Grocery reset\nPlanogram dated 11/30/2026 (created by Saratoga Eagle Sales and Services), 7 segments\nAdd/Delete report: 13 items added, 18 deleted\nSource: Mike (12/15/26)",
+"files": [
+{
+"name": "Ranch Grocery planogram (PDF)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/resets/ranch-grocery-planogram-2027-01-07.pdf"
+},
+{
+"name": "Ranch Grocery Add/Delete report (Excel)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/resets/ranch-grocery-add-delete-report-2027-01-07.xls"
+}
+]
 }
 ]
 }
