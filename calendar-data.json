@@ -1,6 +1,6 @@
 {
 "meta": {
-"updatedAt": "2026-12-16T20:00:00Z",
+"updatedAt": "2026-12-16T21:00:00Z",
 "note": "Exported from the ALG Sales Calendar (all teams)."
 },
 "events": [
@@ -90,9 +90,10 @@
 "title": "Diageo Distribution Drive",
 "start": "2027-01-01",
 "end": "2027-03-31",
-"team": "ALL",
+"team": "PC,BING,TC,NORTH",
 "status": "tentative",
-"notes": "Draft drive schedule (12/9/26): Jan–Mar shaded, no dates given; entered as full months per Mike.\nSource: 2027 Distribution Drive draft"
+"notes": "Draft drive schedule (12/9/26): Jan–Mar shaded, no dates given; entered as full months per Mike.\nSource: 2027 Distribution Drive draft",
+"dm": "marks,dinardo,nanni,krenner,pasquale,barney,latocha"
 },
 {
 "id": "drive-heineken-2027-02-01",
@@ -1815,7 +1816,8 @@
 "status": "confirmed",
 "notes": "3301 Chambers Road, Horseheads · Beer · Source: Spring 2027 reset schedule (11/27/26)",
 "time": "8:30AM",
-"dm": "marks"
+"dm": "dinardo",
+"rep": "313"
 },
 {
 "id": "rs-2027-03-04-7elevenspeed-35096",
@@ -3420,10 +3422,11 @@
 "title": "Wegmans Beer reset (week of)",
 "start": "2027-01-11",
 "end": "2027-01-15",
-"team": "PC,TC",
+"team": "PC,TC,BING",
 "status": "confirmed",
 "notes": "Schedule lists DMs: Andrew, Bill, Dom. Source: Spring 2027 reset schedule (11/27/26).",
-"rep": "201,302,311,312"
+"rep": "201,221,302,311,312",
+"dm": "marks,dinardo,barney,krenner"
 },
 {
 "id": "rs-wegmans-2027-03-08-north",
@@ -3443,10 +3446,11 @@
 "title": "Wegmans Beer reset (week of)",
 "start": "2027-03-08",
 "end": "2027-03-12",
-"team": "PC,TC",
+"team": "PC,TC,BING",
 "status": "confirmed",
 "notes": "Schedule lists DMs: Andrew, Bill, Dom. Source: Spring 2027 reset schedule (11/27/26).",
-"rep": "201,302,311,312"
+"rep": "201,221,302,311,312",
+"dm": "marks,dinardo,barney,krenner"
 },
 {
 "id": "rs-wegmans-2027-08-09-north",
@@ -3466,10 +3470,11 @@
 "title": "Wegmans Beer reset (week of)",
 "start": "2027-08-09",
 "end": "2027-08-13",
-"team": "PC,TC",
+"team": "PC,TC,BING",
 "status": "confirmed",
 "notes": "Schedule lists DMs: Andrew, Bill, Dom. Source: Spring 2027 reset schedule (11/27/26).",
-"rep": "201,302,311,312"
+"rep": "201,221,302,311,312",
+"dm": "marks,dinardo,barney,krenner"
 },
 {
 "id": "promo-wegmans-holiday-2026",
