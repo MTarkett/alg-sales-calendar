@@ -339,7 +339,7 @@ const teamOf=e=>e.team||"ALL";
 const tname=t=>t.split(",").map(x=>TEAMS[x]||x).join(" + ");
 const visible=e=>{
   if(!ALWAYS.includes(e.type)&&st.hide.includes(e.type))return false;
-  if(st.rep&&e.type==="pto"&&e.person!==st.rep&&!covOf(e).includes(short(st.rep).toLowerCase()))return false;
+  if(st.repNo&&e.rep&&!String(e.rep).split(",").includes(st.repNo))return false;
   const t=teamOf(e);
   const ts=t.split(","),ed=String(e.dm||"").split(",").filter(Boolean);
   if(st.dms.length&&t!=="ALL"&&!st.dms.some(k=>ts.includes(DMS[k].t)&&(!ed.length||ed.includes(k))))return false;
@@ -422,7 +422,7 @@ function openEv(id,s){
   const en=e.end||e.start,multi=en!==e.start,i=weekInfo(add(e.start,-D(e.start).getUTCDay()));
   const rows=[["Type",TN[e.type]||e.type],["When",(multi?`${fmt(e.start)}, ${e.start.slice(0,4)} – ${fmt(en)}, ${en.slice(0,4)}`:`${fmt(e.start)}, ${e.start.slice(0,4)}`)+(e.time?" · "+e.time:"")],
     ["Period",i?`Period ${i.p} · week ${i.wk} of ${i.of} · Cycle Week ${i.cy}`:""],["DM / team",dmn(e).length?dmn(e).join(" + "):tname(teamOf(e))],
-    ["Person",e.person||""],["Covered by",e.cover||""],["Status",e.status==="tentative"?"Tentative":"Confirmed"]].filter(r=>r[1]);
+    ["Rep",e.rep?String(e.rep).split(",").map(n=>{const r=REPS.find(x=>x.no===n);return r?n+" – "+r.n:n}).join(", "):""],["Person",e.person||""],["Covered by",e.cover||""],["Status",e.status==="tentative"?"Tentative":"Confirmed"]].filter(r=>r[1]);
   let h=`<h3>${e.time&&!multi?`<span class="evt">${esc(e.time)}</span> `:""}${esc(e.title)}</h3><p class="sub"><span class="dot" style="--c:var(--${esc(e.type)});display:inline-block;margin-right:6px"></span>${esc(TN[e.type]||"")}</p>`;
   h+=`<dl class="evd">${rows.map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>`;
   if(e.notes)h+=`<div class="evn">${esc(e.notes).replace(/\n/g,"<br>").replace(/ · /g,"<br>")}</div>`;
@@ -495,7 +495,7 @@ $("add").onclick=()=>openForm(null,todayS>=P_START?todayS:"2027-01-04");
 const DMORDER=Object.keys(DMS);
 const REPS=ROSTER.filter(r=>/^Rep \d+/.test(r[1])).map(r=>({n:r[0],no:r[1].match(/\d+/)[0],k:r[2]}));
 $("rep").onchange=ev=>{const v=ev.target.value;location.hash=v?"r"+v:(st.dms.length?st.dms.join("-"):"all")};
-function route(){if(PR){st.dms=PR.dms||[];st.rep="";render();return}const rm=location.hash.slice(1).match(/^r(\d+)$/),rr=rm&&REPS.find(x=>x.no===rm[1]);if(rr){st.rep=rr.n;st.dms=[rr.k];render();return}st.rep="";st.dms=location.hash.slice(1).split("-").filter((k,i,a)=>DMS[k]&&a.indexOf(k)===i).sort((a,b)=>DMORDER.indexOf(a)-DMORDER.indexOf(b));render()}
+function route(){if(PR){st.dms=PR.dms||[];st.rep="";st.repNo="";render();return}const rm=location.hash.slice(1).match(/^r(\d+)$/),rr=rm&&REPS.find(x=>x.no===rm[1]);if(rr){st.rep=rr.n;st.repNo=rr.no;st.dms=[rr.k];render();return}st.rep="";st.repNo="";st.dms=location.hash.slice(1).split("-").filter((k,i,a)=>DMS[k]&&a.indexOf(k)===i).sort((a,b)=>DMORDER.indexOf(a)-DMORDER.indexOf(b));render()}
 addEventListener("hashchange",route);route();
 try{CMPQ.addEventListener("change",()=>render())}catch(e){}
 /* Website build: reads calendar-data.json (or inline window.ALG_CAL_DATA) instead of Claude's database. Read-only. */
