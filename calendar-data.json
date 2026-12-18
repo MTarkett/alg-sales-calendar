@@ -1,6 +1,6 @@
 {
 "meta": {
-"updatedAt": "2026-12-16T21:00:00Z",
+"updatedAt": "2026-12-18T04:00:00Z",
 "note": "Exported from the ALG Sales Calendar (all teams)."
 },
 "events": [
@@ -3530,6 +3530,72 @@
 }
 ],
 "rep": "313"
+},
+{
+"id": "promo-target-wc-vp1-inline-2027",
+"type": "promo",
+"status": "confirmed",
+"team": "PC,BING,TC,NORTH",
+"dm": "dinardo,krenner,barney,schirtz,nessmiller",
+"title": "Target: White Claw VP #1 CoSpace (inline)",
+"start": "2026-12-27",
+"end": "2027-02-14",
+"rep": "313,225,122,136,123,201,125",
+"notes": "White Claw VP #1 CoSpace at Target, 12/27 – 2/14\nPOG #: J1333_ · POG name: D133 Inline White Claw Hard Seltzer\nCase quantities: min. 5–10 cs (10 cs per store; Cicero #2295: 5 cs)\nDPCI: White Claw Variety Pack #1 213-01-0596\nStores: Big Flats #2158 (Bernard), Vestal #1056 (Lawson), Liverpool #1475 (Babcock), Fayetteville #1476 (Cass), Syracuse #2324 (Wertz), Ithaca #1508 (Klee), Cicero #2295 (Shear)\nSource: Mark Anthony Brands (Tom Lyman), Target Jan-Feb CoSpace callout email 12/17/26",
+"files": [
+{
+"name": "Target CoSpace callouts (picture)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/promos/target-white-claw-cospace-jan-feb-2027.png"
+},
+{
+"name": "Target CoSpace store list & case quantities (Excel)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/promos/target-white-claw-cospace-jan-feb-2027.xlsx"
+}
+]
+},
+{
+"id": "promo-target-wc-shipper-2027",
+"type": "promo",
+"status": "confirmed",
+"team": "PC,BING,TC,NORTH",
+"dm": "dinardo,krenner,barney,schirtz,nessmiller",
+"title": "Target: White Claw Dry-Ish January Shipper",
+"start": "2027-01-03",
+"end": "2027-02-28",
+"rep": "313,225,122,136,123,201,125",
+"notes": "White Claw Dry-Ish January Shipper at Target, 1/3 – 2/28\nPOG #: J800069 · POG name: D800 Meat Bunker 2: White Claw\nCase quantities: shipper holds 6 cs per SKU (6 cs per store; Syracuse #2324 and Ithaca #1508: 5 cs; Cicero #2295: 4 cs)\nDPCIs: White Claw Variety Pack #1 213-01-0596 · White Claw Zero Proof 213-12-0315\nStores: Big Flats #2158 (Bernard), Vestal #1056 (Lawson), Liverpool #1475 (Babcock), Fayetteville #1476 (Cass), Syracuse #2324 (Wertz), Ithaca #1508 (Klee), Cicero #2295 (Shear)\nSource: Mark Anthony Brands (Tom Lyman), Target Jan-Feb CoSpace callout email 12/17/26",
+"files": [
+{
+"name": "Target CoSpace callouts (picture)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/promos/target-white-claw-cospace-jan-feb-2027.png"
+},
+{
+"name": "Target CoSpace store list & case quantities (Excel)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/promos/target-white-claw-cospace-jan-feb-2027.xlsx"
+}
+]
+},
+{
+"id": "promo-target-wc-vp13-casestack-2027",
+"type": "promo",
+"status": "confirmed",
+"team": "PC,BING,TC,NORTH",
+"dm": "dinardo,krenner,barney,schirtz,nessmiller",
+"title": "Target: White Claw VP #1 & #3 CoSpace (case stack)",
+"start": "2027-01-03",
+"end": "2027-02-28",
+"rep": "313,225,122,136,123,201",
+"notes": "White Claw VP #1 & #3 CoSpace at Target, 1/3 – 2/28\nPOG #: J148X/Y_ · POG name: D148 Casestack White Claw Hard Seltzer\nCase quantities: min. 2 cs per SKU (4 cs per store: 2 VP #1 + 2 VP #3)\nDPCIs: White Claw Variety Pack #1 213-01-0596 · White Claw Variety Pack #3 213-01-1322\nStores: Big Flats #2158 (Bernard), Vestal #1056 (Lawson), Liverpool #1475 (Babcock), Fayetteville #1476 (Cass), Syracuse #2324 (Wertz), Ithaca #1508 (Klee). Not on the list for Cicero #2295.\nSource: Mark Anthony Brands (Tom Lyman), Target Jan-Feb CoSpace callout email 12/17/26",
+"files": [
+{
+"name": "Target CoSpace callouts (picture)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/promos/target-white-claw-cospace-jan-feb-2027.png"
+},
+{
+"name": "Target CoSpace store list & case quantities (Excel)",
+"url": "https://mtarkett.github.io/alg-sales-calendar/files/promos/target-white-claw-cospace-jan-feb-2027.xlsx"
+}
+]
 }
 ]
 }
