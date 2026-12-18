@@ -1,6 +1,6 @@
 {
 "meta": {
-"updatedAt": "2026-12-18T04:00:00Z",
+"updatedAt": "2026-12-18T04:30:00Z",
 "note": "Exported from the ALG Sales Calendar (all teams)."
 },
 "events": [
@@ -264,7 +264,7 @@
 "title": "South Sales Meeting – In Person",
 "start": "2027-01-19",
 "end": "2027-01-19",
-"team": "ALL",
+"team": "PC,BING,TC",
 "status": "confirmed",
 "notes": "Focus: 2026 Recap / 2027 Plan / Super Bowl Execution / Valentines\nKey dates: Super Bowl + Valentine's Day (both Sun 2/14); Ash Wednesday 2/10\nSource: 2027 Meeting Schedule"
 },
@@ -284,7 +284,7 @@
 "title": "South Sales Meeting – In Person",
 "start": "2027-02-16",
 "end": "2027-02-16",
-"team": "ALL",
+"team": "PC,BING,TC",
 "status": "confirmed",
 "notes": "Focus: March Madness / 2027 New Items, focus on Big Bets\nKey dates: St. Patrick's Day 3/17; March Madness starts mid-March; Easter 3/28\nSource: 2027 Meeting Schedule"
 },
@@ -314,7 +314,7 @@
 "title": "South Sales Meeting – In Person",
 "start": "2027-04-20",
 "end": "2027-04-20",
-"team": "ALL",
+"team": "PC,BING,TC",
 "status": "confirmed",
 "notes": "Focus: Prep for Peak, Graduation Season, Memorial Day\nKey dates: Cinco de Mayo 5/5; Mother's Day 5/9; graduations; Memorial Day 5/31\nSource: 2027 Meeting Schedule"
 },
@@ -334,7 +334,7 @@
 "title": "South Sales Meeting – In Person",
 "start": "2027-05-18",
 "end": "2027-05-18",
-"team": "ALL",
+"team": "PC,BING,TC",
 "status": "confirmed",
 "notes": "Focus: Summer Holidays\nKey dates: Memorial Day 5/31; Father's Day 6/20; 4th of July (Sun 7/4)\nSource: 2027 Meeting Schedule"
 },
@@ -384,7 +384,7 @@
 "title": "South Sales Meeting – In Person",
 "start": "2027-09-21",
 "end": "2027-09-21",
-"team": "ALL",
+"team": "PC,BING,TC",
 "status": "confirmed",
 "notes": "Focus: Holiday\nKey dates: Halloween 10/31; Thanksgiving Eve 11/24 (big bar night); Thanksgiving 11/25; Black Friday\nSource: 2027 Meeting Schedule"
 },
@@ -404,7 +404,7 @@
 "title": "South Sales Meeting – In Person",
 "start": "2027-10-19",
 "end": "2027-10-19",
-"team": "ALL",
+"team": "PC,BING,TC",
 "status": "confirmed",
 "notes": "Focus: Final Holiday\nKey dates: Thanksgiving 11/25; Christmas 12/25; NYE 12/31\nSchedule listed 10/18 & 10/19; Mike confirmed South Tue 10/19, North Wed 10/20.\nSource: 2027 Meeting Schedule"
 },
