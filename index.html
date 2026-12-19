@@ -201,6 +201,7 @@ html.print .gut{padding:6px}
  #views button{padding:0 10px;min-height:44px}
  #q{grid-column:1/-1}
  .repsel{max-width:none;flex:1;min-height:44px;font-size:16px}
+ #reprow{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px;align-items:center}
  main{padding:10px 10px 32px}
  .note{padding:6px 16px}
  /* compact month grid: number, blackout highlight, coloured dots; tap a day for details */
@@ -261,6 +262,7 @@ html.print [data-e]{cursor:default}
 .evf b{font-size:14px}
 .fbtn{display:flex;align-items:center;justify-content:center;text-decoration:none;min-height:44px}
 .repsel{border:1px solid var(--line);background:var(--bg);border-radius:10px;min-height:40px;padding:0 10px;font-size:15px;max-width:320px}
+#reprow{flex-wrap:wrap}
 .repsel.on{border-color:var(--ink);font-weight:600}
 </style>
 </head>
@@ -277,6 +279,8 @@ html.print [data-e]{cursor:default}
   <div class="row" id="reprow">
     <span class="lbl">Rep</span>
     <select id="rep" class="repsel" aria-label="Narrow the calendar to one sales rep"></select>
+    <span class="lbl">Chain</span>
+    <select id="chain" class="repsel" aria-label="Narrow the calendar to one chain"></select>
   </div>
   <div class="row">
     <div class="nav"><button class="ib" id="prev" aria-label="Previous month">‹</button><h2 id="mon"></h2><button class="ib" id="next" aria-label="Next month">›</button></div>
@@ -310,7 +314,10 @@ const ROSTER=[
 ["Matt Nabinger","DM","nabinger"],["Dave Seaman","Rep 142","nabinger"],["Bill Russ","Rep 143","nabinger"],["D Lamanteer","Rep 144","nabinger"],["Eric Rapini","Rep 145","nabinger"]];
 const TYPES=[["reset","Reset"],["meeting","Meetings"],["event","Special Events"],["promo","Retail promotion"],["drive","Distribution Drive"],["abp","ABP"],["pto","PTO"],["blackout","No PTO (blackout)"],["holiday","Holiday"],["other","Other"]];
 const TN=Object.fromEntries(TYPES);
-const ALWAYS=["blackout","holiday","other"];/* always shown, no Show button */
+const ALWAYS=["blackout","holiday","other"];
+/* Chain dropdown: built from the chains found in the calendar's resets and promotions, so a new chain appears as soon as its content is added. An entry's "chain" field wins; otherwise the chain is read from the title ("City – Chain #123" or "Chain: …"). */
+const CHAIN_FIX=[[/^7[ -]?eleven\s*(\/\s*speedway)?$/i,"7-Eleven / Speedway"],[/^wegmans\b/i,"Wegmans"],[/^weis\b/i,"Weis"]];
+const chainOf=e=>{if(e.chain)return e.chain;if(e.type!=="reset"&&e.type!=="promo")return"";const t=String(e.title||"");let c=t.includes(" – ")?t.split(" – ").slice(1).join(" – "):t.split(":")[0];c=c.replace(/\s*(\(|#|\(week).*$/,"").replace(/\s+reset$/i,"").trim();for(const[r,n]of CHAIN_FIX)if(r.test(c))return n;return c};/* always shown, no Show button */
 /* 2027 fiscal periods (53 weeks, Sun–Sat) and weekly frequency cycle, from the 2027 Period Dates and Cycle Schedule files */
 const P_START="2026-12-27",P_WEEKS=[4,4,5,4,4,5,4,4,5,4,5,5];
 const CYCLES="34123412341234123412341234123412341234123412341234123";
@@ -340,6 +347,7 @@ const tname=t=>t.split(",").map(x=>TEAMS[x]||x).join(" + ");
 const visible=e=>{
   if(!ALWAYS.includes(e.type)&&st.hide.includes(e.type))return false;
   if(st.repNo&&e.rep&&!String(e.rep).split(",").includes(st.repNo))return false;
+  if(st.chain&&!ALWAYS.includes(e.type)&&chainOf(e)!==st.chain)return false;
   const t=teamOf(e);
   const ts=t.split(","),ed=String(e.dm||"").split(",").filter(Boolean);
   if(st.dms.length&&t!=="ALL"&&!st.dms.some(k=>ts.includes(DMS[k].t)&&(!ed.length||ed.includes(k))))return false;
@@ -397,7 +405,7 @@ function mLeg(){return `<div class="mleg">${TYPES.filter(([k])=>!["blackout","ot
 function render(){
   const[y,m]=st.ym.split("-").map(Number);$("mon").textContent=MON[m-1]+" "+y;
   document.querySelectorAll("#teams button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.dm?st.dms.includes(b.dataset.dm):!st.dms.length)));
-  {const rs=$("rep");if(rs){const ks=GROUPS.flatMap(g=>g[1]).filter(k=>!st.dms.length||st.dms.includes(k));rs.innerHTML=`<option value="">${st.dms.length?"All reps on "+(st.dms.length>1?"these teams":"this team"):"Pick a sales rep…"}</option>`+ks.map(k=>{const L=REPS.filter(r=>r.k===k);return L.length?`<optgroup label="${esc(DMS[k].n)}">${L.map(r=>`<option value="${r.no}"${st.rep===r.n?" selected":""}>${r.no} – ${esc(r.n)}</option>`).join("")}</optgroup>`:""}).join("");rs.classList.toggle("on",!!st.rep)}}
+  {const rs=$("rep");if(rs){const ks=GROUPS.flatMap(g=>g[1]).filter(k=>!st.dms.length||st.dms.includes(k));rs.innerHTML=`<option value="">${st.dms.length?"All reps on "+(st.dms.length>1?"these teams":"this team"):"Pick a sales rep…"}</option>`+ks.map(k=>{const L=REPS.filter(r=>r.k===k);return L.length?`<optgroup label="${esc(DMS[k].n)}">${L.map(r=>`<option value="${r.no}"${st.rep===r.n?" selected":""}>${r.no} – ${esc(r.n)}</option>`).join("")}</optgroup>`:""}).join("");rs.classList.toggle("on",!!st.rep)}const cs=$("chain");if(cs){const L=[...new Set(EV.map(chainOf).filter(Boolean))].sort((a,b)=>a.localeCompare(b));if(st.chain&&!L.includes(st.chain))st.chain="";cs.innerHTML=`<option value="">All chains</option>`+L.map(c=>`<option${st.chain===c?" selected":""}>${esc(c)}</option>`).join("");cs.classList.toggle("on",!!st.chain)}}
   document.querySelectorAll("#views button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.v===st.view)));
   $("types").innerHTML=`<span class="lbl">Show</span>`+TYPES.filter(([k])=>!ALWAYS.includes(k)).map(([k,n])=>`<button class="chip ty" data-ty="${k}" aria-pressed="${!st.hide.includes(k)}"><span class="dot" style="--c:var(--${k})"></span>${n}</button>`).join("");
   const first=`${st.ym}-01`,fd=D(first);let sun=add(first,-fd.getUTCDay());
@@ -433,7 +441,7 @@ function openEv(id,s){
 let curDay="";
 function openDay(s){curDay=s;
   const es=onDay(s),i=weekInfo(add(s,-D(s).getUTCDay())),hidden=onDay(s,true).length-es.length;
-  let h=`<h3>${fmt(s)}, ${s.slice(0,4)}</h3><p class="sub">${i?`Period ${i.p} · week ${i.wk} of ${i.of} · Cycle Week ${i.cy}`:""}${st.rep?" · showing "+esc(st.rep):st.dms.length?" · showing "+esc(st.dms.map(k=>DMS[k].n).join(", ")):""}${hidden?` · ${hidden} hidden by filters`:""}</p>`;
+  let h=`<h3>${fmt(s)}, ${s.slice(0,4)}</h3><p class="sub">${i?`Period ${i.p} · week ${i.wk} of ${i.of} · Cycle Week ${i.cy}`:""}${st.chain?" · "+esc(st.chain)+" only":""}${st.rep?" · showing "+esc(st.rep):st.dms.length?" · showing "+esc(st.dms.map(k=>DMS[k].n).join(", ")):""}${hidden?` · ${hidden} hidden by filters`:""}</p>`;
   const fl=flags(s);if(fl.length)h+=`<div class="flagbox"><b>Coverage check</b><ul>${fl.map(x=>`<li>${esc(x.msg)}</li>`).join("")}</ul></div>`;
   h+=es.length?es.map(e=>`<div class="it"><div>${evLine(e)}<p>${esc(TN[e.type])}${e.end&&e.end!==e.start?` · ${fmt(e.start)} – ${fmt(e.end)}`:""} · ${esc(dmn(e).length?dmn(e).join(" + "):tname(teamOf(e)))}${e.cover?" · covered by "+esc(e.cover):""}${e.status==="tentative"?" · tentative":""}${e.notes?"<br>"+esc(e.notes).replace(/\n/g,"<br>"):""}${(e.files||[]).map(f=>`<a class="flink" href="${esc(f.url)}" target="_blank" rel="noopener">&#128196; ${esc(f.name)}</a>`).join("")}</p></div>${canEdit?`<button class="btn q" data-edit="${esc(e.id)}">Edit</button>`:""}</div>`).join(""):`<p class="empty">Nothing on this day for the current filter.</p>`;
   h+=`<div class="acts">${canEdit?`<button class="btn" data-new="${s}">Add entry on this day</button>`:""}<button class="btn q" data-close>Close</button></div>`;
@@ -494,6 +502,7 @@ let qt;$("q").oninput=ev=>{clearTimeout(qt);qt=setTimeout(()=>{st.q=ev.target.va
 $("add").onclick=()=>openForm(null,todayS>=P_START?todayS:"2027-01-04");
 const DMORDER=Object.keys(DMS);
 const REPS=ROSTER.filter(r=>/^Rep \d+/.test(r[1])).map(r=>({n:r[0],no:r[1].match(/\d+/)[0],k:r[2]}));
+$("chain").onchange=ev=>{st.chain=ev.target.value;render()};
 $("rep").onchange=ev=>{const v=ev.target.value;location.hash=v?"r"+v:(st.dms.length?st.dms.join("-"):"all")};
 function route(){if(PR){st.dms=PR.dms||[];st.rep="";st.repNo="";render();return}const rm=location.hash.slice(1).match(/^r(\d+)$/),rr=rm&&REPS.find(x=>x.no===rm[1]);if(rr){st.rep=rr.n;st.repNo=rr.no;st.dms=[rr.k];render();return}st.rep="";st.repNo="";st.dms=location.hash.slice(1).split("-").filter((k,i,a)=>DMS[k]&&a.indexOf(k)===i).sort((a,b)=>DMORDER.indexOf(a)-DMORDER.indexOf(b));render()}
 addEventListener("hashchange",route);route();
