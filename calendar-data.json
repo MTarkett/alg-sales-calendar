@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-18T16:00:00Z",
+  "updatedAt": "2026-12-19T18:00:00Z",
   "note": "Exported from the ALG Sales Calendar (all teams)."
  },
  "events": [
@@ -3978,6 +3978,24 @@
     }
    ],
    "rep": "132,133,134,135,137,138,145,201,221,302,311,312"
+  },
+  {
+   "id": "promo-weis-kdp-endcap-2027",
+   "type": "promo",
+   "title": "Weis KDP: Soda endcap planogram (Jan\u2013Feb)",
+   "start": "2027-01-07",
+   "end": "2027-02-28",
+   "team": "PC,BING",
+   "dm": "marks,krenner",
+   "rep": "221,222,224,225,302",
+   "status": "confirmed",
+   "notes": "KDP Weis endcap planogram (NY), sets 1/7/27 and runs January\u2013February 2027. 3 segments:\n\u2022 Side 1: Stewart's 4pk bottles; Ghost, C4 and Bloom energy 16oz/12oz cans; 7UP, Sunkist & A&W mini cans on the baseline\n\u2022 Front: 7UP & Sunkist 6pk .5L; A&W 6pk .5L; 7UP, Sunkist, RC Cola & A&W 12pk cans; Snapple 12pk 16oz bottles\n\u2022 Side 2: BAI 18oz; Snapple mini 8pk; Snapple 6pk 16oz on the baseline\nSee the attached PDF for shelf positions, facings and UPCs. Source: KDP Weis 2027-01-07 Endcap NY (dated 11/4/26).",
+   "files": [
+    {
+     "name": "Weis KDP Endcap Planogram NY (PDF)",
+     "url": "https://mtarkett.github.io/alg-sales-calendar/files/promos/weis-kdp-endcap-ny-2027-01-07.pdf"
+    }
+   ]
   }
  ]
 }
