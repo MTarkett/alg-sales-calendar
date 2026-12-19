@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-19T18:00:00Z",
+  "updatedAt": "2026-12-19T19:00:00Z",
   "note": "Exported from the ALG Sales Calendar (all teams)."
  },
  "events": [
@@ -3996,6 +3996,32 @@
      "url": "https://mtarkett.github.io/alg-sales-calendar/files/promos/weis-kdp-endcap-ny-2027-01-07.pdf"
     }
    ]
+  },
+  {
+   "id": "rs-2027-01-18-ta-371",
+   "type": "reset",
+   "title": "Waterloo \u2013 TA Travel Center (Petro) #371",
+   "start": "2027-01-18",
+   "end": "2027-01-18",
+   "time": "9AM",
+   "team": "NORTH",
+   "dm": "nabinger",
+   "rep": "145",
+   "status": "confirmed",
+   "notes": "Petro Stopping Center, 1255 Rte 414, Waterloo\nTA Travel Centers Spring 2027 beer reset (set drawn by Constellation).\nStop ordering the deletes now so they sell down. New-item paperwork has been submitted \u2014 make sure adds are delivered before the reset date. Report any scanning issues to John Walton.\n\nADDS (11):\n\u2022 NEW BELGIUM VOODOO RANGER TROPIC FORCE IPA 6/12C (UPC 754527006525)\n\u2022 FOUR LOKO USA 1/23.5C (UPC 849806004726)\n\u2022 NEW BELGIUM VOODOO RANGER IMPERIAL IPA 1/19.2C (UPC 754527010218)\n\u2022 BUD LIGHT CHELADA PINA 1/25C (UPC 488978896113)\n\u2022 FOUR LOKO JACKPOT 1/23.5C (UPC 849806006362)\n\u2022 GARAGE BEER CLASSIC LIGHT BEER 1/19.2C (UPC 851834008393)\n\u2022 GARAGE BEER CLASSIC LIME BEER 6/12B (UPC 850066994092)\n\u2022 GOOSE ISLAND CITRUS BLAST BEER HUG IMPERIAL IPA 1/19.2C (UPC 736920215292)\n\u2022 MODELO CHELADA PEPINO Y LIMON 1/24C (UPC 33544003244)\n\u2022 NEW BELGIUM VOODOO RANGER MANGO FUERZA IPA 1/19.2C (UPC 754527013158)\n\u2022 SMIRNOFF ICE CHERRY COLA CHILLER 6/12C (UPC 820008165088)\n\nDELETES (8):\n\u2022 TRULY UNRULY HARD SELTZER LEMONADE VARIETY PACK 12/12C (UPC 87692021995)\n\u2022 CORONA SUNBREW CITRUS CERVEZA 6/12B (UPC 33544002384)\n\u2022 MODELO ORO 1/24C (UPC 33544001653)\n\u2022 LABATT BLUE LIGHT 15/12C (UPC 70310010099)\n\u2022 PACIFICO CLARA 1/24C (UPC 33544950227)\n\u2022 TWISTED TEA HARD ICED TEA PARTY PACK 12/12C (UPC 87692003786)\n\u2022 GENESEE 1/24C (UPC 70310001462)\n\u2022 NATURAL LIGHT 1/25C (UPC 18200250026)\n\nSource: John Walton email \"2027 TA Reset Add/Delete and Reset Schedule\" + TA Spring 2027 reset schedule (12/8/26)."
+  },
+  {
+   "id": "rs-2027-02-03-ta-207",
+   "type": "reset",
+   "title": "Binghamton \u2013 TA Travel Center #207",
+   "start": "2027-02-03",
+   "end": "2027-02-03",
+   "time": "9AM",
+   "team": "BING",
+   "dm": "nanni",
+   "rep": "213",
+   "status": "confirmed",
+   "notes": "Travel Port, 753 Upper Court St, Binghamton\nTA Travel Centers Spring 2027 beer reset (set drawn by Constellation).\nStop ordering the deletes now so they sell down. New-item paperwork has been submitted \u2014 make sure adds are delivered before the reset date. Report any scanning issues to John Walton.\nSome adds at this location are items A.L. George doesn't currently carry \u2014 TBD whether we bring them in.\n\nADDS (7):\n\u2022 MODELO ESPECIAL 4/16C (UPC 33544002100)\n\u2022 FOUR LOKO USA 1/23.5C (UPC 849806004726)\n\u2022 CORONA PREMIER 1/24C (UPC 33544950470)\n\u2022 PACIFICO CLARA 1/24C (UPC 33544950227)\n\u2022 MODELO ESPECIAL 12/12B (UPC 80660957579)\n\u2022 GARAGE BEER CLASSIC LIME BEER 6/12B (UPC 850066994092)\n\u2022 MODELO CHELADA PEPINO Y LIMON 1/24C (UPC 33544003244)\n\nDELETES (11):\n\u2022 MIKE'S HARDER PINK LEMONADE 1/23.5C (UPC 635985000631)\n\u2022 TRULY UNRULY HARD SELTZER LEMONADE VARIETY PACK 12/12C (UPC 87692021995)\n\u2022 CORONA SUNBREW CITRUS CERVEZA 1/24C (UPC 33544002445)\n\u2022 WHITE CLAW HARD SELTZER RUBY GRAPEFRUIT 1/19.2C (UPC 635985802143)\n\u2022 JACK DANIEL'S CC LYNCHBERG LEMONADE 1/23.5C (UPC 840245600203)\n\u2022 MODELO CHELADA VARIETY PACK 12/12C (UPC 33544001776)\n\u2022 WHITE CLAW HARD SELTZER VARIETY PACK NO.3 12/12C (UPC 635985800262)\n\u2022 TRULY HARD SELTZER BERRY VARIETY PACK 12/12C (UPC 87692006862)\n\u2022 CORONA PREMIER 6/12B (UPC 33544950418)\n\u2022 TWISTED TEA HARD ICED TEA PARTY PACK 12/12C (UPC 87692003786)\n\u2022 TWISTED TEA HARD ICED TEA ORIGINAL 12/12C (UPC 87692831341)\n\nSource: John Walton email \"2027 TA Reset Add/Delete and Reset Schedule\" + TA Spring 2027 reset schedule (12/8/26)."
   }
  ]
 }
