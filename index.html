@@ -466,7 +466,7 @@ function openForm(e,day){
   </form><div class="msg" id="fmsg"></div>
   <div class="acts">${e.id?`<button class="btn del" id="fdel">Delete</button>`:""}<button class="btn q" data-close>Cancel</button><button class="btn" id="fsave">Save</button></div>`;
   $("ov").classList.add("on");
-  $("f-person").onchange=ev=>{const r=ROSTER.find(x=>x[0]===ev.target.value);if(r){$("f-dm").value=r[2];$("f-team").value=r[2]?DMS[r[2]].t:"ALL";if(!$("f-title").value&&$("f-type").value==="pto")$("f-title").value=short(r[0])+" PTO"}};
+  $("f-person").onchange=ev=>{const r=ROSTER.find(x=>x[0]===ev.target.value);if(r){$("f-dm").value=r[2];$("f-team").value=r[2]?DMS[r[2]].t:"ALL";if(!$("f-title").value&&$("f-type").value==="pto")$("f-title").value=short(r[0])+" PTO";/* default: the rep's DM covers the route unless someone else is named */if(!$("f-cover").value&&/^Rep /.test(r[1])&&DMS[r[2]])$("f-cover").value=DMS[r[2]].n}};
   $("f-dm").onchange=ev=>{if(DMS[ev.target.value])$("f-team").value=DMS[ev.target.value].t};
   $("fsave").onclick=async()=>{
     const v=k=>$("f-"+k).value.trim(),start=v("start"),end=v("end")||start;
