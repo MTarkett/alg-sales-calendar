@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-22T15:30:00Z",
+  "updatedAt": "2026-12-22T16:00:00Z",
   "note": "Exported from the ALG Sales Calendar (all teams)."
  },
  "events": [
@@ -4035,6 +4035,96 @@
    "status": "confirmed",
    "notes": "Tue 1/19 \u2013 Fri 1/22 (4 days)\nApproved via email 12/21/26",
    "cover": "Matt Nanni"
+  },
+  {
+   "type": "promo",
+   "team": "PC,BING,TC,NORTH",
+   "dm": "marks,dinardo,nanni,barney,nabinger,schirtz",
+   "rep": "303,312,211,212,213,202,203,204,142,112,113,115,122,123,124,125",
+   "status": "confirmed",
+   "id": "promo-walgreens-ad-2027-01-03",
+   "title": "Walgreens: Weekly beer ad (wk of 1/3)",
+   "start": "2027-01-03",
+   "end": "2027-01-09",
+   "notes": "Walgreens weekly ad, NY Upstate market, week of 1/3\u20131/9/27 (page 41).\n\u2022 Bud Light / Budweiser / Miller Lite / Coors Light 18pk cans $16.99\n\u2022 Michelob Ultra 18pk cans $16.99\n\u2022 Corona Extra 12pk btl, Modelo Especial 12pk btl & cans $16.99\n\u2022 Heineken 12pk btl, Stella Artois 12pk btl & cans $16.99\n\u2022 Busch Light 30pk $19.99\n\u2022 Pabst 30pk $18.99 \u00b7 Old Milwaukee 30pk $18.99\n\u2022 White Claw Variety No.3 12pk, Twisted Tea Original 12pk $16.99\nSame NY Upstate ad items and prices all 4 January weeks. See the attached planner (tab 01.03.27) for WICs and ad spots.",
+   "files": [
+    {
+     "name": "Walgreens January 2027 Beer Planner (Excel)",
+     "url": "https://mtarkett.github.io/alg-sales-calendar/files/promos/walgreens-january-2027-beer-planner.xlsx"
+    }
+   ]
+  },
+  {
+   "type": "promo",
+   "team": "PC,BING,TC,NORTH",
+   "dm": "marks,dinardo,nanni,barney,nabinger,schirtz",
+   "rep": "303,312,211,212,213,202,203,204,142,112,113,115,122,123,124,125",
+   "status": "confirmed",
+   "id": "promo-walgreens-ad-2027-01-10",
+   "title": "Walgreens: Weekly beer ad (wk of 1/10)",
+   "start": "2027-01-10",
+   "end": "2027-01-16",
+   "notes": "Walgreens weekly ad, NY Upstate market, week of 1/10\u20131/16/27 (page 41).\n\u2022 Bud Light / Budweiser / Miller Lite / Coors Light 18pk cans $16.99\n\u2022 Michelob Ultra 18pk cans $16.99\n\u2022 Corona Extra 12pk btl, Modelo Especial 12pk btl & cans $16.99\n\u2022 Heineken 12pk btl, Stella Artois 12pk btl & cans $16.99\n\u2022 Busch Light 30pk $19.99\n\u2022 Pabst 30pk $18.99 \u00b7 Old Milwaukee 30pk $18.99\n\u2022 White Claw Variety No.3 12pk, Twisted Tea Original 12pk $16.99\nSame NY Upstate ad items and prices all 4 January weeks. See the attached planner (tab 01.10.27) for WICs and ad spots.",
+   "files": [
+    {
+     "name": "Walgreens January 2027 Beer Planner (Excel)",
+     "url": "https://mtarkett.github.io/alg-sales-calendar/files/promos/walgreens-january-2027-beer-planner.xlsx"
+    }
+   ]
+  },
+  {
+   "type": "promo",
+   "team": "PC,BING,TC,NORTH",
+   "dm": "marks,dinardo,nanni,barney,nabinger,schirtz",
+   "rep": "303,312,211,212,213,202,203,204,142,112,113,115,122,123,124,125",
+   "status": "confirmed",
+   "id": "promo-walgreens-ad-2027-01-17",
+   "title": "Walgreens: Weekly beer ad (wk of 1/17)",
+   "start": "2027-01-17",
+   "end": "2027-01-23",
+   "notes": "Walgreens weekly ad, NY Upstate market, week of 1/17\u20131/23/27 (page 41).\n\u2022 Bud Light / Budweiser / Miller Lite / Coors Light 18pk cans $16.99\n\u2022 Michelob Ultra 18pk cans $16.99\n\u2022 Corona Extra 12pk btl, Modelo Especial 12pk btl & cans $16.99\n\u2022 Heineken 12pk btl, Stella Artois 12pk btl & cans $16.99\n\u2022 Busch Light 30pk $19.99\n\u2022 Pabst 30pk $18.99 \u00b7 Old Milwaukee 30pk $18.99\n\u2022 White Claw Variety No.3 12pk, Twisted Tea Original 12pk $16.99\nSame NY Upstate ad items and prices all 4 January weeks. See the attached planner (tab 01.17.27) for WICs and ad spots.",
+   "files": [
+    {
+     "name": "Walgreens January 2027 Beer Planner (Excel)",
+     "url": "https://mtarkett.github.io/alg-sales-calendar/files/promos/walgreens-january-2027-beer-planner.xlsx"
+    }
+   ]
+  },
+  {
+   "type": "promo",
+   "team": "PC,BING,TC,NORTH",
+   "dm": "marks,dinardo,nanni,barney,nabinger,schirtz",
+   "rep": "303,312,211,212,213,202,203,204,142,112,113,115,122,123,124,125",
+   "status": "confirmed",
+   "id": "promo-walgreens-ad-2027-01-24",
+   "title": "Walgreens: Weekly beer ad (wk of 1/24)",
+   "start": "2027-01-24",
+   "end": "2027-01-30",
+   "notes": "Walgreens weekly ad, NY Upstate market, week of 1/24\u20131/30/27 (page 41).\n\u2022 Bud Light / Budweiser / Miller Lite / Coors Light 18pk cans $16.99\n\u2022 Michelob Ultra 18pk cans $16.99\n\u2022 Corona Extra 12pk btl, Modelo Especial 12pk btl & cans $16.99\n\u2022 Heineken 12pk btl, Stella Artois 12pk btl & cans $16.99\n\u2022 Busch Light 30pk $19.99\n\u2022 Pabst 30pk $18.99 \u00b7 Old Milwaukee 30pk $18.99\n\u2022 White Claw Variety No.3 12pk, Twisted Tea Original 12pk $16.99\nSame NY Upstate ad items and prices all 4 January weeks. See the attached planner (tab 01.24.27) for WICs and ad spots.",
+   "files": [
+    {
+     "name": "Walgreens January 2027 Beer Planner (Excel)",
+     "url": "https://mtarkett.github.io/alg-sales-calendar/files/promos/walgreens-january-2027-beer-planner.xlsx"
+    }
+   ]
+  },
+  {
+   "type": "promo",
+   "team": "PC,BING,TC,NORTH",
+   "dm": "marks,dinardo,nanni,barney,nabinger,schirtz",
+   "rep": "303,312,211,212,213,202,203,204,142,112,113,115,122,123,124,125",
+   "status": "confirmed",
+   "id": "promo-walgreens-megasaver-pallets-2027-01",
+   "title": "Walgreens: January MegaSaver + beer pallets",
+   "start": "2027-01-03",
+   "end": "2027-01-30",
+   "notes": "Walgreens January 2027 \u2013 NY Upstate.\nMEGASAVER (28 items), e.g.:\n\u2022 Bud Light / Budweiser 8pk 16oz $8.99\n\u2022 Corona Extra, Heineken, Modelo, Stella, Blue Moon 6pk btl $9.99\n\u2022 Busch Light 12pk, Keystone Light 15pk, Natural Light 15pk, Pabst 12pk, High Life 12pk btl $10.99\n\u2022 Michelob Ultra 18pk, Twisted Tea 12pk, White Claw VP3 $16.99 \u00b7 Michelob Ultra 24pk $21.99\n\u2022 Bud Light, Budweiser, Coors Light, Miller Lite, Labatt Blue Light 30pk $23.99 \u00b7 Busch 30pk $19.99\n\u2022 Corona Extra 18pk btl, Modelo 18pk cans, Coronita 24pk $23.99\n\nNY UPSTATE BEER PALLET (planogram 00247-00037-17-145-15, 71 stores): Bud Light, Budweiser, Miller Lite, Coors Light, Busch Light, Labatt Blue Light, Busch 30pks \u00b7 White Claw Black Cherry 12pk \u00b7 Corona Extra 12pk btl \u00b7 Heineken 12pk btl \u00b7 Michelob Ultra 18pk \u00b7 Modelo 12pk cans\nNY UPSTATE HALF PALLET (00247-00062-05-145-15, 5 stores): White Claw VP1, Busch 30pk, Busch Light 30pk, Corona Extra 12pk btl, Heineken 12pk btl\nSee the MegaSaver and Beer Pallets tabs in the attached planner.",
+   "files": [
+    {
+     "name": "Walgreens January 2027 Beer Planner (Excel)",
+     "url": "https://mtarkett.github.io/alg-sales-calendar/files/promos/walgreens-january-2027-beer-planner.xlsx"
+    }
+   ]
   }
  ]
 }
