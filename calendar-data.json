@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-22T16:00:00Z",
+  "updatedAt": "2026-12-24T15:00:00Z",
   "note": "Exported from the ALG Sales Calendar (all teams)."
  },
  "events": [
@@ -4125,6 +4125,214 @@
      "url": "https://mtarkett.github.io/alg-sales-calendar/files/promos/walgreens-january-2027-beer-planner.xlsx"
     }
    ]
+  },
+  {
+   "id": "rs-2027-04-12-deltasonic-soda-827",
+   "type": "reset",
+   "title": "Dewitt \u2013 Delta Sonic #827 (Soda)",
+   "start": "2027-04-12",
+   "end": "2027-04-12",
+   "time": "8AM",
+   "team": "NORTH",
+   "dm": "schirtz",
+   "rep": "124",
+   "status": "confirmed",
+   "notes": "3449 Erie Blvd E, Dewitt \u00b7 Soda \u00b7 10 cooler doors \u00b7 Pepsi location: Syracuse (contact Matt Tedesco 315-800-2866) \u00b7 Pepsi OK / Coke OK \u00b7 Source: Delta Sonic 2027 Master Beverage Reset Schedule (12/24/26)"
+  },
+  {
+   "id": "rs-2027-04-12-deltasonic-soda-830",
+   "type": "reset",
+   "title": "N Syracuse \u2013 Delta Sonic #830 (Soda)",
+   "start": "2027-04-12",
+   "end": "2027-04-12",
+   "time": "12PM",
+   "team": "NORTH",
+   "dm": "schirtz",
+   "rep": "125",
+   "status": "confirmed",
+   "notes": "3720 Brewerton Rd, N Syracuse \u00b7 Soda \u00b7 9 cooler doors \u00b7 Pepsi location: Syracuse (contact Matt Tedesco 315-800-2866) \u00b7 Pepsi OK / Coke OK \u00b7 Source: Delta Sonic 2027 Master Beverage Reset Schedule (12/24/26)"
+  },
+  {
+   "id": "rs-2027-04-13-deltasonic-soda-833",
+   "type": "reset",
+   "title": "Fairmount \u2013 Delta Sonic #833 (Soda)",
+   "start": "2027-04-13",
+   "end": "2027-04-13",
+   "time": "8AM",
+   "team": "NORTH",
+   "dm": "schirtz",
+   "rep": "123",
+   "status": "confirmed",
+   "notes": "3328 W Genesee St, Fairmount \u00b7 Soda \u00b7 12 cooler doors \u00b7 Pepsi location: Syracuse (contact Matt Tedesco 315-800-2866) \u00b7 Pepsi OK / Coke OK \u00b7 Source: Delta Sonic 2027 Master Beverage Reset Schedule (12/24/26)"
+  },
+  {
+   "id": "rs-2027-02-08-fastrac-soda-201",
+   "type": "reset",
+   "title": "Oswego \u2013 Fastrac #201 (Soda)",
+   "start": "2027-02-08",
+   "end": "2027-02-08",
+   "time": "8AM",
+   "team": "NORTH",
+   "dm": "nabinger",
+   "rep": "142",
+   "status": "confirmed",
+   "notes": "214 W Bridge St, Oswego \u00b7 Soda / packaged beverage (pack bev) reset \u00b7 Store 500201 \u00b7 Earliest start 2/8/27 \u00b7 Source: Fastrac pack bev reset schedule (Book1, 12/24/26)"
+  },
+  {
+   "id": "rs-2027-02-10-fastrac-soda-204",
+   "type": "reset",
+   "title": "Central Square \u2013 Fastrac #204 (Soda)",
+   "start": "2027-02-10",
+   "end": "2027-02-10",
+   "time": "8AM",
+   "team": "NORTH",
+   "dm": "nabinger",
+   "rep": "144",
+   "status": "confirmed",
+   "notes": "3007 East Ave, Central Square \u00b7 Soda / packaged beverage (pack bev) reset \u00b7 Store 500204 \u00b7 Earliest start 2/8/27 \u00b7 Source: Fastrac pack bev reset schedule (Book1, 12/24/26)"
+  },
+  {
+   "id": "rs-2027-02-11-fastrac-soda-205",
+   "type": "reset",
+   "title": "Lafayette \u2013 Fastrac #205 (Soda)",
+   "start": "2027-02-11",
+   "end": "2027-02-11",
+   "time": "8AM",
+   "team": "NORTH",
+   "dm": "schirtz",
+   "rep": "124",
+   "status": "confirmed",
+   "notes": "2526 US-11, Lafayette \u00b7 Soda / packaged beverage (pack bev) reset \u00b7 Store 500205 \u00b7 Earliest start 2/8/27 \u00b7 Source: Fastrac pack bev reset schedule (Book1, 12/24/26)"
+  },
+  {
+   "id": "rs-2027-02-12-fastrac-soda-206",
+   "type": "reset",
+   "title": "Pulaski \u2013 Fastrac #206 (Soda)",
+   "start": "2027-02-12",
+   "end": "2027-02-12",
+   "time": "8AM",
+   "team": "NORTH",
+   "dm": "nabinger",
+   "rep": "144",
+   "status": "confirmed",
+   "notes": "3821 NY Route 13, Pulaski \u00b7 Soda / packaged beverage (pack bev) reset \u00b7 Store 500206 \u00b7 Earliest start 2/8/27 \u00b7 Source: Fastrac pack bev reset schedule (Book1, 12/24/26)"
+  },
+  {
+   "id": "rs-2027-02-17-fastrac-soda-209",
+   "type": "reset",
+   "title": "Phoenix \u2013 Fastrac #209 (Soda)",
+   "start": "2027-02-17",
+   "end": "2027-02-17",
+   "time": "8AM",
+   "team": "NORTH",
+   "dm": "nabinger",
+   "rep": "143",
+   "status": "confirmed",
+   "notes": "343 NY Route 264, Phoenix \u00b7 Soda / packaged beverage (pack bev) reset \u00b7 Store 500209 \u00b7 Earliest start 2/8/27 \u00b7 Source: Fastrac pack bev reset schedule (Book1, 12/24/26)"
+  },
+  {
+   "id": "rs-2027-02-19-fastrac-soda-212",
+   "type": "reset",
+   "title": "Fulton \u2013 Fastrac #212 (Soda)",
+   "start": "2027-02-19",
+   "end": "2027-02-19",
+   "time": "8AM",
+   "team": "NORTH",
+   "dm": "nabinger",
+   "rep": "143",
+   "status": "confirmed",
+   "notes": "258 S 2nd St, Fulton \u00b7 Soda / packaged beverage (pack bev) reset \u00b7 Store 500212 \u00b7 Earliest start 2/8/27 \u00b7 Source: Fastrac pack bev reset schedule (Book1, 12/24/26)"
+  },
+  {
+   "id": "rs-2027-02-22-fastrac-soda-218",
+   "type": "reset",
+   "title": "Cicero \u2013 Fastrac #218 (Soda)",
+   "start": "2027-02-22",
+   "end": "2027-02-22",
+   "time": "8AM",
+   "team": "NORTH",
+   "dm": "schirtz",
+   "rep": "125",
+   "status": "confirmed",
+   "notes": "5858 Route 31, Cicero \u00b7 Soda / packaged beverage (pack bev) reset \u00b7 Store 500218 \u00b7 Earliest start 2/8/27 \u00b7 Source: Fastrac pack bev reset schedule (Book1, 12/24/26)"
+  },
+  {
+   "id": "rs-2027-02-23-fastrac-soda-219",
+   "type": "reset",
+   "title": "Mexico \u2013 Fastrac #219 (Soda)",
+   "start": "2027-02-23",
+   "end": "2027-02-23",
+   "time": "8AM",
+   "team": "NORTH",
+   "dm": "nabinger",
+   "rep": "144",
+   "status": "confirmed",
+   "notes": "3364 Main St, Mexico \u00b7 Soda / packaged beverage (pack bev) reset \u00b7 Store 500219 \u00b7 Earliest start 2/8/27 \u00b7 Source: Fastrac pack bev reset schedule (Book1, 12/24/26)"
+  },
+  {
+   "id": "rs-2027-03-11-fastrac-soda-258",
+   "type": "reset",
+   "title": "Baldwinsville \u2013 Fastrac #258 (Soda)",
+   "start": "2027-03-11",
+   "end": "2027-03-11",
+   "time": "8AM",
+   "team": "NORTH",
+   "dm": "schirtz",
+   "rep": "112",
+   "status": "confirmed",
+   "notes": "2232 Downer St, Baldwinsville \u00b7 Soda / packaged beverage (pack bev) reset \u00b7 Store 500258 \u00b7 Earliest start 2/8/27 \u00b7 Source: Fastrac pack bev reset schedule (Book1, 12/24/26)"
+  },
+  {
+   "id": "rs-2027-03-12-fastrac-soda-267",
+   "type": "reset",
+   "title": "Elbridge \u2013 Fastrac #267 (Soda)",
+   "start": "2027-03-12",
+   "end": "2027-03-12",
+   "time": "8AM",
+   "team": "NORTH",
+   "dm": "schirtz",
+   "rep": "112",
+   "status": "confirmed",
+   "notes": "100-112 W Main St, Elbridge \u00b7 Soda / packaged beverage (pack bev) reset \u00b7 Store 500267 \u00b7 Earliest start 2/8/27 \u00b7 Source: Fastrac pack bev reset schedule (Book1, 12/24/26)"
+  },
+  {
+   "id": "rs-2027-03-18-fastrac-soda-280",
+   "type": "reset",
+   "title": "Port Crane \u2013 Fastrac #280 (Soda)",
+   "start": "2027-03-18",
+   "end": "2027-03-18",
+   "time": "8AM",
+   "team": "BING",
+   "dm": "nanni",
+   "rep": "213",
+   "status": "confirmed",
+   "notes": "17 Canal St, Port Crane \u00b7 Soda / packaged beverage (pack bev) reset \u00b7 Store 500280 \u00b7 Earliest start 2/8/27 \u00b7 Source: Fastrac pack bev reset schedule (Book1, 12/24/26)"
+  },
+  {
+   "id": "rs-2027-03-19-fastrac-soda-286",
+   "type": "reset",
+   "title": "Liverpool \u2013 Fastrac #286 (Soda)",
+   "start": "2027-03-19",
+   "end": "2027-03-19",
+   "time": "8AM",
+   "team": "NORTH",
+   "dm": "schirtz",
+   "rep": "122",
+   "status": "confirmed",
+   "notes": "7189 Oswego Rd, Liverpool \u00b7 Soda / packaged beverage (pack bev) reset \u00b7 Store 500286 \u00b7 Earliest start 2/8/27 \u00b7 Source: Fastrac pack bev reset schedule (Book1, 12/24/26)"
+  },
+  {
+   "id": "rs-2027-03-22-fastrac-soda-287",
+   "type": "reset",
+   "title": "Camillus \u2013 Fastrac #287 (Soda)",
+   "start": "2027-03-22",
+   "end": "2027-03-22",
+   "time": "8AM",
+   "team": "NORTH",
+   "dm": "schirtz",
+   "rep": "123",
+   "status": "confirmed",
+   "notes": "507 Hinsdale Rd, Camillus \u00b7 Soda / packaged beverage (pack bev) reset \u00b7 Store 500287 \u00b7 Earliest start 2/8/27 \u00b7 Source: Fastrac pack bev reset schedule (Book1, 12/24/26)"
   }
  ]
 }
